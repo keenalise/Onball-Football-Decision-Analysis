@@ -1,0 +1,5 @@
+/datasets/raw/statsbomb/**
+!/datasets/raw/statsbomb/LICENSE.pdf
+/datasets/processed/**
+/datasets/external/dfl-idsse/*.xml
+/datasets/external/wyscout-pappalardo/events/*.json
