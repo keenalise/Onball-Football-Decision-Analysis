@@ -1,17 +1,22 @@
 """Measure the acquired datasets and emit a verified inventory.
 
 Every number this script prints is measured from files on disk -- nothing is taken
-from a publication. Output feeds datasets/dataset_metadata.md and research/dataset_analysis.md.
+from a publication. Output feeds docs/datasets/dataset_metadata.md and docs/research/dataset_analysis.md.
 """
+
 from __future__ import annotations
 
 import collections
 import json
 import statistics
+import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-SB = ROOT / "datasets" / "raw" / "statsbomb"
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from beyond_the_result.config import paths
+
+ROOT = paths.root
+SB = paths.statsbomb
 
 ON_BALL = {"Pass", "Carry", "Shot", "Dribble"}
 CORRUPT: list[tuple[str, str, str, str]] = []
@@ -43,7 +48,7 @@ def main() -> None:
             try:
                 frames = json.loads(fp.read_text())
             except json.JSONDecodeError as exc:
-                # Known upstream corruption; see datasets/DATA_QUALITY.md
+                # Known upstream corruption; see docs/datasets/dataset_metadata.md
                 CORRUPT.append((m["match_id"], key[0], key[1], str(exc)[:70]))
                 ok -= 1
                 n_ev -= len(events)
@@ -66,9 +71,7 @@ def main() -> None:
                 "frames": n_frames,
                 "mean_visible": statistics.mean(vis_counts) if vis_counts else 0.0,
                 "pct_frames_lt_16": (
-                    100 * sum(v < 16 for v in vis_counts) / len(vis_counts)
-                    if vis_counts
-                    else 0.0
+                    100 * sum(v < 16 for v in vis_counts) / len(vis_counts) if vis_counts else 0.0
                 ),
             }
         )
@@ -100,16 +103,16 @@ def main() -> None:
     # to be computed by matching event_uuid -- see scripts/measure_visibility.py.
     print(
         f"\nFreeze-frame coverage: {totals['frames']:,d} framed events "
-        f"= {100*totals['frames']/totals['events']:.1f}% of all events"
+        f"= {100 * totals['frames'] / totals['events']:.1f}% of all events"
     )
-    (ROOT / "datasets" / "statsbomb_360_profile.json").write_text(
+    (paths.metadata / "statsbomb_360_profile.json").write_text(
         json.dumps({"rows": rows, "totals": dict(totals)}, indent=2)
     )
     if CORRUPT:
         print(f"\nEXCLUDED {len(CORRUPT)} match(es) -- unparseable 360 file upstream:")
         for mid, comp, season, err in CORRUPT:
             print(f"  match {mid} ({comp} {season}): {err}")
-    print("\nwrote datasets/statsbomb_360_profile.json")
+    print("\nwrote data/metadata/statsbomb_360_profile.json")
 
 
 if __name__ == "__main__":

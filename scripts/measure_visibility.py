@@ -4,14 +4,19 @@ This is the central feasibility question for the project: the counterfactual act
 can only be constructed from players the frame can see. Results feed RQ3 and the
 partial-observability limitation in docs/context.md.
 """
+
 from __future__ import annotations
 
 import collections
 import json
 import statistics
+import sys
 from pathlib import Path
 
-SB = Path(__file__).resolve().parent.parent / "datasets" / "raw" / "statsbomb"
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from beyond_the_result.config import paths
+
+SB = paths.statsbomb
 ON_BALL = {"Pass", "Carry", "Shot", "Dribble"}
 
 
@@ -28,7 +33,7 @@ def main() -> None:
         fp = SB / "three-sixty" / f"{m['match_id']}.json"
         try:
             frames = json.loads(fp.read_text())
-        except Exception:  # noqa: BLE001 - corrupt upstream file, recorded not repaired
+        except Exception:
             skipped.append(m["match_id"])
             continue
         fmap = {f["event_uuid"]: f for f in frames}
@@ -52,9 +57,9 @@ def main() -> None:
 
     def line(label: str, t: int, w: int, oc: list[int]) -> str:
         return (
-            f"{label:32s}{t:9,d}{100*w/t:8.1f}%{statistics.mean(oc):9.2f}"
-            f"{100*sum(x < 6 for x in oc)/len(oc):8.1f}%"
-            f"{100*sum(x >= 11 for x in oc)/len(oc):8.1f}%"
+            f"{label:32s}{t:9,d}{100 * w / t:8.1f}%{statistics.mean(oc):9.2f}"
+            f"{100 * sum(x < 6 for x in oc) / len(oc):8.1f}%"
+            f"{100 * sum(x >= 11 for x in oc) / len(oc):8.1f}%"
         )
 
     hdr = f"{'':32s}{'on-ball':>9s}{'framed':>9s}{'mean opp':>9s}{'<6 opp':>9s}{'all 11':>9s}"

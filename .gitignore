@@ -1,5 +1,80 @@
-/datasets/raw/statsbomb/**
-!/datasets/raw/statsbomb/LICENSE.pdf
-/datasets/processed/**
-/datasets/external/dfl-idsse/*.xml
-/datasets/external/wyscout-pappalardo/events/*.json
+# ---------------------------------------------------------------------------
+# Secrets — never commit
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# ---------------------------------------------------------------------------
+# Datasets (~15 GB) are NEVER committed. They are reproducible:
+#   uv run python scripts/fetch_statsbomb_360.py
+#   every other source + direct link is in docs/datasets/dataset_metadata.md
+#
+# Note: data/external/ contains three nested git clones (impect, skillcorner,
+# metrica). They are ignored here so git does not treat them as submodules.
+# ---------------------------------------------------------------------------
+data/raw/**
+data/external/**
+data/interim/**
+data/processed/**
+
+# ...but keep the directory skeleton and the few small files worth versioning.
+# NOTE: git will not re-include a file whose parent directory is excluded, so each
+# ancestor directory has to be un-ignored before the file negation can take effect.
+!data/**/.gitkeep
+!data/metadata/
+!data/metadata/**
+!data/raw/statsbomb/
+!data/raw/statsbomb/LICENSE.pdf
+!data/raw/statsbomb/match_inventory.json
+# ...and re-exclude the bulk of the StatsBomb payload that the line above exposed.
+data/raw/statsbomb/events/
+data/raw/statsbomb/three-sixty/
+data/raw/statsbomb/lineups/
+data/raw/statsbomb/matches/
+data/raw/statsbomb/competitions.json
+
+# ---------------------------------------------------------------------------
+# Generated outputs
+# ---------------------------------------------------------------------------
+models/
+mlruns/
+mlartifacts/
+reports/figures/*
+!reports/figures/.gitkeep
+*.pkl
+*.joblib
+*.log
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Notebooks: keep the .ipynb, drop the checkpoint noise
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

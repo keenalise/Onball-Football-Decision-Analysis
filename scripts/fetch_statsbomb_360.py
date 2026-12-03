@@ -2,12 +2,13 @@
 
 Only the 426 matches that have a three-sixty file are fetched, together with their
 event and lineup files and the parent matches/competitions indexes. Original files
-are written verbatim under datasets/raw/statsbomb/ -- nothing is modified.
+are written verbatim under data/raw/statsbomb/ -- nothing is modified.
 
 Source : https://github.com/statsbomb/open-data
-Licence: StatsBomb Open Data Licence (see datasets/raw/statsbomb/LICENSE.pdf).
+Licence: StatsBomb Open Data Licence (see data/raw/statsbomb/LICENSE.pdf).
          Attribution to StatsBomb is required in any published output.
 """
+
 from __future__ import annotations
 
 import json
@@ -17,9 +18,12 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-RAW = "https://raw.githubusercontent.com/statsbomb/open-data/master/data"
-ROOT = Path(__file__).resolve().parent.parent / "datasets" / "raw" / "statsbomb"
-WORKERS = 8
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+from beyond_the_result.config import paths, settings
+
+RAW = settings.statsbomb_base_url
+ROOT = paths.statsbomb
+WORKERS = settings.n_jobs
 
 
 def get(url: str, dest: Path) -> tuple[str, int, str]:
@@ -35,7 +39,7 @@ def get(url: str, dest: Path) -> tuple[str, int, str]:
             tmp.write_bytes(data)
             tmp.rename(dest)
             return (str(dest), len(data), "ok")
-        except Exception as exc:  # noqa: BLE001 - retry on any transport error
+        except Exception as exc:
             if attempt == 3:
                 return (str(dest), 0, f"FAILED {exc}")
             time.sleep(2 * (attempt + 1))
@@ -110,11 +114,11 @@ def main() -> int:
                 failures.append(f"{path}: {status}")
             if done % 100 == 0:
                 print(
-                    f"  {done}/{len(jobs)} files, {total_bytes/1e9:.2f} GB, {failed} failed",
+                    f"  {done}/{len(jobs)} files, {total_bytes / 1e9:.2f} GB, {failed} failed",
                     flush=True,
                 )
 
-    print(f"DONE {done} files, {total_bytes/1e9:.2f} GB, {failed} failed", flush=True)
+    print(f"DONE {done} files, {total_bytes / 1e9:.2f} GB, {failed} failed", flush=True)
     if failures:
         (ROOT / "download_failures.txt").write_text("\n".join(failures))
         print("failures recorded in download_failures.txt", flush=True)

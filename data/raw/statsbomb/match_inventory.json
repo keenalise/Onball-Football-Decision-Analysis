@@ -1,0 +1,3836 @@
+[
+  {
+    "match_id": "3895292",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-04-06",
+    "home": "Union Berlin",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895320",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-04-27",
+    "home": "Bayer Leverkusen",
+    "away": "VfB Stuttgart"
+  },
+  {
+    "match_id": "3895158",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-12-03",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Dortmund"
+  },
+  {
+    "match_id": "3895107",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-10-08",
+    "home": "Bayer Leverkusen",
+    "away": "FC K\u00f6ln"
+  },
+  {
+    "match_id": "3895340",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-05-12",
+    "home": "Bochum",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895286",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-03-30",
+    "home": "Bayer Leverkusen",
+    "away": "Hoffenheim"
+  },
+  {
+    "match_id": "3895302",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-04-14",
+    "home": "Bayer Leverkusen",
+    "away": "Werder Bremen"
+  },
+  {
+    "match_id": "3895333",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-05-05",
+    "home": "Eintracht Frankfurt",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895348",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-05-18",
+    "home": "Bayer Leverkusen",
+    "away": "Augsburg"
+  },
+  {
+    "match_id": "3895220",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-02-03",
+    "home": "Darmstadt 98",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895250",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-02-23",
+    "home": "Bayer Leverkusen",
+    "away": "FSV Mainz 05"
+  },
+  {
+    "match_id": "3895266",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-03-10",
+    "home": "Bayer Leverkusen",
+    "away": "Wolfsburg"
+  },
+  {
+    "match_id": "3895275",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-03-17",
+    "home": "Freiburg",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895180",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-12-17",
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt"
+  },
+  {
+    "match_id": "3895134",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-11-04",
+    "home": "Hoffenheim",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895121",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-10-29",
+    "home": "Bayer Leverkusen",
+    "away": "Freiburg"
+  },
+  {
+    "match_id": "3895074",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-09-15",
+    "home": "Bayern Munich",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895139",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-11-12",
+    "home": "Bayer Leverkusen",
+    "away": "Union Berlin"
+  },
+  {
+    "match_id": "3895086",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-09-24",
+    "home": "Bayer Leverkusen",
+    "away": "FC Heidenheim"
+  },
+  {
+    "match_id": "3895309",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-04-21",
+    "home": "Borussia Dortmund",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895258",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-03-03",
+    "home": "FC K\u00f6ln",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895244",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-02-17",
+    "home": "FC Heidenheim",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895232",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-02-10",
+    "home": "Bayer Leverkusen",
+    "away": "Bayern Munich"
+  },
+  {
+    "match_id": "3895210",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-01-27",
+    "home": "Bayer Leverkusen",
+    "away": "Borussia M\u00f6nchengladbach"
+  },
+  {
+    "match_id": "3895202",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-01-20",
+    "home": "RB Leipzig",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895194",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2024-01-13",
+    "home": "Augsburg",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895182",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-12-20",
+    "home": "Bayer Leverkusen",
+    "away": "Bochum"
+  },
+  {
+    "match_id": "3895167",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-12-10",
+    "home": "VfB Stuttgart",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895153",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-11-25",
+    "home": "Werder Bremen",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895113",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-10-21",
+    "home": "Wolfsburg",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895095",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-09-30",
+    "home": "FSV Mainz 05",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895067",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-09-02",
+    "home": "Bayer Leverkusen",
+    "away": "Darmstadt 98"
+  },
+  {
+    "match_id": "3895060",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-08-26",
+    "home": "Borussia M\u00f6nchengladbach",
+    "away": "Bayer Leverkusen"
+  },
+  {
+    "match_id": "3895052",
+    "competition": "1. Bundesliga",
+    "season": "2023/2024",
+    "gender": "male",
+    "date": "2023-08-19",
+    "home": "Bayer Leverkusen",
+    "away": "RB Leipzig"
+  },
+  {
+    "match_id": "3923880",
+    "competition": "African Cup of Nations",
+    "season": "2023",
+    "gender": "male",
+    "date": "2024-02-10",
+    "home": "South Africa",
+    "away": "Congo DR"
+  },
+  {
+    "match_id": "3857276",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-01",
+    "home": "Canada",
+    "away": "Morocco"
+  },
+  {
+    "match_id": "3857271",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-21",
+    "home": "England",
+    "away": "Iran"
+  },
+  {
+    "match_id": "3857296",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-01",
+    "home": "Croatia",
+    "away": "Belgium"
+  },
+  {
+    "match_id": "3857274",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-25",
+    "home": "Netherlands",
+    "away": "Ecuador"
+  },
+  {
+    "match_id": "3857255",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-01",
+    "home": "Japan",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3857272",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-25",
+    "home": "England",
+    "away": "United States"
+  },
+  {
+    "match_id": "3857278",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-29",
+    "home": "Iran",
+    "away": "United States"
+  },
+  {
+    "match_id": "3857277",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-23",
+    "home": "Morocco",
+    "away": "Croatia"
+  },
+  {
+    "match_id": "3857273",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-25",
+    "home": "Wales",
+    "away": "Iran"
+  },
+  {
+    "match_id": "3857275",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-30",
+    "home": "Tunisia",
+    "away": "France"
+  },
+  {
+    "match_id": "3857261",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-29",
+    "home": "Wales",
+    "away": "England"
+  },
+  {
+    "match_id": "3857290",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-24",
+    "home": "Switzerland",
+    "away": "Cameroon"
+  },
+  {
+    "match_id": "3857298",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-24",
+    "home": "Portugal",
+    "away": "Ghana"
+  },
+  {
+    "match_id": "3857285",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-21",
+    "home": "Senegal",
+    "away": "Netherlands"
+  },
+  {
+    "match_id": "3857282",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-21",
+    "home": "United States",
+    "away": "Wales"
+  },
+  {
+    "match_id": "3857297",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-26",
+    "home": "Poland",
+    "away": "Saudi Arabia"
+  },
+  {
+    "match_id": "3857294",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-29",
+    "home": "Netherlands",
+    "away": "Qatar"
+  },
+  {
+    "match_id": "3857266",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-26",
+    "home": "France",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3857284",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-23",
+    "home": "Germany",
+    "away": "Japan"
+  },
+  {
+    "match_id": "3857254",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-22",
+    "home": "Denmark",
+    "away": "Tunisia"
+  },
+  {
+    "match_id": "3857265",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-22",
+    "home": "Mexico",
+    "away": "Poland"
+  },
+  {
+    "match_id": "3857301",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-25",
+    "home": "Qatar",
+    "away": "Senegal"
+  },
+  {
+    "match_id": "3857268",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-23",
+    "home": "Belgium",
+    "away": "Canada"
+  },
+  {
+    "match_id": "3857269",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-28",
+    "home": "Brazil",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3869321",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-09",
+    "home": "Netherlands",
+    "away": "Argentina"
+  },
+  {
+    "match_id": "3857292",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-01",
+    "home": "Costa Rica",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3857295",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-27",
+    "home": "Japan",
+    "away": "Costa Rica"
+  },
+  {
+    "match_id": "3869685",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-18",
+    "home": "Argentina",
+    "away": "France"
+  },
+  {
+    "match_id": "3869684",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-17",
+    "home": "Croatia",
+    "away": "Morocco"
+  },
+  {
+    "match_id": "3857256",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-02",
+    "home": "Serbia",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3869151",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-03",
+    "home": "Argentina",
+    "away": "Australia"
+  },
+  {
+    "match_id": "3857257",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-30",
+    "home": "Australia",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3857258",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-24",
+    "home": "Brazil",
+    "away": "Serbia"
+  },
+  {
+    "match_id": "3857288",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-26",
+    "home": "Tunisia",
+    "away": "Australia"
+  },
+  {
+    "match_id": "3857267",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-29",
+    "home": "Ecuador",
+    "away": "Senegal"
+  },
+  {
+    "match_id": "3857287",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-24",
+    "home": "Uruguay",
+    "away": "South Korea"
+  },
+  {
+    "match_id": "3869486",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-10",
+    "home": "Morocco",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3857260",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-30",
+    "home": "Saudi Arabia",
+    "away": "Mexico"
+  },
+  {
+    "match_id": "3857264",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-30",
+    "home": "Poland",
+    "away": "Argentina"
+  },
+  {
+    "match_id": "3857289",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-26",
+    "home": "Argentina",
+    "away": "Mexico"
+  },
+  {
+    "match_id": "3869254",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-06",
+    "home": "Portugal",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3869118",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-04",
+    "home": "England",
+    "away": "Senegal"
+  },
+  {
+    "match_id": "3869519",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-13",
+    "home": "Argentina",
+    "away": "Croatia"
+  },
+  {
+    "match_id": "3869354",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-10",
+    "home": "England",
+    "away": "France"
+  },
+  {
+    "match_id": "3869552",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-14",
+    "home": "France",
+    "away": "Morocco"
+  },
+  {
+    "match_id": "3869420",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-09",
+    "home": "Croatia",
+    "away": "Brazil"
+  },
+  {
+    "match_id": "3869220",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-06",
+    "home": "Morocco",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3869219",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-05",
+    "home": "Japan",
+    "away": "Croatia"
+  },
+  {
+    "match_id": "3869253",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-05",
+    "home": "Brazil",
+    "away": "South Korea"
+  },
+  {
+    "match_id": "3869152",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-04",
+    "home": "France",
+    "away": "Poland"
+  },
+  {
+    "match_id": "3869117",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-03",
+    "home": "Netherlands",
+    "away": "United States"
+  },
+  {
+    "match_id": "3857270",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-28",
+    "home": "Portugal",
+    "away": "Uruguay"
+  },
+  {
+    "match_id": "3857263",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-27",
+    "home": "Spain",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3857259",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-28",
+    "home": "Cameroon",
+    "away": "Serbia"
+  },
+  {
+    "match_id": "3857283",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-27",
+    "home": "Belgium",
+    "away": "Morocco"
+  },
+  {
+    "match_id": "3857286",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-20",
+    "home": "Qatar",
+    "away": "Ecuador"
+  },
+  {
+    "match_id": "3857300",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-22",
+    "home": "Argentina",
+    "away": "Saudi Arabia"
+  },
+  {
+    "match_id": "3857299",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-28",
+    "home": "South Korea",
+    "away": "Ghana"
+  },
+  {
+    "match_id": "3857293",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-02",
+    "home": "Ghana",
+    "away": "Uruguay"
+  },
+  {
+    "match_id": "3857291",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-23",
+    "home": "Spain",
+    "away": "Costa Rica"
+  },
+  {
+    "match_id": "3857281",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-27",
+    "home": "Croatia",
+    "away": "Canada"
+  },
+  {
+    "match_id": "3857280",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-02",
+    "home": "Cameroon",
+    "away": "Brazil"
+  },
+  {
+    "match_id": "3857279",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-11-22",
+    "home": "France",
+    "away": "Australia"
+  },
+  {
+    "match_id": "3857262",
+    "competition": "FIFA World Cup",
+    "season": "2022",
+    "gender": "male",
+    "date": "2022-12-02",
+    "home": "South Korea",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3773386",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-10-31",
+    "home": "Deportivo Alav\u00e9s",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773565",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-01-09",
+    "home": "Granada",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773457",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-05-16",
+    "home": "Barcelona",
+    "away": "Celta Vigo"
+  },
+  {
+    "match_id": "3773631",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-02-07",
+    "home": "Real Betis",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773665",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-03-06",
+    "home": "Osasuna",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773497",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-04-10",
+    "home": "Real Madrid",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773660",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-12-13",
+    "home": "Barcelona",
+    "away": "Levante UD"
+  },
+  {
+    "match_id": "3773593",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-09-27",
+    "home": "Barcelona",
+    "away": "Villarreal"
+  },
+  {
+    "match_id": "3773466",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-10-01",
+    "home": "Celta Vigo",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773585",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-10-24",
+    "home": "Barcelona",
+    "away": "Real Madrid"
+  },
+  {
+    "match_id": "3773552",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-01-03",
+    "home": "Huesca",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773672",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-10-04",
+    "home": "Barcelona",
+    "away": "Sevilla"
+  },
+  {
+    "match_id": "3773587",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-10-17",
+    "home": "Getafe",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773656",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-11-21",
+    "home": "Atl\u00e9tico Madrid",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773377",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-12-19",
+    "home": "Barcelona",
+    "away": "Valencia"
+  },
+  {
+    "match_id": "3773586",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-04-29",
+    "home": "Barcelona",
+    "away": "Granada"
+  },
+  {
+    "match_id": "3773372",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-05-08",
+    "home": "Barcelona",
+    "away": "Atl\u00e9tico Madrid"
+  },
+  {
+    "match_id": "3773387",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-05-11",
+    "home": "Levante UD",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773695",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-05-02",
+    "home": "Valencia",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773369",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-03-15",
+    "home": "Barcelona",
+    "away": "Huesca"
+  },
+  {
+    "match_id": "3773661",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-04-22",
+    "home": "Barcelona",
+    "away": "Getafe"
+  },
+  {
+    "match_id": "3773597",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-03-21",
+    "home": "Real Sociedad",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773523",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-12-16",
+    "home": "Barcelona",
+    "away": "Real Sociedad"
+  },
+  {
+    "match_id": "3773571",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-12-22",
+    "home": "Real Valladolid",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773428",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-12-05",
+    "home": "C\u00e1diz",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3764661",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-01-06",
+    "home": "Athletic Club",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773526",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-02-13",
+    "home": "Barcelona",
+    "away": "Deportivo Alav\u00e9s"
+  },
+  {
+    "match_id": "3773474",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-04-05",
+    "home": "Barcelona",
+    "away": "Real Valladolid"
+  },
+  {
+    "match_id": "3773625",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-02-27",
+    "home": "Sevilla",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773403",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-01-31",
+    "home": "Barcelona",
+    "away": "Athletic Club"
+  },
+  {
+    "match_id": "3773547",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-11-29",
+    "home": "Barcelona",
+    "away": "Osasuna"
+  },
+  {
+    "match_id": "3773415",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-02-21",
+    "home": "Barcelona",
+    "away": "C\u00e1diz"
+  },
+  {
+    "match_id": "3764440",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-02-24",
+    "home": "Barcelona",
+    "away": "Elche"
+  },
+  {
+    "match_id": "3773689",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2021-04-25",
+    "home": "Villarreal",
+    "away": "Barcelona"
+  },
+  {
+    "match_id": "3773477",
+    "competition": "La Liga",
+    "season": "2020/2021",
+    "gender": "male",
+    "date": "2020-11-07",
+    "home": "Barcelona",
+    "away": "Real Betis"
+  },
+  {
+    "match_id": "3838017",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-06-03",
+    "home": "Paris Saint-Germain",
+    "away": "Clermont Foot"
+  },
+  {
+    "match_id": "3837987",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-05-13",
+    "home": "Paris Saint-Germain",
+    "away": "AC Ajaccio"
+  },
+  {
+    "match_id": "3837928",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-04-02",
+    "home": "Paris Saint-Germain",
+    "away": "Lyon"
+  },
+  {
+    "match_id": "3837918",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-03-19",
+    "home": "Paris Saint-Germain",
+    "away": "Rennes"
+  },
+  {
+    "match_id": "3837902",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-03-11",
+    "home": "Stade Brestois",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837885",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-02-26",
+    "home": "Olympique de Marseille",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837876",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-02-19",
+    "home": "Paris Saint-Germain",
+    "away": "Lille"
+  },
+  {
+    "match_id": "3837839",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-01-29",
+    "home": "Paris Saint-Germain",
+    "away": "Stade de Reims"
+  },
+  {
+    "match_id": "3837827",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-01-15",
+    "home": "Rennes",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837818",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-01-11",
+    "home": "Paris Saint-Germain",
+    "away": "Angers"
+  },
+  {
+    "match_id": "3837785",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-11-13",
+    "home": "Paris Saint-Germain",
+    "away": "Auxerre"
+  },
+  {
+    "match_id": "3837747",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-10-16",
+    "home": "Paris Saint-Germain",
+    "away": "Olympique de Marseille"
+  },
+  {
+    "match_id": "3837680",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-08-28",
+    "home": "Paris Saint-Germain",
+    "away": "AS Monaco"
+  },
+  {
+    "match_id": "3837659",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-08-13",
+    "home": "Paris Saint-Germain",
+    "away": "Montpellier"
+  },
+  {
+    "match_id": "3837650",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-08-06",
+    "home": "Clermont Foot",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3838004",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-05-27",
+    "home": "Strasbourg",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837998",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-05-21",
+    "home": "Auxerre",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837963",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-04-30",
+    "home": "Paris Saint-Germain",
+    "away": "Lorient"
+  },
+  {
+    "match_id": "3837954",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-04-21",
+    "home": "Angers",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837947",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-04-15",
+    "home": "Paris Saint-Germain",
+    "away": "Lens"
+  },
+  {
+    "match_id": "3837938",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-04-08",
+    "home": "OGC Nice",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837896",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-03-04",
+    "home": "Paris Saint-Germain",
+    "away": "Nantes"
+  },
+  {
+    "match_id": "3837859",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-02-04",
+    "home": "Paris Saint-Germain",
+    "away": "Toulouse"
+  },
+  {
+    "match_id": "3837844",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2023-02-01",
+    "home": "Montpellier",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837771",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-10-29",
+    "home": "Paris Saint-Germain",
+    "away": "Troyes"
+  },
+  {
+    "match_id": "3837752",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-10-21",
+    "home": "AC Ajaccio",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837727",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-10-01",
+    "home": "Paris Saint-Germain",
+    "away": "OGC Nice"
+  },
+  {
+    "match_id": "3837717",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-09-18",
+    "home": "Lyon",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837706",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-09-10",
+    "home": "Paris Saint-Germain",
+    "away": "Stade Brestois"
+  },
+  {
+    "match_id": "3837695",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-09-03",
+    "home": "Nantes",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837683",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-08-31",
+    "home": "Toulouse",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3837662",
+    "competition": "Ligue 1",
+    "season": "2022/2023",
+    "gender": "male",
+    "date": "2022-08-21",
+    "home": "Lille",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802643",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-04-29",
+    "home": "Strasbourg",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3803000",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-04-09",
+    "home": "Clermont Foot",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802802",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-01-23",
+    "home": "Paris Saint-Germain",
+    "away": "Stade de Reims"
+  },
+  {
+    "match_id": "3802696",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-08-29",
+    "home": "Stade de Reims",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802699",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-10-29",
+    "home": "Paris Saint-Germain",
+    "away": "Lille"
+  },
+  {
+    "match_id": "3802685",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-12-04",
+    "home": "Lens",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802665",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-05-14",
+    "home": "Montpellier",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802752",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-09-19",
+    "home": "Paris Saint-Germain",
+    "away": "Lyon"
+  },
+  {
+    "match_id": "3802809",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-10-03",
+    "home": "Rennes",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802676",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-04-23",
+    "home": "Paris Saint-Germain",
+    "away": "Lens"
+  },
+  {
+    "match_id": "3802983",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-04-17",
+    "home": "Paris Saint-Germain",
+    "away": "Olympique de Marseille"
+  },
+  {
+    "match_id": "3802907",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-02-06",
+    "home": "Lille",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802902",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-10-24",
+    "home": "Olympique de Marseille",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802818",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-04-03",
+    "home": "Paris Saint-Germain",
+    "away": "Lorient"
+  },
+  {
+    "match_id": "3802683",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-12-12",
+    "home": "Paris Saint-Germain",
+    "away": "AS Monaco"
+  },
+  {
+    "match_id": "3802690",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-12-22",
+    "home": "Lorient",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802904",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-03-13",
+    "home": "Paris Saint-Germain",
+    "away": "Bordeaux"
+  },
+  {
+    "match_id": "3802837",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-11-28",
+    "home": "Saint-\u00c9tienne",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802984",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-11-20",
+    "home": "Paris Saint-Germain",
+    "away": "Nantes"
+  },
+  {
+    "match_id": "3802805",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-03-05",
+    "home": "OGC Nice",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802709",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-02-26",
+    "home": "Paris Saint-Germain",
+    "away": "Saint-\u00c9tienne"
+  },
+  {
+    "match_id": "3802948",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-05-21",
+    "home": "Paris Saint-Germain",
+    "away": "Metz"
+  },
+  {
+    "match_id": "3802930",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-05-08",
+    "home": "Paris Saint-Germain",
+    "away": "Troyes"
+  },
+  {
+    "match_id": "3802793",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2021-12-01",
+    "home": "Paris Saint-Germain",
+    "away": "OGC Nice"
+  },
+  {
+    "match_id": "3802839",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-02-19",
+    "home": "Nantes",
+    "away": "Paris Saint-Germain"
+  },
+  {
+    "match_id": "3802795",
+    "competition": "Ligue 1",
+    "season": "2021/2022",
+    "gender": "male",
+    "date": "2022-02-11",
+    "home": "Paris Saint-Germain",
+    "away": "Rennes"
+  },
+  {
+    "match_id": "3877115",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-09-21",
+    "home": "Inter Miami",
+    "away": "Toronto FC"
+  },
+  {
+    "match_id": "3877170",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-10-08",
+    "home": "Inter Miami",
+    "away": "Cincinnati"
+  },
+  {
+    "match_id": "3877060",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-08-27",
+    "home": "New York Red Bulls",
+    "away": "Inter Miami"
+  },
+  {
+    "match_id": "3877090",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-09-04",
+    "home": "LAFC",
+    "away": "Inter Miami"
+  },
+  {
+    "match_id": "3877194",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-10-22",
+    "home": "Charlotte",
+    "away": "Inter Miami"
+  },
+  {
+    "match_id": "3877072",
+    "competition": "Major League Soccer",
+    "season": "2023",
+    "gender": "male",
+    "date": "2023-08-31",
+    "home": "Inter Miami",
+    "away": "Nashville SC"
+  },
+  {
+    "match_id": "3930166",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-18",
+    "home": "Portugal",
+    "away": "Czech Republic"
+  },
+  {
+    "match_id": "3930159",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-15",
+    "home": "Hungary",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3930163",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-16",
+    "home": "Serbia",
+    "away": "England"
+  },
+  {
+    "match_id": "3930181",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-25",
+    "home": "England",
+    "away": "Slovenia"
+  },
+  {
+    "match_id": "3930178",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-24",
+    "home": "Croatia",
+    "away": "Italy"
+  },
+  {
+    "match_id": "3930160",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-15",
+    "home": "Spain",
+    "away": "Croatia"
+  },
+  {
+    "match_id": "3930170",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-20",
+    "home": "Slovenia",
+    "away": "Serbia"
+  },
+  {
+    "match_id": "3938643",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-25",
+    "home": "France",
+    "away": "Poland"
+  },
+  {
+    "match_id": "3938641",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-21",
+    "home": "Poland",
+    "away": "Austria"
+  },
+  {
+    "match_id": "3938642",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-22",
+    "home": "Georgia",
+    "away": "Czech Republic"
+  },
+  {
+    "match_id": "3938639",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-18",
+    "home": "Turkey",
+    "away": "Georgia"
+  },
+  {
+    "match_id": "3938638",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-17",
+    "home": "Romania",
+    "away": "Ukraine"
+  },
+  {
+    "match_id": "3938640",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-21",
+    "home": "Slovakia",
+    "away": "Ukraine"
+  },
+  {
+    "match_id": "3938637",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-16",
+    "home": "Poland",
+    "away": "Netherlands"
+  },
+  {
+    "match_id": "3938644",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-26",
+    "home": "Georgia",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3941019",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-01",
+    "home": "France",
+    "away": "Belgium"
+  },
+  {
+    "match_id": "3942227",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-06",
+    "home": "England",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3930174",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-22",
+    "home": "Turkey",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3930162",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-16",
+    "home": "Slovenia",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3930176",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-23",
+    "home": "Switzerland",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3930169",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-19",
+    "home": "Scotland",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3942819",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-10",
+    "home": "Netherlands",
+    "away": "England"
+  },
+  {
+    "match_id": "3943043",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-14",
+    "home": "Spain",
+    "away": "England"
+  },
+  {
+    "match_id": "3942752",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-09",
+    "home": "Spain",
+    "away": "France"
+  },
+  {
+    "match_id": "3942382",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-06",
+    "home": "Netherlands",
+    "away": "Turkey"
+  },
+  {
+    "match_id": "3942349",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-05",
+    "home": "Portugal",
+    "away": "France"
+  },
+  {
+    "match_id": "3930180",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-25",
+    "home": "Netherlands",
+    "away": "Austria"
+  },
+  {
+    "match_id": "3930171",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-20",
+    "home": "Denmark",
+    "away": "England"
+  },
+  {
+    "match_id": "3942226",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-05",
+    "home": "Spain",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3938645",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-26",
+    "home": "Ukraine",
+    "away": "Belgium"
+  },
+  {
+    "match_id": "3930184",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-26",
+    "home": "Czech Republic",
+    "away": "Turkey"
+  },
+  {
+    "match_id": "3941022",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-02",
+    "home": "Austria",
+    "away": "Turkey"
+  },
+  {
+    "match_id": "3941021",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-02",
+    "home": "Romania",
+    "away": "Netherlands"
+  },
+  {
+    "match_id": "3941020",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-07-01",
+    "home": "Portugal",
+    "away": "Slovenia"
+  },
+  {
+    "match_id": "3941018",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-30",
+    "home": "Spain",
+    "away": "Georgia"
+  },
+  {
+    "match_id": "3941017",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-30",
+    "home": "England",
+    "away": "Slovakia"
+  },
+  {
+    "match_id": "3930182",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-25",
+    "home": "Denmark",
+    "away": "Serbia"
+  },
+  {
+    "match_id": "3930179",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-24",
+    "home": "Albania",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3940983",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-29",
+    "home": "Germany",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3940878",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-29",
+    "home": "Switzerland",
+    "away": "Italy"
+  },
+  {
+    "match_id": "3930177",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-23",
+    "home": "Scotland",
+    "away": "Hungary"
+  },
+  {
+    "match_id": "3930173",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-21",
+    "home": "Netherlands",
+    "away": "France"
+  },
+  {
+    "match_id": "3930172",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-20",
+    "home": "Spain",
+    "away": "Italy"
+  },
+  {
+    "match_id": "3930167",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-19",
+    "home": "Croatia",
+    "away": "Albania"
+  },
+  {
+    "match_id": "3930168",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-19",
+    "home": "Germany",
+    "away": "Hungary"
+  },
+  {
+    "match_id": "3930165",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-17",
+    "home": "Austria",
+    "away": "France"
+  },
+  {
+    "match_id": "3930164",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-17",
+    "home": "Belgium",
+    "away": "Slovakia"
+  },
+  {
+    "match_id": "3930161",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-15",
+    "home": "Italy",
+    "away": "Albania"
+  },
+  {
+    "match_id": "3930183",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-26",
+    "home": "Slovakia",
+    "away": "Romania"
+  },
+  {
+    "match_id": "3930175",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-22",
+    "home": "Belgium",
+    "away": "Romania"
+  },
+  {
+    "match_id": "3930158",
+    "competition": "UEFA Euro",
+    "season": "2024",
+    "gender": "male",
+    "date": "2024-06-14",
+    "home": "Germany",
+    "away": "Scotland"
+  },
+  {
+    "match_id": "3788758",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-17",
+    "home": "Ukraine",
+    "away": "North Macedonia"
+  },
+  {
+    "match_id": "3788773",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-23",
+    "home": "Portugal",
+    "away": "France"
+  },
+  {
+    "match_id": "3788765",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-20",
+    "home": "Switzerland",
+    "away": "Turkey"
+  },
+  {
+    "match_id": "3788761",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-18",
+    "home": "Sweden",
+    "away": "Slovakia"
+  },
+  {
+    "match_id": "3788760",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-18",
+    "home": "Croatia",
+    "away": "Czech Republic"
+  },
+  {
+    "match_id": "3795108",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-02",
+    "home": "Switzerland",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3794687",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-27",
+    "home": "Belgium",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3794690",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-27",
+    "home": "Netherlands",
+    "away": "Czech Republic"
+  },
+  {
+    "match_id": "3794685",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-26",
+    "home": "Italy",
+    "away": "Austria"
+  },
+  {
+    "match_id": "3794692",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-29",
+    "home": "Sweden",
+    "away": "Ukraine"
+  },
+  {
+    "match_id": "3794689",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-26",
+    "home": "Wales",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3795107",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-02",
+    "home": "Belgium",
+    "away": "Italy"
+  },
+  {
+    "match_id": "3795187",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-03",
+    "home": "Ukraine",
+    "away": "England"
+  },
+  {
+    "match_id": "3795220",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-06",
+    "home": "Italy",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3794686",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-28",
+    "home": "Croatia",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3788763",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-19",
+    "home": "Hungary",
+    "away": "France"
+  },
+  {
+    "match_id": "3795506",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-11",
+    "home": "Italy",
+    "away": "England"
+  },
+  {
+    "match_id": "3788769",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-21",
+    "home": "Russia",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3788766",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-20",
+    "home": "Italy",
+    "away": "Wales"
+  },
+  {
+    "match_id": "3788764",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-19",
+    "home": "Portugal",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3788755",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-16",
+    "home": "Turkey",
+    "away": "Wales"
+  },
+  {
+    "match_id": "3788754",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-16",
+    "home": "Italy",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3788762",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-19",
+    "home": "Spain",
+    "away": "Poland"
+  },
+  {
+    "match_id": "3788747",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-13",
+    "home": "Austria",
+    "away": "North Macedonia"
+  },
+  {
+    "match_id": "3788741",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-11",
+    "home": "Turkey",
+    "away": "Italy"
+  },
+  {
+    "match_id": "3795109",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-03",
+    "home": "Czech Republic",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3788770",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-21",
+    "home": "North Macedonia",
+    "away": "Netherlands"
+  },
+  {
+    "match_id": "3794688",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-29",
+    "home": "England",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3788774",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-23",
+    "home": "Germany",
+    "away": "Hungary"
+  },
+  {
+    "match_id": "3788771",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-22",
+    "home": "Croatia",
+    "away": "Scotland"
+  },
+  {
+    "match_id": "3788772",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-22",
+    "home": "Czech Republic",
+    "away": "England"
+  },
+  {
+    "match_id": "3788768",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-21",
+    "home": "Finland",
+    "away": "Belgium"
+  },
+  {
+    "match_id": "3788767",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-21",
+    "home": "Ukraine",
+    "away": "Austria"
+  },
+  {
+    "match_id": "3788753",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-16",
+    "home": "Finland",
+    "away": "Russia"
+  },
+  {
+    "match_id": "3788759",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-18",
+    "home": "England",
+    "away": "Scotland"
+  },
+  {
+    "match_id": "3788757",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-17",
+    "home": "Denmark",
+    "away": "Belgium"
+  },
+  {
+    "match_id": "3788745",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-13",
+    "home": "England",
+    "away": "Croatia"
+  },
+  {
+    "match_id": "3795221",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-07-07",
+    "home": "England",
+    "away": "Denmark"
+  },
+  {
+    "match_id": "3788746",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-13",
+    "home": "Netherlands",
+    "away": "Ukraine"
+  },
+  {
+    "match_id": "3794691",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-28",
+    "home": "France",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3788756",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-17",
+    "home": "Netherlands",
+    "away": "Austria"
+  },
+  {
+    "match_id": "3788749",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-14",
+    "home": "Poland",
+    "away": "Slovakia"
+  },
+  {
+    "match_id": "3788750",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-14",
+    "home": "Spain",
+    "away": "Sweden"
+  },
+  {
+    "match_id": "3788748",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-14",
+    "home": "Scotland",
+    "away": "Czech Republic"
+  },
+  {
+    "match_id": "3788751",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-15",
+    "home": "France",
+    "away": "Germany"
+  },
+  {
+    "match_id": "3788752",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-15",
+    "home": "Hungary",
+    "away": "Portugal"
+  },
+  {
+    "match_id": "3788742",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-12",
+    "home": "Denmark",
+    "away": "Finland"
+  },
+  {
+    "match_id": "3788775",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-23",
+    "home": "Slovakia",
+    "away": "Spain"
+  },
+  {
+    "match_id": "3788776",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-23",
+    "home": "Sweden",
+    "away": "Poland"
+  },
+  {
+    "match_id": "3788743",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-12",
+    "home": "Belgium",
+    "away": "Russia"
+  },
+  {
+    "match_id": "3788744",
+    "competition": "UEFA Euro",
+    "season": "2020",
+    "gender": "male",
+    "date": "2021-06-12",
+    "home": "Wales",
+    "away": "Switzerland"
+  },
+  {
+    "match_id": "3998853",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-10",
+    "home": "Norway Women's",
+    "away": "Iceland Women's"
+  },
+  {
+    "match_id": "3998838",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-03",
+    "home": "Belgium Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3998841",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-04",
+    "home": "Denmark Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3998837",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-02",
+    "home": "Switzerland Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "4020846",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-27",
+    "home": "England Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "4020077",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-23",
+    "home": "Germany Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "4020005",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-22",
+    "home": "England Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "4018357",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-19",
+    "home": "France Women's",
+    "away": "Germany Women's"
+  },
+  {
+    "match_id": "4018356",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-18",
+    "home": "Spain Women's",
+    "away": "Switzerland Women's"
+  },
+  {
+    "match_id": "4018355",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-17",
+    "home": "Sweden Women's",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "4018354",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-16",
+    "home": "Norway Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3998858",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-13",
+    "home": "England Women's",
+    "away": "Wales W"
+  },
+  {
+    "match_id": "3998859",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-13",
+    "home": "Netherlands Women's",
+    "away": "France Women's"
+  },
+  {
+    "match_id": "3998857",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-12",
+    "home": "Poland Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3998856",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-12",
+    "home": "Sweden Women's",
+    "away": "Germany Women's"
+  },
+  {
+    "match_id": "3998855",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-11",
+    "home": "Italy Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3998854",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-11",
+    "home": "Portugal Women's",
+    "away": "Belgium Women's"
+  },
+  {
+    "match_id": "3998852",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-10",
+    "home": "WNT Finland",
+    "away": "Switzerland Women's"
+  },
+  {
+    "match_id": "3998851",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-09",
+    "home": "England Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3998850",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-09",
+    "home": "France Women's",
+    "away": "Wales W"
+  },
+  {
+    "match_id": "3998848",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-08",
+    "home": "Poland Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3998849",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-08",
+    "home": "Germany Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3998846",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-07",
+    "home": "Portugal Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3998847",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-07",
+    "home": "Spain Women's",
+    "away": "Belgium Women's"
+  },
+  {
+    "match_id": "3998844",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-06",
+    "home": "Switzerland Women's",
+    "away": "Iceland Women's"
+  },
+  {
+    "match_id": "3998845",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-06",
+    "home": "Norway Women's",
+    "away": "WNT Finland"
+  },
+  {
+    "match_id": "3998842",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-05",
+    "home": "Wales W",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3998843",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-05",
+    "home": "France Women's",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "3998840",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-04",
+    "home": "Germany Women's",
+    "away": "Poland Women's"
+  },
+  {
+    "match_id": "3998839",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-03",
+    "home": "Spain Women's",
+    "away": "Portugal Women's"
+  },
+  {
+    "match_id": "3998836",
+    "competition": "UEFA Women's Euro",
+    "season": "2025",
+    "gender": "female",
+    "date": "2025-07-02",
+    "home": "Iceland Women's",
+    "away": "WNT Finland"
+  },
+  {
+    "match_id": "3835320",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-07",
+    "home": "Norway Women's",
+    "away": "Northern Ireland W"
+  },
+  {
+    "match_id": "3835326",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-10",
+    "home": "Belgium Women's",
+    "away": "Iceland Women's"
+  },
+  {
+    "match_id": "3835324",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-09",
+    "home": "Netherlands Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3835336",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-15",
+    "home": "Austria Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "3835334",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-14",
+    "home": "Italy Women's",
+    "away": "Iceland Women's"
+  },
+  {
+    "match_id": "3844386",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-22",
+    "home": "Sweden Women's",
+    "away": "Belgium Women's"
+  },
+  {
+    "match_id": "3835327",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-11",
+    "home": "England Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "3835330",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-12",
+    "home": "Germany Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3844385",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-21",
+    "home": "Germany Women's",
+    "away": "Austria Women's"
+  },
+  {
+    "match_id": "3835339",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-17",
+    "home": "Switzerland Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3835331",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-13",
+    "home": "Sweden Women's",
+    "away": "Switzerland Women's"
+  },
+  {
+    "match_id": "3845507",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-27",
+    "home": "Germany Women's",
+    "away": "France Women's"
+  },
+  {
+    "match_id": "3835321",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-08",
+    "home": "Spain Women's",
+    "away": "WNT Finland"
+  },
+  {
+    "match_id": "3844384",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-20",
+    "home": "England Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3847567",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-31",
+    "home": "England Women's",
+    "away": "Germany Women's"
+  },
+  {
+    "match_id": "3845506",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-26",
+    "home": "England Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3835335",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-15",
+    "home": "Northern Ireland W",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "3835323",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-09",
+    "home": "Portugal Women's",
+    "away": "Switzerland Women's"
+  },
+  {
+    "match_id": "3835325",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-10",
+    "home": "France Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3844387",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-23",
+    "home": "France Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3835342",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-18",
+    "home": "Iceland Women's",
+    "away": "France Women's"
+  },
+  {
+    "match_id": "3835337",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-16",
+    "home": "Denmark Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3835338",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-16",
+    "home": "WNT Finland",
+    "away": "Germany Women's"
+  },
+  {
+    "match_id": "3835329",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-12",
+    "home": "Denmark Women's",
+    "away": "WNT Finland"
+  },
+  {
+    "match_id": "3835322",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-08",
+    "home": "Germany Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3835332",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-13",
+    "home": "Netherlands Women's",
+    "away": "Portugal Women's"
+  },
+  {
+    "match_id": "3835341",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-18",
+    "home": "Italy Women's",
+    "away": "Belgium Women's"
+  },
+  {
+    "match_id": "3835340",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-17",
+    "home": "Sweden Women's",
+    "away": "Portugal Women's"
+  },
+  {
+    "match_id": "3835328",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-11",
+    "home": "Austria Women's",
+    "away": "Northern Ireland W"
+  },
+  {
+    "match_id": "3835333",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-14",
+    "home": "France Women's",
+    "away": "Belgium Women's"
+  },
+  {
+    "match_id": "3835319",
+    "competition": "UEFA Women's Euro",
+    "season": "2022",
+    "gender": "female",
+    "date": "2022-07-06",
+    "home": "England Women's",
+    "away": "Austria Women's"
+  },
+  {
+    "match_id": "3893834",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-03",
+    "home": "Morocco Women's",
+    "away": "Colombia Women's"
+  },
+  {
+    "match_id": "3893808",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-27",
+    "home": "United States Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3893818",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-30",
+    "home": "Germany Women's",
+    "away": "Colombia Women's"
+  },
+  {
+    "match_id": "3893795",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-22",
+    "home": "Denmark Women's",
+    "away": "China PR Women's"
+  },
+  {
+    "match_id": "3893825",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-01",
+    "home": "Haiti Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3893798",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-23",
+    "home": "France Women's",
+    "away": "Jamaica Women's"
+  },
+  {
+    "match_id": "3893832",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-02",
+    "home": "Jamaica Women's",
+    "away": "Brazil Women's"
+  },
+  {
+    "match_id": "3893829",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-02",
+    "home": "Panama Women's",
+    "away": "France Women's"
+  },
+  {
+    "match_id": "3893805",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-26",
+    "home": "Japan Women's",
+    "away": "Costa Rica Women's"
+  },
+  {
+    "match_id": "3901734",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-05",
+    "home": "Japan Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "3893802",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-25",
+    "home": "Colombia Women's",
+    "away": "Korea Republic Women's"
+  },
+  {
+    "match_id": "3893799",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-24",
+    "home": "Germany Women's",
+    "away": "Morocco Women's"
+  },
+  {
+    "match_id": "3893824",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-31",
+    "home": "Republic of Ireland Women's",
+    "away": "Nigeria Women's"
+  },
+  {
+    "match_id": "3893827",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-01",
+    "home": "Vietnam Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3893819",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-30",
+    "home": "Korea Republic Women's",
+    "away": "Morocco Women's"
+  },
+  {
+    "match_id": "3893815",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-29",
+    "home": "France Women's",
+    "away": "Brazil Women's"
+  },
+  {
+    "match_id": "3893800",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-24",
+    "home": "Italy Women's",
+    "away": "Argentina Women's"
+  },
+  {
+    "match_id": "3893816",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-29",
+    "home": "Panama Women's",
+    "away": "Jamaica Women's"
+  },
+  {
+    "match_id": "3893830",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-02",
+    "home": "Argentina Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3893833",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-03",
+    "home": "Korea Republic Women's",
+    "away": "Germany Women's"
+  },
+  {
+    "match_id": "3901833",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-08",
+    "home": "France Women's",
+    "away": "Morocco Women's"
+  },
+  {
+    "match_id": "3901736",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-07",
+    "home": "Australia Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3902968",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-12",
+    "home": "Australia Women's",
+    "away": "France Women's"
+  },
+  {
+    "match_id": "3893793",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-22",
+    "home": "Zambia W",
+    "away": "Japan Women's"
+  },
+  {
+    "match_id": "3893826",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-01",
+    "home": "Portugal Women's",
+    "away": "United States Women's"
+  },
+  {
+    "match_id": "3893823",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-31",
+    "home": "Costa Rica Women's",
+    "away": "Zambia W"
+  },
+  {
+    "match_id": "3893813",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-28",
+    "home": "China PR Women's",
+    "away": "Haiti Women's"
+  },
+  {
+    "match_id": "3893790",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-21",
+    "home": "Nigeria Women's",
+    "away": "Canada Women's"
+  },
+  {
+    "match_id": "3893796",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-23",
+    "home": "Sweden Women's",
+    "away": "South Africa Women's"
+  },
+  {
+    "match_id": "3893831",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-02",
+    "home": "South Africa Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3906390",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-20",
+    "home": "Spain Women's",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "3893804",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-25",
+    "home": "Switzerland Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "3893791",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-21",
+    "home": "Spain Women's",
+    "away": "Costa Rica Women's"
+  },
+  {
+    "match_id": "3901733",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-05",
+    "home": "Switzerland Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3893810",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-27",
+    "home": "Portugal Women's",
+    "away": "Vietnam Women's"
+  },
+  {
+    "match_id": "3893787",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-20",
+    "home": "New Zealand Women's",
+    "away": "Norway Women's"
+  },
+  {
+    "match_id": "3893820",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-30",
+    "home": "Norway Women's",
+    "away": "Philippines Women's"
+  },
+  {
+    "match_id": "3893817",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-30",
+    "home": "Switzerland Women's",
+    "away": "New Zealand Women's"
+  },
+  {
+    "match_id": "3904629",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-16",
+    "home": "Australia Women's",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "3906389",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-19",
+    "home": "Sweden Women's",
+    "away": "Australia Women's"
+  },
+  {
+    "match_id": "3893821",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-31",
+    "home": "Canada Women's",
+    "away": "Australia Women's"
+  },
+  {
+    "match_id": "3904628",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-15",
+    "home": "Spain Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3893806",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-26",
+    "home": "Spain Women's",
+    "away": "Zambia W"
+  },
+  {
+    "match_id": "3893801",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-24",
+    "home": "Brazil Women's",
+    "away": "Panama Women's"
+  },
+  {
+    "match_id": "3893797",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-23",
+    "home": "Netherlands Women's",
+    "away": "Portugal Women's"
+  },
+  {
+    "match_id": "3893822",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-31",
+    "home": "Japan Women's",
+    "away": "Spain Women's"
+  },
+  {
+    "match_id": "3893814",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-29",
+    "home": "Sweden Women's",
+    "away": "Italy Women's"
+  },
+  {
+    "match_id": "3901832",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-08",
+    "home": "Colombia Women's",
+    "away": "Jamaica Women's"
+  },
+  {
+    "match_id": "3902967",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-12",
+    "home": "England Women's",
+    "away": "Colombia Women's"
+  },
+  {
+    "match_id": "3901797",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-06",
+    "home": "Sweden Women's",
+    "away": "United States Women's"
+  },
+  {
+    "match_id": "3901796",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-06",
+    "home": "Netherlands Women's",
+    "away": "South Africa Women's"
+  },
+  {
+    "match_id": "3902240",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-11",
+    "home": "Spain Women's",
+    "away": "Netherlands Women's"
+  },
+  {
+    "match_id": "3902239",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-11",
+    "home": "Japan Women's",
+    "away": "Sweden Women's"
+  },
+  {
+    "match_id": "3901735",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-07",
+    "home": "England Women's",
+    "away": "Nigeria Women's"
+  },
+  {
+    "match_id": "3893811",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-28",
+    "home": "England Women's",
+    "away": "Denmark Women's"
+  },
+  {
+    "match_id": "3893812",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-28",
+    "home": "Argentina Women's",
+    "away": "South Africa Women's"
+  },
+  {
+    "match_id": "3893809",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-27",
+    "home": "Australia Women's",
+    "away": "Nigeria Women's"
+  },
+  {
+    "match_id": "3893807",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-26",
+    "home": "Canada Women's",
+    "away": "Republic of Ireland Women's"
+  },
+  {
+    "match_id": "3893788",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-20",
+    "home": "Australia Women's",
+    "away": "Republic of Ireland Women's"
+  },
+  {
+    "match_id": "3893789",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-21",
+    "home": "Philippines Women's",
+    "away": "Switzerland Women's"
+  },
+  {
+    "match_id": "3893794",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-22",
+    "home": "England Women's",
+    "away": "Haiti Women's"
+  },
+  {
+    "match_id": "3893792",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-22",
+    "home": "United States Women's",
+    "away": "Vietnam Women's"
+  },
+  {
+    "match_id": "3893828",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-08-01",
+    "home": "China PR Women's",
+    "away": "England Women's"
+  },
+  {
+    "match_id": "3893803",
+    "competition": "Women's World Cup",
+    "season": "2023",
+    "gender": "female",
+    "date": "2023-07-25",
+    "home": "New Zealand Women's",
+    "away": "Philippines Women's"
+  }
+]
