@@ -1,0 +1,135 @@
+{
+  "overall": {
+    "label": "ALL",
+    "on_ball": 829843,
+    "framed": 718274,
+    "pct_framed": 86.6,
+    "mean_opponents": 8.0,
+    "pct_below_6": 14.6,
+    "pct_all_11": 7.0
+  },
+  "by_gender": [
+    {
+      "label": "female",
+      "on_ball": 216775,
+      "framed": 192043,
+      "pct_framed": 88.6,
+      "mean_opponents": 7.11,
+      "pct_below_6": 23.7,
+      "pct_all_11": 3.6
+    },
+    {
+      "label": "male",
+      "on_ball": 613068,
+      "framed": 526231,
+      "pct_framed": 85.8,
+      "mean_opponents": 8.33,
+      "pct_below_6": 11.3,
+      "pct_all_11": 8.2
+    }
+  ],
+  "by_competition": [
+    {
+      "label": "FIFA World Cup 2022",
+      "on_ball": 125566,
+      "framed": 109722,
+      "pct_framed": 87.4,
+      "mean_opponents": 7.66,
+      "pct_below_6": 18.6,
+      "pct_all_11": 4.9
+    },
+    {
+      "label": "Women's World Cup 2023",
+      "on_ball": 110393,
+      "framed": 98344,
+      "pct_framed": 89.1,
+      "mean_opponents": 7.04,
+      "pct_below_6": 24.5,
+      "pct_all_11": 3.0
+    },
+    {
+      "label": "UEFA Euro 2020",
+      "on_ball": 101385,
+      "framed": 88360,
+      "pct_framed": 87.2,
+      "mean_opponents": 7.78,
+      "pct_below_6": 17.1,
+      "pct_all_11": 5.9
+    },
+    {
+      "label": "UEFA Euro 2024",
+      "on_ball": 100674,
+      "framed": 88969,
+      "pct_framed": 88.4,
+      "mean_opponents": 8.46,
+      "pct_below_6": 9.9,
+      "pct_all_11": 9.7
+    },
+    {
+      "label": "La Liga 2020/2021",
+      "on_ball": 75282,
+      "framed": 70379,
+      "pct_framed": 93.5,
+      "mean_opponents": 8.87,
+      "pct_below_6": 6.0,
+      "pct_all_11": 10.7
+    },
+    {
+      "label": "1. Bundesliga 2023/2024",
+      "on_ball": 73412,
+      "framed": 57988,
+      "pct_framed": 79.0,
+      "mean_opponents": 8.36,
+      "pct_below_6": 10.0,
+      "pct_all_11": 10.0
+    },
+    {
+      "label": "Ligue 1 2022/2023",
+      "on_ball": 70148,
+      "framed": 58782,
+      "pct_framed": 83.8,
+      "mean_opponents": 9.1,
+      "pct_below_6": 3.7,
+      "pct_all_11": 11.2
+    },
+    {
+      "label": "Ligue 1 2021/2022",
+      "on_ball": 55201,
+      "framed": 47042,
+      "pct_framed": 85.2,
+      "mean_opponents": 8.95,
+      "pct_below_6": 4.5,
+      "pct_all_11": 8.8
+    },
+    {
+      "label": "UEFA Women's Euro 2025",
+      "on_ball": 53953,
+      "framed": 46573,
+      "pct_framed": 86.3,
+      "mean_opponents": 7.39,
+      "pct_below_6": 20.3,
+      "pct_all_11": 4.7
+    },
+    {
+      "label": "UEFA Women's Euro 2022",
+      "on_ball": 52429,
+      "framed": 47126,
+      "pct_framed": 89.9,
+      "mean_opponents": 6.99,
+      "pct_below_6": 25.2,
+      "pct_all_11": 3.6
+    },
+    {
+      "label": "Major League Soccer 2023",
+      "on_ball": 11400,
+      "framed": 4989,
+      "pct_framed": 43.8,
+      "mean_opponents": 7.15,
+      "pct_below_6": 20.6,
+      "pct_all_11": 2.7
+    }
+  ],
+  "skipped": [
+    "3845506"
+  ]
+}
