@@ -1,30 +1,6 @@
 {
   "rows": [
     {
-      "competition": "1. Bundesliga",
-      "season": "2023/2024",
-      "gender": "male",
-      "matches": 34,
-      "events": 137765,
-      "on_ball": 73412,
-      "shots": 916,
-      "frames": 118607,
-      "mean_visible": 16.47068048260221,
-      "pct_frames_lt_16": 33.864780324938664
-    },
-    {
-      "competition": "African Cup of Nations",
-      "season": "2023",
-      "gender": "male",
-      "matches": 1,
-      "events": 3374,
-      "on_ball": 1763,
-      "shots": 33,
-      "frames": 1,
-      "mean_visible": 13,
-      "pct_frames_lt_16": 100.0
-    },
-    {
       "competition": "FIFA World Cup",
       "season": "2022",
       "gender": "male",
@@ -33,104 +9,8 @@
       "on_ball": 125566,
       "shots": 1494,
       "frames": 203882,
-      "mean_visible": 15.13032047949304,
-      "pct_frames_lt_16": 48.404469251822135
-    },
-    {
-      "competition": "La Liga",
-      "season": "2020/2021",
-      "gender": "male",
-      "matches": 35,
-      "events": 139030,
-      "on_ball": 75282,
-      "shots": 839,
-      "frames": 128840,
-      "mean_visible": 16.935369450481218,
-      "pct_frames_lt_16": 26.968332815895685
-    },
-    {
-      "competition": "Ligue 1",
-      "season": "2021/2022",
-      "gender": "male",
-      "matches": 26,
-      "events": 101766,
-      "on_ball": 55201,
-      "shots": 681,
-      "frames": 86352,
-      "mean_visible": 17.09022373540856,
-      "pct_frames_lt_16": 26.459143968871594
-    },
-    {
-      "competition": "Ligue 1",
-      "season": "2022/2023",
-      "gender": "male",
-      "matches": 32,
-      "events": 129490,
-      "on_ball": 70148,
-      "shots": 851,
-      "frames": 111770,
-      "mean_visible": 17.453305896036504,
-      "pct_frames_lt_16": 21.666815782410307
-    },
-    {
-      "competition": "Major League Soccer",
-      "season": "2023",
-      "gender": "male",
-      "matches": 6,
-      "events": 21786,
-      "on_ball": 11400,
-      "shots": 146,
-      "frames": 19679,
-      "mean_visible": 13.871690634686722,
-      "pct_frames_lt_16": 66.72086996290462
-    },
-    {
-      "competition": "UEFA Euro",
-      "season": "2020",
-      "gender": "male",
-      "matches": 51,
-      "events": 192664,
-      "on_ball": 101385,
-      "shots": 1289,
-      "frames": 166871,
-      "mean_visible": 15.210965356472965,
-      "pct_frames_lt_16": 49.22125474168669
-    },
-    {
-      "competition": "UEFA Euro",
-      "season": "2024",
-      "gender": "male",
-      "matches": 51,
-      "events": 187924,
-      "on_ball": 100674,
-      "shots": 1340,
-      "frames": 164530,
-      "mean_visible": 16.404297088676838,
-      "pct_frames_lt_16": 33.57807086853462
-    },
-    {
-      "competition": "UEFA Women's Euro",
-      "season": "2022",
-      "gender": "female",
-      "matches": 30,
-      "events": 102046,
-      "on_ball": 52429,
-      "shots": 853,
-      "frames": 90850,
-      "mean_visible": 13.893021463951568,
-      "pct_frames_lt_16": 65.64887176664833
-    },
-    {
-      "competition": "UEFA Women's Euro",
-      "season": "2025",
-      "gender": "female",
-      "matches": 31,
-      "events": 105658,
-      "on_ball": 53953,
-      "shots": 913,
-      "frames": 90559,
-      "mean_visible": 14.68556410737751,
-      "pct_frames_lt_16": 54.621848739495796
+      "mean_visible": 15.13,
+      "pct_frames_below_16": 48.4
     },
     {
       "competition": "Women's World Cup",
@@ -141,15 +21,129 @@
       "on_ball": 110393,
       "shots": 1678,
       "frames": 199526,
-      "mean_visible": 14.097260507402543,
-      "pct_frames_lt_16": 63.80622074316129
+      "mean_visible": 14.1,
+      "pct_frames_below_16": 63.8
+    },
+    {
+      "competition": "UEFA Euro",
+      "season": "2024",
+      "gender": "male",
+      "matches": 51,
+      "events": 187924,
+      "on_ball": 100674,
+      "shots": 1340,
+      "frames": 164530,
+      "mean_visible": 16.4,
+      "pct_frames_below_16": 33.6
+    },
+    {
+      "competition": "UEFA Euro",
+      "season": "2020",
+      "gender": "male",
+      "matches": 51,
+      "events": 192664,
+      "on_ball": 101385,
+      "shots": 1289,
+      "frames": 166871,
+      "mean_visible": 15.21,
+      "pct_frames_below_16": 49.2
+    },
+    {
+      "competition": "La Liga",
+      "season": "2020/2021",
+      "gender": "male",
+      "matches": 35,
+      "events": 139030,
+      "on_ball": 75282,
+      "shots": 839,
+      "frames": 128840,
+      "mean_visible": 16.94,
+      "pct_frames_below_16": 27.0
+    },
+    {
+      "competition": "1. Bundesliga",
+      "season": "2023/2024",
+      "gender": "male",
+      "matches": 34,
+      "events": 137765,
+      "on_ball": 73412,
+      "shots": 916,
+      "frames": 118607,
+      "mean_visible": 16.47,
+      "pct_frames_below_16": 33.9
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2022/2023",
+      "gender": "male",
+      "matches": 32,
+      "events": 129490,
+      "on_ball": 70148,
+      "shots": 851,
+      "frames": 111770,
+      "mean_visible": 17.45,
+      "pct_frames_below_16": 21.7
+    },
+    {
+      "competition": "UEFA Women's Euro",
+      "season": "2025",
+      "gender": "female",
+      "matches": 31,
+      "events": 105658,
+      "on_ball": 53953,
+      "shots": 913,
+      "frames": 90559,
+      "mean_visible": 14.69,
+      "pct_frames_below_16": 54.6
+    },
+    {
+      "competition": "UEFA Women's Euro",
+      "season": "2022",
+      "gender": "female",
+      "matches": 30,
+      "events": 102046,
+      "on_ball": 52429,
+      "shots": 853,
+      "frames": 90850,
+      "mean_visible": 13.89,
+      "pct_frames_below_16": 65.6
+    },
+    {
+      "competition": "Ligue 1",
+      "season": "2021/2022",
+      "gender": "male",
+      "matches": 26,
+      "events": 101766,
+      "on_ball": 55201,
+      "shots": 681,
+      "frames": 86352,
+      "mean_visible": 17.09,
+      "pct_frames_below_16": 26.5
+    },
+    {
+      "competition": "Major League Soccer",
+      "season": "2023",
+      "gender": "male",
+      "matches": 6,
+      "events": 21786,
+      "on_ball": 11400,
+      "shots": 146,
+      "frames": 19679,
+      "mean_visible": 13.87,
+      "pct_frames_below_16": 66.7
     }
   ],
   "totals": {
-    "matches": 425,
-    "events": 1582258,
-    "on_ball": 831606,
-    "shots": 11033,
-    "frames": 1381467
-  }
+    "matches": 424,
+    "events": 1578884,
+    "on_ball": 829843,
+    "shots": 11000,
+    "frames": 1381466
+  },
+  "excluded_corrupt": [
+    "3845506 (UEFA Women's Euro 2022)"
+  ],
+  "excluded_by_policy": [
+    "African Cup of Nations 2023 - advertises 360 coverage but contains 1 frame"
+  ]
 }

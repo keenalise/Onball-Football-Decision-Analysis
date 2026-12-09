@@ -24,20 +24,26 @@ faced, independently of how it turned out. It reconstructs the realistic options
 at the moment of the decision, values each on a common scale, and scores the chosen action
 against that distribution.
 
-## Problem statement
+## Design and development aim
 
-Possession-value models (xT, VAEP, EPV) improved on raw outcome statistics, but they share
-a structural property with what they replaced: **they value the action that was played,
-without reference to the actions that were available.** They estimate a function of the
-realised transition `V(s′) − V(s)`, not the action-value function `Q(s,a)` over the
-feasible set `𝒜(s)`. Without `Q` over `𝒜(s)`, "was this the right choice?" cannot be posed.
+**Aim.** To design, build and rigorously validate a model that evaluates the quality of a
+footballer's in-game decisions by comparing the value of the action they took against the
+values of the realistic alternatives available at that same moment — producing a score that
+reflects the *choice* rather than the *result*.
 
-The deeper problem, and the one this thesis treats as central: **decision quality has no
-ground truth.** You never observe what would have happened. So the metric cannot be
-validated by accuracy against a label. *Designing a credible validation strategy for an
-unobservable quantity is the research problem here.*
+The system is designed around three deliberate commitments:
 
-### Objectives
+- **Alternative-aware by construction.** The pipeline reconstructs a feasible action set
+  `𝒜(s)` at every on-ball moment and values each option on one common scale, so the chosen
+  action is always scored in context rather than in isolation.
+- **Validation-first.** Because the target quantity is unobservable, the design treats
+  *evidence that the metric means anything* as a first-class deliverable, not an afterthought
+  — hence separate evaluation paths for meta-metrics, simulator ground truth and an
+  occlusion benchmark.
+- **Honest about its data.** Partial observability is measured and carried through the
+  system as a covariate rather than assumed away.
+
+### Development objectives
 
 1. Build a reproducible pipeline from raw StatsBomb event + 360 data to SPADL actions with
    freeze-frame context.
@@ -51,6 +57,19 @@ unobservable quantity is the research problem here.*
 8. Test cross-domain generalisation: men ↔ women, tournament ↔ league.
 
 Full research design: **[CONTEXT.md](CONTEXT.md)**.
+
+## Problem statement
+
+Possession-value models (xT, VAEP, EPV) improved on raw outcome statistics, but they share
+a structural property with what they replaced: **they value the action that was played,
+without reference to the actions that were available.** They estimate a function of the
+realised transition `V(s′) − V(s)`, not the action-value function `Q(s,a)` over the
+feasible set `𝒜(s)`. Without `Q` over `𝒜(s)`, "was this the right choice?" cannot be posed.
+
+The deeper problem, and the one this thesis treats as central: **decision quality has no
+ground truth.** You never observe what would have happened. So the metric cannot be
+validated by accuracy against a label. *Designing a credible validation strategy for an
+unobservable quantity is the research problem here.*
 
 ## Key features
 

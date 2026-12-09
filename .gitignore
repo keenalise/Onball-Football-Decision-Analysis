@@ -1,4 +1,19 @@
 # ---------------------------------------------------------------------------
+# Working context documents — kept local, not version-controlled.
+#
+# These stay on disk and remain the project's source of truth for anyone (human
+# or AI agent) working in this directory; they are simply not pushed to the
+# remote. README.md IS tracked, so the repository still explains itself.
+#
+# NOTE: .gitignore has no effect on files git already tracks. These three were
+# committed in 0af02d9 and were untracked with `git rm --cached` so that these
+# rules actually apply.
+# ---------------------------------------------------------------------------
+CONTEXT.md
+AGENTS.md
+PROGRESS.md
+
+# ---------------------------------------------------------------------------
 # Secrets — never commit
 # ---------------------------------------------------------------------------
 .env
