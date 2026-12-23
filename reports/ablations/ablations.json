@@ -1,0 +1,1180 @@
+{
+  "random_seed": 42,
+  "source": "/home/keen-alise/Downloads/my projects/Onball footall decision analysis  /reports/decision_quality",
+  "splits": {
+    "validation": {
+      "results": [
+        {
+          "setting": {
+            "name": "baseline",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "learned pi_ref, mean reference, full menu -- the primary result"
+          },
+          "split": "validation",
+          "n_decisions": 73406,
+          "n_candidates": 1258491,
+          "mean_menu_size": 17.144,
+          "dq_mean": 8.97e-06,
+          "dq_std": 0.01035392,
+          "fraction_positive": 0.55584,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 236,
+            "mean_correlation": 0.147773,
+            "std_correlation": 0.046701,
+            "spearman_brown": 0.257495,
+            "shuffled_mean": -0.012942,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 236,
+              "correlation": 0.184628,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 236,
+              "correlation": 0.323183,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 236,
+              "correlation": 0.066094,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00222608,
+            "pass": -0.00187695,
+            "shoot": 0.00018978
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_p75",
+            "reference_mode": "p75",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "a demanding but not maximal reference"
+          },
+          "split": "validation",
+          "n_decisions": 73406,
+          "n_candidates": 1258491,
+          "mean_menu_size": 17.144,
+          "dq_mean": -0.0030912,
+          "dq_std": 0.01456778,
+          "fraction_positive": 0.229586,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 236,
+            "mean_correlation": 0.299216,
+            "std_correlation": 0.041422,
+            "spearman_brown": 0.46061,
+            "shuffled_mean": -0.002882,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 236,
+              "correlation": -0.261459,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 236,
+              "correlation": -0.125245,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 236,
+              "correlation": -0.092499,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": -0.00020724,
+            "pass": -0.00533986,
+            "shoot": -0.01166783
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_max",
+            "reference_mode": "max",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "the original proposal's definition; included to demonstrate the upward bias of a maximum over noisy estimates (CONTEXT.md \u00a712)"
+          },
+          "split": "validation",
+          "n_decisions": 73406,
+          "n_candidates": 1258491,
+          "mean_menu_size": 17.144,
+          "dq_mean": -0.01533318,
+          "dq_std": 0.03830654,
+          "fraction_positive": 0.0,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 236,
+            "mean_correlation": 0.806386,
+            "std_correlation": 0.019317,
+            "spearman_brown": 0.892817,
+            "shuffled_mean": -0.0052,
+            "meets_target_0_5": true,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 236,
+              "correlation": -0.806599,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 236,
+              "correlation": -0.863023,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 236,
+              "correlation": -0.364516,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": true,
+          "by_action_type": {
+            "carry": -0.01166293,
+            "pass": -0.01537277,
+            "shoot": -0.1478614
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "uniform_reference",
+            "reference_mode": "mean",
+            "learned_policy": false,
+            "action_types": "all",
+            "rationale": "the reference CONTEXT.md \u00a725 forbids as a headline; included to show what an unlearned policy does to DQ"
+          },
+          "split": "validation",
+          "n_decisions": 73406,
+          "n_candidates": 1258491,
+          "mean_menu_size": 17.144,
+          "dq_mean": 0.00128717,
+          "dq_std": 0.01562094,
+          "fraction_positive": 0.671961,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 236,
+            "mean_correlation": 0.208188,
+            "std_correlation": 0.036705,
+            "spearman_brown": 0.344628,
+            "shuffled_mean": 0.001881,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 236,
+              "correlation": 0.195401,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 236,
+              "correlation": 0.389326,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 236,
+              "correlation": 0.176229,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00394861,
+            "pass": -0.00161578,
+            "shoot": 0.02904322
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_pass_only",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass"
+            ],
+            "rationale": "\u00a713.4's pass-only vs full-menu axis"
+          },
+          "split": "validation",
+          "n_decisions": 39214,
+          "n_candidates": 388371,
+          "mean_menu_size": 9.904,
+          "dq_mean": -6.487e-05,
+          "dq_std": 0.00528412,
+          "fraction_positive": 0.561177,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 147,
+            "mean_correlation": 0.170222,
+            "std_correlation": 0.055593,
+            "spearman_brown": 0.290923,
+            "shuffled_mean": 0.005613,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 147,
+              "correlation": 0.249707,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 147,
+              "correlation": 0.335401,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 147,
+              "correlation": 0.100414,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "pass": -6.487e-05
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_retain",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "shoot"
+            ],
+            "rationale": "drops the one option with no played instances"
+          },
+          "split": "validation",
+          "n_decisions": 73406,
+          "n_candidates": 1185085,
+          "mean_menu_size": 16.144,
+          "dq_mean": 8.97e-06,
+          "dq_std": 0.01035391,
+          "fraction_positive": 0.55584,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 236,
+            "mean_correlation": 0.147768,
+            "std_correlation": 0.046707,
+            "spearman_brown": 0.257488,
+            "shuffled_mean": -0.012936,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 236,
+              "correlation": 0.184628,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 236,
+              "correlation": 0.323183,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 236,
+              "correlation": 0.066094,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00222608,
+            "pass": -0.00187695,
+            "shoot": 0.00018977
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_shot",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "retain"
+            ],
+            "rationale": "drops the option whose success model has the least data"
+          },
+          "split": "validation",
+          "n_decisions": 72496,
+          "n_candidates": 1231679,
+          "mean_menu_size": 16.99,
+          "dq_mean": -4.501e-05,
+          "dq_std": 0.00850214,
+          "fraction_positive": 0.556513,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 235,
+            "mean_correlation": 0.185767,
+            "std_correlation": 0.048787,
+            "spearman_brown": 0.313329,
+            "shuffled_mean": -0.015538,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 235,
+              "correlation": 0.187958,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 235,
+              "correlation": 0.336825,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 235,
+              "correlation": 0.041993,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00215946,
+            "pass": -0.00191601
+          },
+          "notes": []
+        }
+      ],
+      "max_reference_bias": {
+        "available": true,
+        "mean_reference_fraction_positive": 0.55584,
+        "max_reference_fraction_positive": 0.0,
+        "mean_reference_dq_mean": 8.97e-06,
+        "max_reference_dq_mean": -0.01533318,
+        "shift_in_dq_mean": -0.01534215,
+        "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
+      }
+    },
+    "test_in_domain": {
+      "results": [
+        {
+          "setting": {
+            "name": "baseline",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "learned pi_ref, mean reference, full menu -- the primary result"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 100660,
+          "n_candidates": 1735108,
+          "mean_menu_size": 17.237,
+          "dq_mean": -0.00010841,
+          "dq_std": 0.00931904,
+          "fraction_positive": 0.546026,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 372,
+            "mean_correlation": 0.243821,
+            "std_correlation": 0.045415,
+            "spearman_brown": 0.392051,
+            "shuffled_mean": -0.018792,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 372,
+              "correlation": 0.093833,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 372,
+              "correlation": 0.174959,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 372,
+              "correlation": 0.025513,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00183173,
+            "pass": -0.0016736,
+            "shoot": -0.0029944
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_p75",
+            "reference_mode": "p75",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "a demanding but not maximal reference"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 100660,
+          "n_candidates": 1735108,
+          "mean_menu_size": 17.237,
+          "dq_mean": -0.0030991,
+          "dq_std": 0.01479007,
+          "fraction_positive": 0.228999,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 372,
+            "mean_correlation": 0.430366,
+            "std_correlation": 0.027112,
+            "spearman_brown": 0.601757,
+            "shuffled_mean": -0.005491,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 372,
+              "correlation": -0.403235,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 372,
+              "correlation": -0.295976,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 372,
+              "correlation": -0.153552,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": -0.00043577,
+            "pass": -0.00508997,
+            "shoot": -0.01347144
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_max",
+            "reference_mode": "max",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "the original proposal's definition; included to demonstrate the upward bias of a maximum over noisy estimates (CONTEXT.md \u00a712)"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 100660,
+          "n_candidates": 1735108,
+          "mean_menu_size": 17.237,
+          "dq_mean": -0.01443097,
+          "dq_std": 0.03612765,
+          "fraction_positive": 0.0,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 372,
+            "mean_correlation": 0.895469,
+            "std_correlation": 0.007103,
+            "spearman_brown": 0.944852,
+            "shuffled_mean": -0.010616,
+            "meets_target_0_5": true,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 372,
+              "correlation": -0.859189,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 372,
+              "correlation": -0.908034,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 372,
+              "correlation": -0.438782,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": true,
+          "by_action_type": {
+            "carry": -0.01077727,
+            "pass": -0.01429298,
+            "shoot": -0.14526234
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "uniform_reference",
+            "reference_mode": "mean",
+            "learned_policy": false,
+            "action_types": "all",
+            "rationale": "the reference CONTEXT.md \u00a725 forbids as a headline; included to show what an unlearned policy does to DQ"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 100660,
+          "n_candidates": 1735108,
+          "mean_menu_size": 17.237,
+          "dq_mean": 0.00129628,
+          "dq_std": 0.01575777,
+          "fraction_positive": 0.683638,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 372,
+            "mean_correlation": 0.199228,
+            "std_correlation": 0.035816,
+            "spearman_brown": 0.33226,
+            "shuffled_mean": 0.000166,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 372,
+              "correlation": 0.212636,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 372,
+              "correlation": 0.433418,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 372,
+              "correlation": 0.241431,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00373999,
+            "pass": -0.00135837,
+            "shoot": 0.02542612
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_pass_only",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass"
+            ],
+            "rationale": "\u00a713.4's pass-only vs full-menu axis"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 53888,
+          "n_candidates": 537474,
+          "mean_menu_size": 9.974,
+          "dq_mean": -3.106e-05,
+          "dq_std": 0.00535596,
+          "fraction_positive": 0.57137,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 312,
+            "mean_correlation": 0.207116,
+            "std_correlation": 0.04765,
+            "spearman_brown": 0.343158,
+            "shuffled_mean": 0.008147,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 312,
+              "correlation": 0.114327,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 312,
+              "correlation": 0.367483,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 312,
+              "correlation": 0.004852,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "pass": -3.106e-05
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_retain",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "shoot"
+            ],
+            "rationale": "drops the one option with no played instances"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 100660,
+          "n_candidates": 1634448,
+          "mean_menu_size": 16.237,
+          "dq_mean": -0.00010841,
+          "dq_std": 0.00931904,
+          "fraction_positive": 0.546026,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 372,
+            "mean_correlation": 0.243816,
+            "std_correlation": 0.045414,
+            "spearman_brown": 0.392045,
+            "shuffled_mean": -0.018784,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 372,
+              "correlation": 0.093833,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 372,
+              "correlation": 0.174959,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 372,
+              "correlation": 0.025513,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00183173,
+            "pass": -0.0016736,
+            "shoot": -0.00299439
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_shot",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "retain"
+            ],
+            "rationale": "drops the option whose success model has the least data"
+          },
+          "split": "test_in_domain",
+          "n_decisions": 99334,
+          "n_candidates": 1697956,
+          "mean_menu_size": 17.093,
+          "dq_mean": -0.00010316,
+          "dq_std": 0.0081222,
+          "fraction_positive": 0.547607,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 367,
+            "mean_correlation": 0.280589,
+            "std_correlation": 0.035932,
+            "spearman_brown": 0.438219,
+            "shuffled_mean": -0.016508,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 367,
+              "correlation": 0.133403,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 367,
+              "correlation": 0.231946,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 367,
+              "correlation": -0.023188,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00180835,
+            "pass": -0.00171521
+          },
+          "notes": []
+        }
+      ],
+      "max_reference_bias": {
+        "available": true,
+        "mean_reference_fraction_positive": 0.546026,
+        "max_reference_fraction_positive": 0.0,
+        "mean_reference_dq_mean": -0.00010841,
+        "max_reference_dq_mean": -0.01443097,
+        "shift_in_dq_mean": -0.01432256,
+        "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
+      }
+    },
+    "test_cross_domain": {
+      "results": [
+        {
+          "setting": {
+            "name": "baseline",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "learned pi_ref, mean reference, full menu -- the primary result"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 216752,
+          "n_candidates": 3580356,
+          "mean_menu_size": 16.518,
+          "dq_mean": -8.765e-05,
+          "dq_std": 0.01048716,
+          "fraction_positive": 0.529965,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 690,
+            "mean_correlation": 0.246226,
+            "std_correlation": 0.02894,
+            "spearman_brown": 0.395155,
+            "shuffled_mean": 0.00239,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 690,
+              "correlation": 0.346031,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 690,
+              "correlation": 0.441036,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 690,
+              "correlation": 0.184599,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00246131,
+            "pass": -0.00208595,
+            "shoot": -0.00312972
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_p75",
+            "reference_mode": "p75",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "a demanding but not maximal reference"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 216752,
+          "n_candidates": 3580356,
+          "mean_menu_size": 16.518,
+          "dq_mean": -0.00362655,
+          "dq_std": 0.01764758,
+          "fraction_positive": 0.222452,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 690,
+            "mean_correlation": 0.377598,
+            "std_correlation": 0.025262,
+            "spearman_brown": 0.548198,
+            "shuffled_mean": 0.010778,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 690,
+              "correlation": -0.310897,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 690,
+              "correlation": -0.233327,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 690,
+              "correlation": -0.056272,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": -0.00051211,
+            "pass": -0.00597679,
+            "shoot": -0.01047633
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "reference_max",
+            "reference_mode": "max",
+            "learned_policy": true,
+            "action_types": "all",
+            "rationale": "the original proposal's definition; included to demonstrate the upward bias of a maximum over noisy estimates (CONTEXT.md \u00a712)"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 216752,
+          "n_candidates": 3580356,
+          "mean_menu_size": 16.518,
+          "dq_mean": -0.01564942,
+          "dq_std": 0.03823249,
+          "fraction_positive": 0.0,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 690,
+            "mean_correlation": 0.890339,
+            "std_correlation": 0.00561,
+            "spearman_brown": 0.941989,
+            "shuffled_mean": 0.009779,
+            "meets_target_0_5": true,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 690,
+              "correlation": -0.831952,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 690,
+              "correlation": -0.901388,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 690,
+              "correlation": -0.474464,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": true,
+          "by_action_type": {
+            "carry": -0.01164836,
+            "pass": -0.0151324,
+            "shoot": -0.14569726
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "uniform_reference",
+            "reference_mode": "mean",
+            "learned_policy": false,
+            "action_types": "all",
+            "rationale": "the reference CONTEXT.md \u00a725 forbids as a headline; included to show what an unlearned policy does to DQ"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 216752,
+          "n_candidates": 3580356,
+          "mean_menu_size": 16.518,
+          "dq_mean": 0.00127067,
+          "dq_std": 0.01937677,
+          "fraction_positive": 0.6318,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 690,
+            "mean_correlation": 0.293839,
+            "std_correlation": 0.022407,
+            "spearman_brown": 0.454212,
+            "shuffled_mean": 0.02372,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 690,
+              "correlation": 0.435725,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 690,
+              "correlation": 0.622451,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 690,
+              "correlation": 0.412812,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00414786,
+            "pass": -0.00208379,
+            "shoot": 0.03551276
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_pass_only",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass"
+            ],
+            "rationale": "\u00a713.4's pass-only vs full-menu axis"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 117294,
+          "n_candidates": 1084961,
+          "mean_menu_size": 9.25,
+          "dq_mean": -0.0002809,
+          "dq_std": 0.00577258,
+          "fraction_positive": 0.522448,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 582,
+            "mean_correlation": 0.357075,
+            "std_correlation": 0.029664,
+            "spearman_brown": 0.526242,
+            "shuffled_mean": 0.009863,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 582,
+              "correlation": 0.418308,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 582,
+              "correlation": 0.585734,
+              "independent_below_0_5": false
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 582,
+              "correlation": 0.253184,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "pass": -0.0002809
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_retain",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "shoot"
+            ],
+            "rationale": "drops the one option with no played instances"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 216752,
+          "n_candidates": 3363604,
+          "mean_menu_size": 15.518,
+          "dq_mean": -8.765e-05,
+          "dq_std": 0.01048716,
+          "fraction_positive": 0.529965,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 690,
+            "mean_correlation": 0.246225,
+            "std_correlation": 0.028942,
+            "spearman_brown": 0.395153,
+            "shuffled_mean": 0.002388,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 690,
+              "correlation": 0.346031,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 690,
+              "correlation": 0.441036,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 690,
+              "correlation": 0.184599,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00246131,
+            "pass": -0.00208595,
+            "shoot": -0.00312974
+          },
+          "notes": []
+        },
+        {
+          "setting": {
+            "name": "menu_no_shot",
+            "reference_mode": "mean",
+            "learned_policy": true,
+            "action_types": [
+              "pass",
+              "carry",
+              "retain"
+            ],
+            "rationale": "drops the option whose success model has the least data"
+          },
+          "split": "test_cross_domain",
+          "n_decisions": 213331,
+          "n_candidates": 3491694,
+          "mean_menu_size": 16.367,
+          "dq_mean": -9.28e-05,
+          "dq_std": 0.00877857,
+          "fraction_positive": 0.531756,
+          "discrimination": {
+            "min_actions": 50,
+            "n_players": 688,
+            "mean_correlation": 0.292186,
+            "std_correlation": 0.025761,
+            "spearman_brown": 0.452236,
+            "shuffled_mean": -0.006809,
+            "meets_target_0_5": false,
+            "exceeds_null": true
+          },
+          "independence": [
+            {
+              "against": "xt_added",
+              "n_players": 688,
+              "correlation": 0.38544,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "q_value_metric",
+              "n_players": 688,
+              "correlation": 0.499715,
+              "independent_below_0_5": true
+            },
+            {
+              "against": "goals_assists_per_90",
+              "n_players": 688,
+              "correlation": 0.208381,
+              "independent_below_0_5": true
+            }
+          ],
+          "measures_situation_not_choice": false,
+          "by_action_type": {
+            "carry": 0.00239823,
+            "pass": -0.00213239
+          },
+          "notes": []
+        }
+      ],
+      "max_reference_bias": {
+        "available": true,
+        "mean_reference_fraction_positive": 0.529965,
+        "max_reference_fraction_positive": 0.0,
+        "mean_reference_dq_mean": -8.765e-05,
+        "max_reference_dq_mean": -0.01564942,
+        "shift_in_dq_mean": -0.01556177,
+        "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
+      }
+    }
+  },
+  "skipped_splits": []
+}

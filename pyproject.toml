@@ -103,7 +103,18 @@ disallow_untyped_defs = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-q --strict-markers"
+# `-p no:<name>` blocks ROS 2's pytest plugins. `/opt/ros/jazzy/setup.bash`,
+# sourced from ~/.bashrc, puts its site-packages on PYTHONPATH, and pytest
+# auto-loads every `pytest11` entry point it finds there -- including
+# `launch_testing`, which imports `lark` and crashes the whole run before a
+# single test is collected. Blocking a plugin that is not installed is a no-op,
+# so this is portable: it changes nothing on a machine without ROS.
+addopts = """
+  -q --strict-markers
+  -p no:launch_testing -p no:launch_ros
+  -p no:ament_lint -p no:ament_copyright -p no:ament_flake8
+  -p no:ament_pep257 -p no:ament_xmllint
+"""
 markers = [
     "slow: tests that take more than a few seconds",
     "needs_data: tests requiring the downloaded datasets (skipped in CI)",

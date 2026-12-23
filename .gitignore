@@ -56,9 +56,13 @@ data/raw/statsbomb/competitions.json
 # ---------------------------------------------------------------------------
 # Generated outputs
 # ---------------------------------------------------------------------------
-models/
-mlruns/
-mlartifacts/
+# Leading slash matters: a bare `models/` also matches
+# src/beyond_the_result/models/, which silently excluded the entire model
+# source package (xt, baselines, tokens, neural, dataset, training) from
+# version control. Anchor generated-output patterns to the repository root.
+/models/
+/mlruns/
+/mlartifacts/
 reports/figures/*
 !reports/figures/.gitkeep
 *.pkl

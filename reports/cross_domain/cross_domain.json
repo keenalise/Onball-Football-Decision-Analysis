@@ -1,0 +1,252 @@
+{
+  "random_seed": 42,
+  "reference_split": "test_in_domain",
+  "target_split": "test_cross_domain",
+  "metrics": {
+    "dq": {
+      "value_column": "dq",
+      "reference_domain": "test_in_domain",
+      "target_domain": "test_cross_domain",
+      "reference_n": 100660,
+      "target_n": 216752,
+      "reference_mean_visible_opponents": 7.4749,
+      "target_mean_visible_opponents": 6.2999,
+      "raw_reference_mean": -0.00010841,
+      "raw_target_mean": -8.765e-05,
+      "raw_gap": 2.076e-05,
+      "matched_target_mean": -3.897e-05,
+      "matched_gap": 6.944e-05,
+      "gap_is_significant": false,
+      "matching_widens_the_gap": false,
+      "share_of_gap_explained_by_visibility": null,
+      "gap_ci": [
+        -3.779e-05,
+        7.285e-05
+      ],
+      "strata": [
+        {
+          "stratum": "0-4",
+          "reference_n": 16051,
+          "target_n": 51175,
+          "reference_mean": -0.00014027,
+          "target_mean": -0.00029978,
+          "gap": -0.0001595,
+          "reference_share": 0.159458
+        },
+        {
+          "stratum": "5-6",
+          "reference_n": 11882,
+          "target_n": 46000,
+          "reference_mean": 9.57e-05,
+          "target_mean": -0.00013538,
+          "gap": -0.00023108,
+          "reference_share": 0.118041
+        },
+        {
+          "stratum": "7-8",
+          "reference_n": 19520,
+          "target_n": 58854,
+          "reference_mean": -2.535e-05,
+          "target_mean": -7.67e-06,
+          "gap": 1.768e-05,
+          "reference_share": 0.19392
+        },
+        {
+          "stratum": "9-11",
+          "reference_n": 53207,
+          "target_n": 60723,
+          "reference_mean": -0.00017485,
+          "target_mean": 4.975e-05,
+          "gap": 0.0002246,
+          "reference_share": 0.528581
+        }
+      ],
+      "dropped_strata": [],
+      "notes": []
+    },
+    "q_value": {
+      "value_column": "q_value",
+      "reference_domain": "test_in_domain",
+      "target_domain": "test_cross_domain",
+      "reference_n": 100660,
+      "target_n": 216752,
+      "reference_mean_visible_opponents": 7.4749,
+      "target_mean_visible_opponents": 6.2999,
+      "raw_reference_mean": 0.0166155,
+      "raw_target_mean": 0.01647254,
+      "raw_gap": -0.00014296,
+      "matched_target_mean": 0.01926357,
+      "matched_gap": 0.00264807,
+      "gap_is_significant": false,
+      "matching_widens_the_gap": false,
+      "share_of_gap_explained_by_visibility": null,
+      "gap_ci": [
+        -0.00048596,
+        0.0001644
+      ],
+      "strata": [
+        {
+          "stratum": "0-4",
+          "reference_n": 16051,
+          "target_n": 51175,
+          "reference_mean": 0.01285691,
+          "target_mean": 0.01154838,
+          "gap": -0.00130853,
+          "reference_share": 0.159458
+        },
+        {
+          "stratum": "5-6",
+          "reference_n": 11882,
+          "target_n": 46000,
+          "reference_mean": 0.01069064,
+          "target_mean": 0.01129502,
+          "gap": 0.00060438,
+          "reference_share": 0.118041
+        },
+        {
+          "stratum": "7-8",
+          "reference_n": 19520,
+          "target_n": 58854,
+          "reference_mean": 0.01515274,
+          "target_mean": 0.01672179,
+          "gap": 0.00156904,
+          "reference_share": 0.19392
+        },
+        {
+          "stratum": "9-11",
+          "reference_n": 53207,
+          "target_n": 60723,
+          "reference_mean": 0.01960912,
+          "target_mean": 0.02430303,
+          "gap": 0.0046939,
+          "reference_share": 0.528581
+        }
+      ],
+      "dropped_strata": [],
+      "notes": []
+    },
+    "p_success": {
+      "value_column": "p_success",
+      "reference_domain": "test_in_domain",
+      "target_domain": "test_cross_domain",
+      "reference_n": 100660,
+      "target_n": 216752,
+      "reference_mean_visible_opponents": 7.4749,
+      "target_mean_visible_opponents": 6.2999,
+      "raw_reference_mean": 0.89887943,
+      "raw_target_mean": 0.86337299,
+      "raw_gap": -0.03550644,
+      "matched_target_mean": 0.85089233,
+      "matched_gap": -0.04798709,
+      "gap_is_significant": true,
+      "matching_widens_the_gap": true,
+      "share_of_gap_explained_by_visibility": null,
+      "gap_ci": [
+        -0.04033968,
+        -0.03361646
+      ],
+      "strata": [
+        {
+          "stratum": "0-4",
+          "reference_n": 16051,
+          "target_n": 51175,
+          "reference_mean": 0.89074478,
+          "target_mean": 0.88595451,
+          "gap": -0.00479028,
+          "reference_share": 0.159458
+        },
+        {
+          "stratum": "5-6",
+          "reference_n": 11882,
+          "target_n": 46000,
+          "reference_mean": 0.91433263,
+          "target_mean": 0.89258785,
+          "gap": -0.02174477,
+          "reference_share": 0.118041
+        },
+        {
+          "stratum": "7-8",
+          "reference_n": 19520,
+          "target_n": 58854,
+          "reference_mean": 0.88966115,
+          "target_mean": 0.85637664,
+          "gap": -0.03328451,
+          "reference_share": 0.19392
+        },
+        {
+          "stratum": "9-11",
+          "reference_n": 53207,
+          "target_n": 60723,
+          "reference_mean": 0.90126435,
+          "target_mean": 0.82899178,
+          "gap": -0.07227257,
+          "reference_share": 0.528581
+        }
+      ],
+      "dropped_strata": [],
+      "notes": []
+    },
+    "xt_added": {
+      "value_column": "xt_added",
+      "reference_domain": "test_in_domain",
+      "target_domain": "test_cross_domain",
+      "reference_n": 100660,
+      "target_n": 216752,
+      "reference_mean_visible_opponents": 7.4749,
+      "target_mean_visible_opponents": 6.2999,
+      "raw_reference_mean": 0.00677303,
+      "raw_target_mean": 0.00805872,
+      "raw_gap": 0.00128569,
+      "matched_target_mean": 0.01113587,
+      "matched_gap": 0.00436283,
+      "gap_is_significant": true,
+      "matching_widens_the_gap": true,
+      "share_of_gap_explained_by_visibility": null,
+      "gap_ci": [
+        0.00109283,
+        0.00166951
+      ],
+      "strata": [
+        {
+          "stratum": "0-4",
+          "reference_n": 16051,
+          "target_n": 51175,
+          "reference_mean": 0.00292036,
+          "target_mean": 0.00272604,
+          "gap": -0.00019432,
+          "reference_share": 0.159458
+        },
+        {
+          "stratum": "5-6",
+          "reference_n": 11882,
+          "target_n": 46000,
+          "reference_mean": 0.00347603,
+          "target_mean": 0.00349235,
+          "gap": 1.632e-05,
+          "reference_share": 0.118041
+        },
+        {
+          "stratum": "7-8",
+          "reference_n": 19520,
+          "target_n": 58854,
+          "reference_mean": 0.00618474,
+          "target_mean": 0.00723429,
+          "gap": 0.00104955,
+          "reference_share": 0.19392
+        },
+        {
+          "stratum": "9-11",
+          "reference_n": 53207,
+          "target_n": 60723,
+          "reference_mean": 0.00888737,
+          "target_mean": 0.01681115,
+          "gap": 0.00792379,
+          "reference_share": 0.528581
+        }
+      ],
+      "dropped_strata": [],
+      "notes": []
+    }
+  },
+  "ethical_note": "Women's matches in this corpus have systematically worse freeze-frame coverage (7.11 vs 8.33 opponents visible). Any cross-domain difference reported without visibility matching conflates a data-quality gap with a football one. CONTEXT.md \u00a718.3."
+}

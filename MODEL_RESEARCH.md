@@ -817,6 +817,19 @@ Call it a **Visibility-Conditioned Set Encoder (VCSE)**.
    decisions supports a few-million-parameter model; it does not support something larger.
 4. **It serves the interpretability goal.** Cross-attention weights answer "which defender
    did the model consider for this pass?" — inspectable, and plottable on a pitch.
+
+   > **AMENDED 22 Dec 2026, after measurement.** This holds only when the cross-attention
+   > reads *raw* player embeddings. In the model as specified here — two self-attention
+   > blocks before the cross-attention — it does **not**: measured on 46,202 in-domain
+   > decisions, the top-attended player is a teammate 67.3% of the time against a 42.9%
+   > population share, and attention correlates **+0.04** with distance to the passing lane
+   > `[MEASURED]`. With `n_blocks=0` the same audit gives an opponent 88.9% of the time and
+   > a correlation of **−0.84** `[MEASURED]`. The cause is that attention after
+   > self-attention reads mixed representations, so slot *i* no longer denotes player *i*
+   > (Jain & Wallace, 2019; Wiegreffe & Pinter, 2019). The 0-block variant still beats the
+   > gradient-boosting baseline (ΔBrier −0.00262, CI [−0.00328, −0.00203]) and concedes
+   > only +0.00079 to the 2-block variant, so interpretability is available at a known
+   > price. See `reports/set_models/attention_*.json` and CONTEXT.md §25.
 5. **It keeps the decomposition intact.** Still three separately-validatable components, so
    the project's central validation methodology survives unchanged.
 6. **It is falsifiable.** If VCSE does not beat the GBM, that is a clean, reportable result.
@@ -870,7 +883,7 @@ valuation** — with the degradation curve as the headline result.
 | E2 | Deep Sets vs GBM on success and selection | Does permutation invariance help? |
 | E3 | **VCSE vs Deep Sets** | Do pairwise interactions earn their cost? |
 | E4 | **VCSE vs SoccerMap CNN** | Set vs raster on partially-observed data |
-| E5 | **Degradation curve** — stratify E4 by visible-opponent count | **The core claim (§6.3)** |
+| E5 | **Degradation curve** — stratify E4 by visible-opponent count | **The core claim (§6.3)**. *Amended 22 Dec 2026: the measured curve is U-shaped, not monotonic, so a slope is not the statistic; and because StatsBomb visibility is not randomly assigned, E5 is observational and E6 is the decisive test. See CONTEXT.md §25.* |
 | E6 | Occlusion benchmark on DFL | Ground-truth version of E5 |
 | E7 | Hybrid: set embeddings → GBM | Does the representation carry information? |
 | E8 | Calibration: raw vs temperature-scaled | Guo et al. (2017) |
