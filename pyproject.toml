@@ -50,6 +50,13 @@ deep = [
 sim = [
     "gfootball>=2.10",
 ]
+# Demonstration GUI. Streamlit is pure Python, so it imports the pipeline
+# directly rather than duplicating it behind an API, and its caching keeps the
+# 124 MB scored tables and the model checkpoints off the interaction path.
+# Optional on purpose: the research pipeline must stay runnable without it.
+gui = [
+    "streamlit>=1.40",
+]
 # Notebooks / exploratory analysis
 notebooks = [
     "jupyterlab>=4.2",
@@ -93,6 +100,12 @@ ignore = [
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S101"]
+# GUI pages are mostly display prose. RUF001/RUF002 flag characters like the
+# true minus sign and the en dash as "ambiguous", which is right for code and
+# wrong for text a reader sees: degrading "−0.019" to a hyphen to satisfy a
+# linter would make the interface worse. Scoped to app/ so library code keeps
+# the check.
+"app/*" = ["RUF001", "RUF002", "RUF003"]
 
 [tool.mypy]
 python_version = "3.12"

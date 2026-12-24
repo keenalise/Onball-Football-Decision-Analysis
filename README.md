@@ -161,6 +161,15 @@ beyond-the-result/
 │   ├── viz/                # thesis figures
 │   │   ├── palette.py      #   the validated colour palette, single light mode
 │   │   └── figures.py      #   seven figures, each from a saved report
+│   └── gui/                # demonstration interface — a view, never a model
+│       ├── loading.py      #   readers; a missing artefact is reported, not faked
+│       ├── caching.py      #   the Streamlit cache layer, kept separate to stay testable
+│       ├── components.py   #   charts and the pitch view
+│       └── inference.py    #   live VCSE scoring — the only model call in the GUI
+│
+├── app/                    # Streamlit pages — thin, like scripts/
+│   ├── Overview.py
+│   └── pages/              #   Data · Models · Decision Explorer · Evaluation · Ablations
 │   └── viz/                # pitch plots
 │
 ├── scripts/                # thin CLI wrappers — no logic
@@ -288,9 +297,9 @@ There isn't one, deliberately — see **Technology stack** above.
 
 ## Running the project
 
-There is **no application to run** — no server, no frontend, no `npm`. This is a batch
-research pipeline: each stage reads files and writes files. `PROGRESS.md`'s decision log
-records the choice (3 Dec: *"No backend/frontend. Research prototype only"*).
+The research pipeline is batch: each stage reads files and writes files. There is also a
+**demonstration GUI** (stage 8) which is a *view* over those files — it fits nothing and
+duplicates no modelling. It is an optional extra, and the pipeline runs fully without it.
 
 Every script takes `--help`, and the expensive ones take a `--limit` / `--limit-matches`
 flag so you can smoke-test on a few matches before committing to a full run.
@@ -422,6 +431,80 @@ because figures quoted by hand can be mistyped; regenerating them from source ma
 claim in the write-up checkable in one step. Both read saved reports only, so a missing
 input skips one figure rather than failing the run.
 
+### 8. The demonstration GUI (optional)
+
+```bash
+uv sync --extra gui
+```
+
+```bash
+uv run streamlit run app/Overview.py
+```
+
+Opens on <http://localhost:8501>. Seven pages — Overview, Data, Models, Decision Explorer,
+Evaluation, Ablations, 3D Match — reading the same reports every other stage wrote.
+
+It runs against whatever exists: a stage that has not been built is reported as missing,
+with the command that builds it, rather than filled with a plausible number. The one place
+it touches a model is the Decision Explorer's **live inference**, which loads the trained
+VCSE checkpoint and scores a chosen decision's pass options on CPU — that needs the `deep`
+extra and `scripts/train_set_models.py` to have run.
+
+Three things the GUI deliberately does **not** show, despite being dashboard staples:
+accuracy, a confusion matrix, and F1. 84.8% of passes complete, so all three flatter a
+model that has learned nothing; the project reports Brier, ECE and calibration curves
+instead, and the Models page says so on the page.
+
+### 9. The 3D match viewer (optional)
+
+Replays a real match in 3D from the DFL/IDSSE tracking data: 22 articulated player models
+at their recorded positions, in the kit colours and shirt numbers the provider recorded,
+with the ball at its recorded height.
+
+```bash
+uv run python scripts/build_tracking.py --list
+```
+
+```bash
+uv run python scripts/build_tracking.py --match J03WPY
+```
+
+About 20 s and 39 MB per match (all seven: ~2 min, 261 MB, gitignored). Then open the
+**3D Match** page in the GUI.
+
+The source XML in `data/external/dfl-idsse` is read-only and never modified. The build
+transposes it from FrameSet-major (every frame of one player, then the next) into a
+frame-sorted columnar store the viewer can window into.
+
+| What is on screen | Where it comes from |
+|---|---|
+| Player positions, ball position **and height** | DFL positions file, 25 Hz, unmodified |
+| Shirt numbers, names, positions | DFL match metadata |
+| Kit shirt and shorts colours | DFL match metadata (`PlayerShirtMainColor`) |
+| Sock colour | **derived** — the provider does not record it; takes the shirt colour |
+| Player facing | **derived** — from the position series (see below) |
+| Pass actually played | DFL event feed, drawn between both players' tracked positions |
+| Teammates available | geometry over tracked positions — *not* a scored candidate menu |
+| Decision quality (`DQ`) | **not shown here**, and the page says why |
+
+That last row is the important one. The models are fitted and validated on StatsBomb 360
+freeze frames; scoring DFL tracking frames instead is the open cross-domain question
+(objective O7), not a free extension. Real `DQ` output lives on the Decision Explorer page.
+
+Two provider fields are deliberately unused. `S` is speed and was verified to be **km/h**
+(its median ratio to a finite difference of the provider's own positions is 3.611 over a
+full half). `D` is **not** a heading — 55% of its values exceed 2π — and its meaning is
+undocumented, so player facing is derived from positions instead and flagged as derived in
+every match's `meta.json`.
+
+Rendering is Three.js r169 (MIT, vendored under
+`src/beyond_the_result/gui/pitch3d/frontend/vendor/`) inside a hand-written static
+Streamlit component. There is no npm toolchain and no build step. The player models are
+built from geometry rather than loaded from a rigged asset, because no licensed,
+redistributable footballer model with a customisable kit is in the project; the result is a
+stylised figure, not a photoreal one, and `createPlayerModel` is the seam where a licensed
+GLB would drop in.
+
 ### Where the results go
 
 | Path | Contents |
@@ -434,6 +517,11 @@ input skips one figure rather than failing the run.
 | `models/set_models/` | trained checkpoints (gitignored) |
 | `reports/figures/` | the seven thesis figures |
 | `reports/results_digest.md` | every measurement, with provenance |
+| `app/` | the demonstration GUI (thin pages) |
+| `src/beyond_the_result/gui/` | its loaders, caching, components and inference |
+| `src/beyond_the_result/tracking/` | DFL/Sportec readers and the columnar tracking build |
+| `src/beyond_the_result/gui/pitch3d/` | the 3D viewer: payload, context, static frontend |
+| `data/processed/tracking/` | built tracking stores, one directory per match (gitignored) |
 
 ### Known rough edge
 

@@ -1,0 +1,24 @@
+# Theme pinned to light, deliberately.
+#
+# The chart palette in `beyond_the_result.viz.palette` is validated against the
+# light surface #fcfcfb — lightness band, chroma floor, colour-vision-deficiency
+# separation and contrast were all checked against that ground, and two slots
+# already sit close to the 3:1 contrast floor there. Letting Streamlit follow
+# the operating system's dark theme would put a light-validated palette on a
+# dark surface, where none of those results hold.
+#
+# Dark mode is a choice to be made and validated, not an automatic flip, so the
+# app commits to the one mode its figures were checked in — the same mode the
+# thesis is printed in.
+[theme]
+base = "light"
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f2f1ed"
+textColor = "#0b0b0b"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
