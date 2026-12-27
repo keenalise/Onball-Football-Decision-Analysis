@@ -823,6 +823,20 @@
             "5": 0.0
           },
           "mean_reciprocal_rank": 0.059857
+        },
+        "test_cross_domain": {
+          "name": "uniform/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.789308,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.0,
+          "top_k": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0
+          },
+          "mean_reciprocal_rank": 0.062472
         }
       }
     },
@@ -858,6 +872,20 @@
             "5": 0.805106
           },
           "mean_reciprocal_rank": 0.516633
+        },
+        "test_cross_domain": {
+          "name": "binary_relevance/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.060655,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.261231,
+          "top_k": {
+            "1": 0.295697,
+            "3": 0.614975,
+            "5": 0.785215
+          },
+          "mean_reciprocal_rank": 0.49964
         }
       }
     },
@@ -893,6 +921,20 @@
             "5": 0.812199
           },
           "mean_reciprocal_rank": 0.525455
+        },
+        "test_cross_domain": {
+          "name": "listwise/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.04022,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.268557,
+          "top_k": {
+            "1": 0.301815,
+            "3": 0.622449,
+            "5": 0.791333
+          },
+          "mean_reciprocal_rank": 0.505528
         }
       }
     }
@@ -949,6 +991,32 @@
         "carry": 0.001832,
         "pass": -0.001674,
         "shoot": -0.002994
+      }
+    },
+    "test_cross_domain": {
+      "n_decisions": 216775,
+      "n_candidates": 3363977,
+      "mean_menu_size": 15.518,
+      "reference_mode": "mean",
+      "uniform_reference": false,
+      "retain_policy": {
+        "mode": "exclude",
+        "constant": 0.85,
+        "pressure_penalty": 0.1,
+        "note": "retain has no played instances; this probability is assumed"
+      },
+      "turnover": {
+        "mirror": true,
+        "discount": 1.0,
+        "shot_recovery": 0.25
+      },
+      "dq_mean": -8.8e-05,
+      "dq_std": 0.010487,
+      "fraction_positive": 0.529965,
+      "by_action_type": {
+        "carry": 0.002461,
+        "pass": -0.002086,
+        "shoot": -0.00313
       }
     }
   },
@@ -1086,6 +1154,75 @@
           "against": "goals_assists_per_90",
           "n_players": 372,
           "correlation": 0.025513,
+          "independent_below_0_5": true
+        }
+      ],
+      "notes": []
+    },
+    "test_cross_domain": {
+      "metric": "dq",
+      "split": "test_cross_domain",
+      "verdict": "discrimination r=0.246 (below the 0.5 target)",
+      "discrimination": [
+        {
+          "min_actions": 20,
+          "n_players": 800,
+          "mean_correlation": 0.176905,
+          "std_correlation": 0.033814,
+          "spearman_brown": 0.300627,
+          "shuffled_mean": 0.005702,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 50,
+          "n_players": 690,
+          "mean_correlation": 0.246225,
+          "std_correlation": 0.028942,
+          "spearman_brown": 0.395153,
+          "shuffled_mean": 0.002388,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 100,
+          "n_players": 568,
+          "mean_correlation": 0.285099,
+          "std_correlation": 0.022044,
+          "spearman_brown": 0.4437,
+          "shuffled_mean": -0.009457,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 200,
+          "n_players": 335,
+          "mean_correlation": 0.34542,
+          "std_correlation": 0.043316,
+          "spearman_brown": 0.513476,
+          "shuffled_mean": 0.004314,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        }
+      ],
+      "stability": [],
+      "independence": [
+        {
+          "against": "xt_added",
+          "n_players": 690,
+          "correlation": 0.346031,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "q_value_metric",
+          "n_players": 690,
+          "correlation": 0.441036,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "goals_assists_per_90",
+          "n_players": 690,
+          "correlation": 0.184599,
           "independent_below_0_5": true
         }
       ],
@@ -1503,6 +1640,214 @@
           "midfielder",
           "other",
           "forward",
+          "defender",
+          "goalkeeper"
+        ]
+      },
+      "notes": []
+    },
+    "test_cross_domain": {
+      "split": "test_cross_domain",
+      "by_dimension": {
+        "position_group": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 98195,
+            "mean": -0.000303,
+            "std": 0.006784,
+            "standard_error": 2.2e-05,
+            "fraction_positive": 0.523408
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 38187,
+            "mean": 0.000296,
+            "std": 0.016861,
+            "standard_error": 8.6e-05,
+            "fraction_positive": 0.531385
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 11707,
+            "mean": -0.000802,
+            "std": 0.006756,
+            "standard_error": 6.2e-05,
+            "fraction_positive": 0.533014
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 59697,
+            "mean": 0.000168,
+            "std": 0.011214,
+            "standard_error": 4.6e-05,
+            "fraction_positive": 0.539039
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 8966,
+            "mean": -0.000133,
+            "std": 0.006694,
+            "standard_error": 7.1e-05,
+            "fraction_positive": 0.531341
+          }
+        ],
+        "pitch_third": [
+          {
+            "dimension": "pitch_third",
+            "value": "final",
+            "n": 54925,
+            "mean": 0.000478,
+            "std": 0.019672,
+            "standard_error": 8.4e-05,
+            "fraction_positive": 0.497606
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "middle",
+            "n": 99973,
+            "mean": -0.000265,
+            "std": 0.003239,
+            "standard_error": 1e-05,
+            "fraction_positive": 0.522391
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "own",
+            "n": 61854,
+            "mean": -0.000304,
+            "std": 0.00494,
+            "standard_error": 2e-05,
+            "fraction_positive": 0.570941
+          }
+        ],
+        "visibility_band": [
+          {
+            "dimension": "visibility_band",
+            "value": "0-4",
+            "n": 51175,
+            "mean": -0.0003,
+            "std": 0.006892,
+            "standard_error": 3e-05,
+            "fraction_positive": 0.557401
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "5-6",
+            "n": 46000,
+            "mean": -0.000135,
+            "std": 0.007565,
+            "standard_error": 3.5e-05,
+            "fraction_positive": 0.54113
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "7-8",
+            "n": 58854,
+            "mean": -8e-06,
+            "std": 0.010437,
+            "standard_error": 4.3e-05,
+            "fraction_positive": 0.527339
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "9-11",
+            "n": 60723,
+            "mean": 5e-05,
+            "std": 0.014267,
+            "standard_error": 5.8e-05,
+            "fraction_positive": 0.50093
+          }
+        ],
+        "action_type": [
+          {
+            "dimension": "action_type",
+            "value": "carry",
+            "n": 96037,
+            "mean": 0.002461,
+            "std": 0.010785,
+            "standard_error": 3.5e-05,
+            "fraction_positive": 0.764299
+          },
+          {
+            "dimension": "action_type",
+            "value": "pass",
+            "n": 117294,
+            "mean": -0.002086,
+            "std": 0.008339,
+            "standard_error": 2.4e-05,
+            "fraction_positive": 0.342771
+          },
+          {
+            "dimension": "action_type",
+            "value": "shoot",
+            "n": 3421,
+            "mean": -0.00313,
+            "std": 0.031467,
+            "standard_error": 0.000538,
+            "fraction_positive": 0.369775
+          }
+        ]
+      },
+      "position_bias": {
+        "strata": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 98195,
+            "mean": -0.000303,
+            "std": 0.006784,
+            "standard_error": 2.2e-05,
+            "fraction_positive": 0.523408
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 38187,
+            "mean": 0.000296,
+            "std": 0.016861,
+            "standard_error": 8.6e-05,
+            "fraction_positive": 0.531385
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 11707,
+            "mean": -0.000802,
+            "std": 0.006756,
+            "standard_error": 6.2e-05,
+            "fraction_positive": 0.533014
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 59697,
+            "mean": 0.000168,
+            "std": 0.011214,
+            "standard_error": 4.6e-05,
+            "fraction_positive": 0.539039
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 8966,
+            "mean": -0.000133,
+            "std": 0.006694,
+            "standard_error": 7.1e-05,
+            "fraction_positive": 0.531341
+          }
+        ],
+        "defensive_advantage": -0.000785,
+        "advantage_in_standard_errors": -6.651,
+        "failure_mode_present": false,
+        "ranking_best_first": [
+          "forward",
+          "midfielder",
+          "other",
           "defender",
           "goalkeeper"
         ]

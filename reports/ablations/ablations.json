@@ -682,9 +682,9 @@
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.243816,
+            "mean_correlation": 0.243817,
             "std_correlation": 0.045414,
-            "spearman_brown": 0.392045,
+            "spearman_brown": 0.392047,
             "shuffled_mean": -0.018784,
             "meets_target_0_5": false,
             "exceeds_null": true
