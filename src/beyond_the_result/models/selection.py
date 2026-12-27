@@ -395,13 +395,15 @@ def train_listwise_selection(
     if best_state is not None:
         scorer.load_state_dict(best_state)
     scorer.eval()
+    # Scoring every split follows immediately and is the memory high-water
+    # mark; hand back what training reserved first.
+    if device.type == "cuda":
+        torch.cuda.empty_cache()
 
     # Wrap the net as a plain callable so SelectionModel stays torch-agnostic.
     def score_block(x: np.ndarray) -> np.ndarray:
-        with torch.no_grad():
-            standardised = (x - mean) / std
-            tensor = torch.from_numpy(standardised.astype(np.float32)).to(device)
-            return scorer(tensor).squeeze(-1).cpu().numpy()
+        standardised = ((x - mean) / std).astype(np.float32)
+        return _score_chunked(scorer, standardised, device, torch)
 
     model.estimator = score_block
     model.listwise = True
@@ -410,6 +412,37 @@ def train_listwise_selection(
             f"listwise/{name}", frame, model.predict(frame)
         )
     return model
+
+
+#: Candidate rows scored per forward pass at inference time.
+#:
+#: Training batches by decision, but scoring a whole split used to push every
+#: candidate through the net in one tensor. The cross-domain split is ~2.5M
+#: candidates, and at a hidden width of 96 the GELU activation alone wants
+#: well over a gigabyte -- more than the 4 GB card has spare after the model
+#: and the training tensors. Chunking makes peak memory independent of split
+#: size. It changes no result: the network is in eval mode under `no_grad`,
+#: every row is independent, and the softmax is applied afterwards over the
+#: reassembled scores.
+INFERENCE_CHUNK_ROWS = 200_000
+
+
+def _score_chunked(
+    scorer: Any,
+    standardised: np.ndarray,
+    device: Any,
+    torch: Any,
+    chunk: int = INFERENCE_CHUNK_ROWS,
+) -> np.ndarray:
+    """Raw scores for pre-standardised rows, a chunk at a time."""
+    out = np.empty(len(standardised), dtype=np.float64)
+    with torch.no_grad():
+        for start in range(0, len(standardised), chunk):
+            stop = start + chunk
+            block = torch.from_numpy(standardised[start:stop]).to(device)
+            out[start:stop] = scorer(block).squeeze(-1).cpu().numpy()
+            del block
+    return out
 
 
 def _listwise_predict(
@@ -423,7 +456,5 @@ def _listwise_predict(
     """Per-candidate probabilities for one split, in row order."""
     x = frame[list(FEATURE_COLUMNS)].to_numpy(dtype=np.float32)
     standardised = ((x - mean) / std).astype(np.float32)
-    with torch.no_grad():
-        scores = scorer(torch.from_numpy(standardised).to(device)).squeeze(-1)
-        scores_np = scores.cpu().numpy().astype(np.float64)
-    return softmax_by_group(scores_np, decision_groups(frame))
+    scores = _score_chunked(scorer, standardised, device, torch)
+    return softmax_by_group(scores, decision_groups(frame))
