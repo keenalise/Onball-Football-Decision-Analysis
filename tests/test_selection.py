@@ -266,3 +266,88 @@ def test_a_fitted_policy_still_normalises_within_decisions() -> None:
 def test_predicting_on_an_empty_frame_returns_an_empty_array() -> None:
     policy = sel.SelectionModel(name="empty")
     assert policy.predict(pd.DataFrame()).shape == (0,)
+
+
+class TestChunkedInference:
+    """Scoring a split in chunks must not change the answer.
+
+    The chunking exists to bound GPU memory: the cross-domain split is ~2.5M
+    candidates and scoring it in one tensor exhausted a 4 GB card. Because it
+    is a memory fix applied to a published pipeline, what matters is that it
+    changes no number.
+
+    "No number" means *to float32 precision*, not bitwise. BLAS chooses
+    different blocking for different matrix shapes, so a 5,000-row matmul and
+    fifty-two 97-row matmuls accumulate in a different order. Measured here,
+    that moves 0.4% of scores by at most 3e-08. These are unnormalised
+    selection scores feeding a softmax, and `DQ` has a standard deviation of
+    0.0093, so the perturbation is some six orders of magnitude below anything
+    reported. Asserting bitwise equality would be asserting something float32
+    does not provide.
+    """
+
+    #: Tolerance for chunk-order differences. Two orders of magnitude above the
+    #: measured 3e-08 so the test is not itself flaky, and still far below any
+    #: quantity this project reports.
+    TOLERANCE = 1e-6
+
+    @staticmethod
+    def _scorer():
+        torch = pytest.importorskip("torch")
+        from torch import nn
+
+        torch.manual_seed(0)
+        net = nn.Sequential(nn.Linear(6, 12), nn.GELU(), nn.Linear(12, 1))
+        net.eval()
+        return torch, net
+
+    def test_chunked_matches_single_pass(self):
+        torch, net = self._scorer()
+        rng = np.random.default_rng(0)
+        rows = rng.normal(size=(5_000, 6)).astype(np.float32)
+        device = torch.device("cpu")
+
+        whole = sel._score_chunked(net, rows, device, torch, chunk=len(rows))
+        chunked = sel._score_chunked(net, rows, device, torch, chunk=97)
+        np.testing.assert_allclose(whole, chunked, rtol=self.TOLERANCE, atol=self.TOLERANCE)
+
+    def test_chunk_size_never_changes_the_answer(self):
+        torch, net = self._scorer()
+        rng = np.random.default_rng(1)
+        rows = rng.normal(size=(1_000, 6)).astype(np.float32)
+        device = torch.device("cpu")
+        reference = sel._score_chunked(net, rows, device, torch, chunk=1_000)
+        for chunk in (1, 7, 128, 999, 10_000):
+            np.testing.assert_allclose(
+                sel._score_chunked(net, rows, device, torch, chunk=chunk),
+                reference,
+                rtol=self.TOLERANCE,
+                atol=self.TOLERANCE,
+                err_msg=f"chunk={chunk}",
+            )
+
+    def test_softmax_output_is_unaffected(self):
+        """What the pipeline actually consumes is the per-decision softmax."""
+        torch, net = self._scorer()
+        rng = np.random.default_rng(2)
+        rows = rng.normal(size=(600, 6)).astype(np.float32)
+        device = torch.device("cpu")
+        groups = {d: np.arange(d * 20, (d + 1) * 20) for d in range(30)}
+
+        whole = sel.softmax_by_group(
+            sel._score_chunked(net, rows, device, torch, chunk=600), groups
+        )
+        chunked = sel.softmax_by_group(
+            sel._score_chunked(net, rows, device, torch, chunk=13), groups
+        )
+        np.testing.assert_allclose(whole, chunked, rtol=self.TOLERANCE, atol=self.TOLERANCE)
+        # Each decision's probabilities must still sum to one.
+        for index in groups.values():
+            assert chunked[index].sum() == pytest.approx(1.0)
+
+    def test_output_length_matches_input(self):
+        torch, net = self._scorer()
+        device = torch.device("cpu")
+        for n in (0, 1, 250):
+            rows = np.zeros((n, 6), dtype=np.float32)
+            assert sel._score_chunked(net, rows, device, torch, chunk=64).shape == (n,)
