@@ -24,6 +24,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
 
@@ -139,6 +140,24 @@ def _rows_for_match(
             report.decisions_without_observed_match += 1
         for i, row in enumerate(extract_menu(state, menu, cfg)):
             yield row, 1 if i == 0 else 0
+
+
+def match_candidates(
+    match: sb.MatchRef,
+    events: list[dict[str, Any]],
+    frames: dict[str, dict[str, Any]],
+    cfg: MenuConfig | None = None,
+) -> pd.DataFrame:
+    """One match's candidate rows in memory, identical to the built dataset.
+
+    Goes through the same row generator and :data:`SCHEMA` as the Parquet build:
+    the float32 rounding is part of what the models were fitted on.
+    """
+    rows = [
+        row for row, _new in _rows_for_match(match, events, frames, cfg or MenuConfig(), BuildReport())
+    ]
+    columns = {name: [r[name] for r in rows] for name in SCHEMA.names}
+    return pa.Table.from_pydict(columns, schema=SCHEMA).to_pandas()
 
 
 class _SplitWriter:

@@ -261,6 +261,73 @@ class ListwiseConfig:
     device: str = "auto"
 
 
+def _listwise_network(n_features: int, hidden_dim: int, dropout: float) -> Any:
+    """The per-candidate scoring network, before any weights are loaded."""
+    from torch import nn
+
+    return nn.Sequential(
+        nn.Linear(n_features, hidden_dim),
+        nn.GELU(),
+        nn.Dropout(dropout),
+        nn.Linear(hidden_dim, hidden_dim),
+        nn.GELU(),
+        nn.Dropout(dropout),
+        nn.Linear(hidden_dim, 1),
+    )
+
+
+@dataclass
+class ListwiseScorer:
+    """The fitted network with the standardisation it was trained under.
+
+    The two are kept together because the weights are meaningless on
+    unstandardised features. A class rather than a closure so it can be saved.
+    """
+
+    network: Any
+    mean: np.ndarray
+    std: np.ndarray
+    device: Any
+    hidden_dim: int
+    dropout: float
+
+    def __call__(self, x: np.ndarray) -> np.ndarray:
+        """Unnormalised scores for raw feature rows."""
+        import torch
+
+        standardised = ((x - self.mean) / self.std).astype(np.float32)
+        return _score_chunked(self.network, standardised, self.device, torch)
+
+    def state(self) -> dict[str, Any]:
+        """Everything needed to rebuild the scorer, as plain arrays."""
+        return {
+            "weights": {
+                k: v.detach().cpu().numpy() for k, v in self.network.state_dict().items()
+            },
+            "mean": self.mean,
+            "std": self.std,
+            "hidden_dim": self.hidden_dim,
+            "dropout": self.dropout,
+        }
+
+    @classmethod
+    def from_state(cls, state: dict[str, Any], *, device: str = "cpu") -> ListwiseScorer:
+        """Rebuild a scorer from :meth:`state`, ready for inference."""
+        import torch
+
+        network = _listwise_network(len(state["mean"]), state["hidden_dim"], state["dropout"])
+        network.load_state_dict({k: torch.from_numpy(v) for k, v in state["weights"].items()})
+        target = torch.device(device)
+        return cls(
+            network=network.to(target).eval(),
+            mean=state["mean"],
+            std=state["std"],
+            device=target,
+            hidden_dim=state["hidden_dim"],
+            dropout=state["dropout"],
+        )
+
+
 def pad_menus(
     frame: pd.DataFrame, groups: dict[Any, Any]
 ) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
@@ -323,15 +390,7 @@ def train_listwise_selection(
     mean = flat.mean(axis=0)
     std = np.where(flat.std(axis=0) < 1e-8, 1.0, flat.std(axis=0))
 
-    scorer = nn.Sequential(
-        nn.Linear(features.shape[2], cfg.hidden_dim),
-        nn.GELU(),
-        nn.Dropout(cfg.dropout),
-        nn.Linear(cfg.hidden_dim, cfg.hidden_dim),
-        nn.GELU(),
-        nn.Dropout(cfg.dropout),
-        nn.Linear(cfg.hidden_dim, 1),
-    ).to(device)
+    scorer = _listwise_network(features.shape[2], cfg.hidden_dim, cfg.dropout).to(device)
     optimiser = torch.optim.AdamW(
         scorer.parameters(), lr=cfg.learning_rate, weight_decay=cfg.weight_decay
     )
@@ -400,12 +459,15 @@ def train_listwise_selection(
     if device.type == "cuda":
         torch.cuda.empty_cache()
 
-    # Wrap the net as a plain callable so SelectionModel stays torch-agnostic.
-    def score_block(x: np.ndarray) -> np.ndarray:
-        standardised = ((x - mean) / std).astype(np.float32)
-        return _score_chunked(scorer, standardised, device, torch)
-
-    model.estimator = score_block
+    # A plain callable, so SelectionModel stays torch-agnostic.
+    model.estimator = ListwiseScorer(
+        network=scorer,
+        mean=mean,
+        std=std,
+        device=device,
+        hidden_dim=cfg.hidden_dim,
+        dropout=cfg.dropout,
+    )
     model.listwise = True
     for name, frame in evaluation_sets.items():
         model.reports[name] = evaluate_selection(
