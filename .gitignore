@@ -72,6 +72,8 @@ reports/figures/*
 # any number in the thesis is cited from.
 # Rebuild with: uv run python scripts/build_decision_quality.py
 reports/**/*.parquet
+# Per-match scores name individual players (AGENTS.md §6.6); keep them local.
+reports/match_scores/
 *.pkl
 *.joblib
 *.log

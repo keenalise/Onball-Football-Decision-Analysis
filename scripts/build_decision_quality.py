@@ -11,12 +11,14 @@ This completes the P3 gate ("DQ defined") and runs the P4 battery on it:
 3. Assemble ``Q(s,a)`` and ``DQ(s,a)`` over the full candidate menu.
 4. Join player identity -- for aggregation only -- and run discrimination,
    stability and independence.
-5. Report the known failure mode: defenders and goalkeepers scoring highest
+5. Save the fitted models to ``models/decision_quality/`` for ``score_match.py``.
+6. Report the known failure mode: defenders and goalkeepers scoring highest
    because safe play is low-variance (CONTEXT.md §13.5).
 
 Usage:
     uv run python scripts/build_decision_quality.py --limit-matches 20
     uv run python scripts/build_decision_quality.py
+    uv run python scripts/build_decision_quality.py --fit-only
 """
 
 from __future__ import annotations
@@ -35,11 +37,10 @@ from beyond_the_result.data.splits import Split
 from beyond_the_result.evaluation import error_analysis as err
 from beyond_the_result.evaluation import meta_metrics as meta
 from beyond_the_result.models import selection as sel
+from beyond_the_result.models.bundle import DecisionQualityModels, save_models
 from beyond_the_result.models.decision_quality import (
     QConfig,
     TurnoverModel,
-    action_values,
-    decision_quality,
     drop_excluded_candidates,
     summarise,
     xt_at,
@@ -56,6 +57,9 @@ EVALUATION_SPLITS: tuple[tuple[str, Split], ...] = (
     ("test_in_domain", Split.TEST_IN_DOMAIN),
     ("test_cross_domain", Split.TEST_CROSS_DOMAIN),
 )
+
+
+DEFAULT_EPOCHS = sel.ListwiseConfig.epochs
 
 
 def load_all_candidates(split: Split, limit_matches: int | None = None) -> pd.DataFrame:
@@ -101,10 +105,33 @@ def main(argv: list[str] | None = None) -> int:
         help="reference aggregation; mean is primary, max demonstrates the bias",
     )
     parser.add_argument("--min-actions", type=int, default=meta.DEFAULT_MIN_ACTIONS)
-    parser.add_argument("--selection-epochs", type=int, default=30)
+    parser.add_argument("--selection-epochs", type=int, default=DEFAULT_EPOCHS)
     parser.add_argument("--seed", type=int, default=settings.random_seed)
     parser.add_argument("--out", default=None, help="report directory")
+    parser.add_argument(
+        "--fit-only",
+        action="store_true",
+        help="fit and save the models, then stop; leaves every report untouched",
+    )
+    parser.add_argument(
+        "--models-dir",
+        type=Path,
+        default=None,
+        help="where to save the fitted models; required to save a non-default run",
+    )
     args = parser.parse_args(argv)
+
+    # Ablations and smoke tests must not replace the headline models.
+    is_headline = (
+        args.limit_matches is None
+        and args.retain_mode == RetainPolicy.mode
+        and args.reference_mode == "mean"
+        and args.selection_epochs == DEFAULT_EPOCHS
+        and args.seed == settings.random_seed
+    )
+    save = is_headline or args.models_dir is not None
+    if args.fit_only and not save:
+        parser.error("--fit-only with non-default settings needs --models-dir")
 
     out = Path(args.out) if args.out else (paths.reports / "decision_quality")
     out.mkdir(parents=True, exist_ok=True)
@@ -169,22 +196,28 @@ def main(argv: list[str] | None = None) -> int:
     print(f"\n  reference policy selected on validation skill: {best.name}")
     report["selected_policy"] = best.name
 
+    turnover = TurnoverModel()
+    models = DecisionQualityModels(
+        suite=suite,
+        xt=xt,
+        policy=best,
+        config=QConfig(turnover=turnover, reference_mode=args.reference_mode),
+        metadata={"random_seed": args.seed, "limit_matches": args.limit_matches},
+    )
+    if save:
+        print(f"  saved models to {save_models(models, args.models_dir)}")
+    else:
+        print("  models not saved: non-default run (pass --models-dir to keep them)")
+    if args.fit_only:
+        return 0
+
     # --- 4. DQ --------------------------------------------------------------- #
     print("\n=== decision quality ===")
-    turnover = TurnoverModel()
-    config = QConfig(turnover=turnover, reference_mode=args.reference_mode)
     scored_by_split: dict[str, pd.DataFrame] = {}
     dq_reports: dict[str, object] = {}
 
     for name, _split in EVALUATION_SPLITS:
-        # Drop excluded candidates BEFORE scoring either side. `action_values`
-        # filters internally, so computing `pi_ref` on the unfiltered frame
-        # would hand `decision_quality` two arrays of different lengths -- and
-        # an excluded option must not carry reference mass either.
-        frame = drop_excluded_candidates(selection_eval[name], suite)
-        values = action_values(frame, suite, xt, config)
-        pi_ref = best.predict(frame)
-        scored = decision_quality(values, selection=pi_ref, mode=args.reference_mode)
+        scored = models.score(selection_eval[name])
         scored_by_split[name] = scored
         summary = summarise(
             scored,

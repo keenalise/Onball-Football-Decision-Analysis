@@ -19,6 +19,12 @@ textColor = "#0b0b0b"
 
 [server]
 headless = true
+# The panel can start and stop scripts, so only this computer may open it.
+address = "localhost"
 
 [browser]
 gatherUsageStats = false
+
+[client]
+# Hides the "Deploy" button: this panel is for one computer only.
+toolbarMode = "minimal"

@@ -1,14 +1,12 @@
-"""Demonstration GUI for the decision-quality pipeline.
+"""The control panel: see the project's state, run its steps, read its results.
 
-A **view** over the research code, never a second copy of it. Nothing in this
-package fits a model, builds a dataset, or computes a metric: it reads the
-artefacts the pipeline already wrote and presents them.
+A layer over the pipeline, never part of it. It starts the same scripts a
+terminal would and reads the files they write; it fits nothing and changes no
+number. Nothing under ``features/``, ``models/`` or ``evaluation/`` may import
+it, and the pipeline must run without Streamlit installed.
 
-CONTEXT.md §12 originally recorded "no backend/frontend — complexity without
-academic justification". That decision was reversed on 24 December 2026 with a
-justification it had not considered: the project is assessed partly by
-demonstration, and a demonstration interface is not a product backend. The
-reversal is recorded in CONTEXT.md §25, and the constraint that survives it is
-this package's boundary — the pipeline must stay fully runnable, and fully
-correct, with the GUI uninstalled.
+- :mod:`steps`  -- what the pipeline's steps are, in plain language
+- :mod:`jobs`   -- starting, watching and stopping one script at a time
+- :mod:`runner` -- the small process that wraps a running script
+- :mod:`charts` -- the pitch and the result charts
 """
