@@ -1,0 +1,1858 @@
+{
+  "random_seed": 42,
+  "retain_mode": "exclude",
+  "reference_mode": "mean",
+  "limit_matches": null,
+  "success": {
+    "models": {
+      "pass": {
+        "action_type": "pass",
+        "n_train": 229639,
+        "base_rate": 0.847735,
+        "base_rate_only": false,
+        "reports": {
+          "validation": {
+            "name": "pass/validation",
+            "n": 39214,
+            "base_rate": 0.850003,
+            "brier": 0.089588,
+            "brier_baseline": 0.127503,
+            "brier_skill_score": 0.29737,
+            "log_loss": 0.287719,
+            "roc_auc": 0.87803,
+            "calibration_in_the_large": -0.005665,
+            "ece": 0.005681,
+            "bins": [
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 108,
+                "mean_predicted": 0.172529,
+                "observed_rate": 0.231481
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 841,
+                "mean_predicted": 0.260245,
+                "observed_rate": 0.272295
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 1340,
+                "mean_predicted": 0.35126,
+                "observed_rate": 0.358209
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 1467,
+                "mean_predicted": 0.452213,
+                "observed_rate": 0.483981
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 1823,
+                "mean_predicted": 0.55116,
+                "observed_rate": 0.564454
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 2249,
+                "mean_predicted": 0.648874,
+                "observed_rate": 0.648733
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 2847,
+                "mean_predicted": 0.75251,
+                "observed_rate": 0.756235
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 4761,
+                "mean_predicted": 0.85419,
+                "observed_rate": 0.864944
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 23778,
+                "mean_predicted": 0.970015,
+                "observed_rate": 0.972706
+              }
+            ]
+          },
+          "test_in_domain": {
+            "name": "pass/test_in_domain",
+            "n": 53888,
+            "base_rate": 0.842006,
+            "brier": 0.087205,
+            "brier_baseline": 0.133065,
+            "brier_skill_score": 0.344644,
+            "log_loss": 0.275498,
+            "roc_auc": 0.898693,
+            "calibration_in_the_large": 0.003806,
+            "ece": 0.007678,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 1,
+                "mean_predicted": 0.051626,
+                "observed_rate": 0.0
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 139,
+                "mean_predicted": 0.1795,
+                "observed_rate": 0.208633
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 1454,
+                "mean_predicted": 0.259848,
+                "observed_rate": 0.265475
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 2033,
+                "mean_predicted": 0.349343,
+                "observed_rate": 0.350221
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 2226,
+                "mean_predicted": 0.450921,
+                "observed_rate": 0.434412
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 2447,
+                "mean_predicted": 0.549678,
+                "observed_rate": 0.533306
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 2947,
+                "mean_predicted": 0.649071,
+                "observed_rate": 0.627418
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 3209,
+                "mean_predicted": 0.752278,
+                "observed_rate": 0.719227
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 5362,
+                "mean_predicted": 0.854846,
+                "observed_rate": 0.843156
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 34070,
+                "mean_predicted": 0.974661,
+                "observed_rate": 0.977311
+              }
+            ]
+          },
+          "test_cross_domain": {
+            "name": "pass/test_cross_domain",
+            "n": 117294,
+            "base_rate": 0.754105,
+            "brier": 0.132951,
+            "brier_baseline": 0.194197,
+            "brier_skill_score": 0.315384,
+            "log_loss": 0.405546,
+            "roc_auc": 0.849289,
+            "calibration_in_the_large": 0.037625,
+            "ece": 0.037926,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 3,
+                "mean_predicted": 0.08501,
+                "observed_rate": 0.0
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 449,
+                "mean_predicted": 0.175376,
+                "observed_rate": 0.162584
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 3647,
+                "mean_predicted": 0.260036,
+                "observed_rate": 0.264875
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 5715,
+                "mean_predicted": 0.351929,
+                "observed_rate": 0.323535
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 7352,
+                "mean_predicted": 0.450889,
+                "observed_rate": 0.402067
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 8230,
+                "mean_predicted": 0.550524,
+                "observed_rate": 0.478858
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 9898,
+                "mean_predicted": 0.649814,
+                "observed_rate": 0.582744
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 10553,
+                "mean_predicted": 0.751,
+                "observed_rate": 0.680565
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 14856,
+                "mean_predicted": 0.854136,
+                "observed_rate": 0.792609
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 56591,
+                "mean_predicted": 0.97073,
+                "observed_rate": 0.95319
+              }
+            ]
+          }
+        },
+        "reference_comparison": {},
+        "feature_importance": {}
+      },
+      "carry": {
+        "action_type": "carry",
+        "n_train": 192789,
+        "base_rate": 0.984449,
+        "base_rate_only": false,
+        "reports": {
+          "validation": {
+            "name": "carry/validation",
+            "n": 33282,
+            "base_rate": 0.98699,
+            "brier": 0.00571,
+            "brier_baseline": 0.012847,
+            "brier_skill_score": 0.555561,
+            "log_loss": 0.036026,
+            "roc_auc": 0.988223,
+            "calibration_in_the_large": -0.002384,
+            "ece": 0.002925,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 167,
+                "mean_predicted": 0.032957,
+                "observed_rate": 0.155689
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 83,
+                "mean_predicted": 0.147188,
+                "observed_rate": 0.096386
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 58,
+                "mean_predicted": 0.24135,
+                "observed_rate": 0.293103
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 16,
+                "mean_predicted": 0.342063,
+                "observed_rate": 0.375
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 15,
+                "mean_predicted": 0.45772,
+                "observed_rate": 0.6
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 16,
+                "mean_predicted": 0.564398,
+                "observed_rate": 0.625
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 63,
+                "mean_predicted": 0.647274,
+                "observed_rate": 0.571429
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 60,
+                "mean_predicted": 0.760601,
+                "observed_rate": 0.8
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 351,
+                "mean_predicted": 0.860763,
+                "observed_rate": 0.880342
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 32453,
+                "mean_predicted": 0.996149,
+                "observed_rate": 0.997751
+              }
+            ]
+          },
+          "test_in_domain": {
+            "name": "carry/test_in_domain",
+            "n": 45446,
+            "base_rate": 0.985939,
+            "brier": 0.005857,
+            "brier_baseline": 0.013865,
+            "brier_skill_score": 0.577568,
+            "log_loss": 0.035796,
+            "roc_auc": 0.983201,
+            "calibration_in_the_large": -0.001049,
+            "ece": 0.001201,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 299,
+                "mean_predicted": 0.031385,
+                "observed_rate": 0.12709
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 112,
+                "mean_predicted": 0.149721,
+                "observed_rate": 0.1875
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 67,
+                "mean_predicted": 0.242158,
+                "observed_rate": 0.208955
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 18,
+                "mean_predicted": 0.3387,
+                "observed_rate": 0.333333
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 16,
+                "mean_predicted": 0.462554,
+                "observed_rate": 0.5625
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 24,
+                "mean_predicted": 0.559526,
+                "observed_rate": 0.625
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 54,
+                "mean_predicted": 0.650678,
+                "observed_rate": 0.62963
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 87,
+                "mean_predicted": 0.757875,
+                "observed_rate": 0.850575
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 321,
+                "mean_predicted": 0.856838,
+                "observed_rate": 0.866044
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 44448,
+                "mean_predicted": 0.996983,
+                "observed_rate": 0.997075
+              }
+            ]
+          },
+          "test_cross_domain": {
+            "name": "carry/test_cross_domain",
+            "n": 96037,
+            "base_rate": 0.978352,
+            "brier": 0.008299,
+            "brier_baseline": 0.021216,
+            "brier_skill_score": 0.608849,
+            "log_loss": 0.051498,
+            "roc_auc": 0.982456,
+            "calibration_in_the_large": -0.001195,
+            "ece": 0.002012,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 919,
+                "mean_predicted": 0.035616,
+                "observed_rate": 0.101197
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 356,
+                "mean_predicted": 0.149001,
+                "observed_rate": 0.134831
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 212,
+                "mean_predicted": 0.241906,
+                "observed_rate": 0.179245
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 81,
+                "mean_predicted": 0.341614,
+                "observed_rate": 0.320988
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 46,
+                "mean_predicted": 0.449361,
+                "observed_rate": 0.521739
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 69,
+                "mean_predicted": 0.560905,
+                "observed_rate": 0.57971
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 165,
+                "mean_predicted": 0.644935,
+                "observed_rate": 0.575758
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 301,
+                "mean_predicted": 0.75695,
+                "observed_rate": 0.730897
+              },
+              {
+                "lower": 0.8,
+                "upper": 0.9,
+                "count": 1021,
+                "mean_predicted": 0.857057,
+                "observed_rate": 0.877571
+              },
+              {
+                "lower": 0.9,
+                "upper": 1.0,
+                "count": 92867,
+                "mean_predicted": 0.995078,
+                "observed_rate": 0.995811
+              }
+            ]
+          }
+        },
+        "reference_comparison": {},
+        "feature_importance": {}
+      },
+      "shoot": {
+        "action_type": "shoot",
+        "n_train": 5129,
+        "base_rate": 0.126535,
+        "base_rate_only": false,
+        "reports": {
+          "validation": {
+            "name": "shoot/validation",
+            "n": 910,
+            "base_rate": 0.118681,
+            "brier": 0.089598,
+            "brier_baseline": 0.104658,
+            "brier_skill_score": 0.143892,
+            "log_loss": 0.310335,
+            "roc_auc": 0.763052,
+            "calibration_in_the_large": -0.004913,
+            "ece": 0.019933,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 609,
+                "mean_predicted": 0.048059,
+                "observed_rate": 0.059113
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 161,
+                "mean_predicted": 0.142176,
+                "observed_rate": 0.15528
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 55,
+                "mean_predicted": 0.239477,
+                "observed_rate": 0.145455
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 30,
+                "mean_predicted": 0.351683,
+                "observed_rate": 0.3
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 31,
+                "mean_predicted": 0.444589,
+                "observed_rate": 0.451613
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 17,
+                "mean_predicted": 0.543665,
+                "observed_rate": 0.647059
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 5,
+                "mean_predicted": 0.62244,
+                "observed_rate": 0.6
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 2,
+                "mean_predicted": 0.756253,
+                "observed_rate": 1.0
+              }
+            ]
+          },
+          "test_in_domain": {
+            "name": "shoot/test_in_domain",
+            "n": 1326,
+            "base_rate": 0.095023,
+            "brier": 0.073325,
+            "brier_baseline": 0.086986,
+            "brier_skill_score": 0.157058,
+            "log_loss": 0.264689,
+            "roc_auc": 0.763667,
+            "calibration_in_the_large": 0.012668,
+            "ece": 0.016981,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 945,
+                "mean_predicted": 0.044838,
+                "observed_rate": 0.045503
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 197,
+                "mean_predicted": 0.140764,
+                "observed_rate": 0.111675
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 62,
+                "mean_predicted": 0.247075,
+                "observed_rate": 0.145161
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 42,
+                "mean_predicted": 0.351946,
+                "observed_rate": 0.285714
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 30,
+                "mean_predicted": 0.441776,
+                "observed_rate": 0.4
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 38,
+                "mean_predicted": 0.572877,
+                "observed_rate": 0.631579
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 12,
+                "mean_predicted": 0.631107,
+                "observed_rate": 0.333333
+              }
+            ]
+          },
+          "test_cross_domain": {
+            "name": "shoot/test_cross_domain",
+            "n": 3421,
+            "base_rate": 0.115171,
+            "brier": 0.083777,
+            "brier_baseline": 0.102036,
+            "brier_skill_score": 0.178947,
+            "log_loss": 0.289466,
+            "roc_auc": 0.797475,
+            "calibration_in_the_large": 0.010343,
+            "ece": 0.010437,
+            "bins": [
+              {
+                "lower": 0.0,
+                "upper": 0.1,
+                "count": 2223,
+                "mean_predicted": 0.047335,
+                "observed_rate": 0.044085
+              },
+              {
+                "lower": 0.1,
+                "upper": 0.2,
+                "count": 608,
+                "mean_predicted": 0.138008,
+                "observed_rate": 0.125
+              },
+              {
+                "lower": 0.2,
+                "upper": 0.3,
+                "count": 207,
+                "mean_predicted": 0.243713,
+                "observed_rate": 0.227053
+              },
+              {
+                "lower": 0.3,
+                "upper": 0.4,
+                "count": 108,
+                "mean_predicted": 0.345015,
+                "observed_rate": 0.259259
+              },
+              {
+                "lower": 0.4,
+                "upper": 0.5,
+                "count": 86,
+                "mean_predicted": 0.446043,
+                "observed_rate": 0.44186
+              },
+              {
+                "lower": 0.5,
+                "upper": 0.6,
+                "count": 104,
+                "mean_predicted": 0.565762,
+                "observed_rate": 0.567308
+              },
+              {
+                "lower": 0.6,
+                "upper": 0.7,
+                "count": 78,
+                "mean_predicted": 0.642795,
+                "observed_rate": 0.589744
+              },
+              {
+                "lower": 0.7,
+                "upper": 0.8,
+                "count": 7,
+                "mean_predicted": 0.743176,
+                "observed_rate": 0.285714
+              }
+            ]
+          }
+        },
+        "reference_comparison": {
+          "validation": {
+            "n": 910,
+            "goal_rate": 0.118681,
+            "ours_brier": 0.089598,
+            "statsbomb_brier": 0.080657,
+            "ours_log_loss": 0.310335,
+            "statsbomb_log_loss": 0.281246,
+            "ours_calibration_in_the_large": -0.004913,
+            "statsbomb_calibration_in_the_large": -0.008296,
+            "correlation": 0.786171
+          },
+          "test_in_domain": {
+            "n": 1326,
+            "goal_rate": 0.095023,
+            "ours_brier": 0.073325,
+            "statsbomb_brier": 0.065213,
+            "ours_log_loss": 0.264689,
+            "statsbomb_log_loss": 0.235679,
+            "ours_calibration_in_the_large": 0.012668,
+            "statsbomb_calibration_in_the_large": 0.010188,
+            "correlation": 0.847358
+          },
+          "test_cross_domain": {
+            "n": 3421,
+            "goal_rate": 0.115171,
+            "ours_brier": 0.083777,
+            "statsbomb_brier": 0.076675,
+            "ours_log_loss": 0.289466,
+            "statsbomb_log_loss": 0.267987,
+            "ours_calibration_in_the_large": 0.010343,
+            "statsbomb_calibration_in_the_large": 0.005739,
+            "correlation": 0.84996
+          }
+        },
+        "feature_importance": {}
+      }
+    },
+    "retain_policy": {
+      "mode": "exclude",
+      "constant": 0.85,
+      "pressure_penalty": 0.1,
+      "note": "retain has no played instances; this probability is assumed"
+    },
+    "retention_base_rate": 0.984449
+  },
+  "expected_threat": {
+    "grid": [
+      16,
+      12
+    ],
+    "actions_seen": 427582,
+    "iterations_run": 73,
+    "converged": true,
+    "value_min": 0.002925498106232989,
+    "value_max": 0.3125743456177763,
+    "value_mean": 0.023428508925981004
+  },
+  "selection": {
+    "uniform": {
+      "name": "uniform",
+      "listwise": false,
+      "n_train_decisions": 0,
+      "reports": {
+        "validation": {
+          "name": "uniform/validation",
+          "n_decisions": 73406,
+          "mean_menu_size": 17.144,
+          "cross_entropy": 2.824999,
+          "uniform_cross_entropy": 2.824999,
+          "skill_vs_uniform": 0.0,
+          "top_k": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0
+          },
+          "mean_reciprocal_rank": 0.060394
+        },
+        "test_in_domain": {
+          "name": "uniform/test_in_domain",
+          "n_decisions": 100660,
+          "mean_menu_size": 17.237,
+          "cross_entropy": 2.832138,
+          "uniform_cross_entropy": 2.832138,
+          "skill_vs_uniform": 0.0,
+          "top_k": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0
+          },
+          "mean_reciprocal_rank": 0.059857
+        },
+        "test_cross_domain": {
+          "name": "uniform/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.789308,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.0,
+          "top_k": {
+            "1": 0.0,
+            "3": 0.0,
+            "5": 0.0
+          },
+          "mean_reciprocal_rank": 0.062472
+        }
+      }
+    },
+    "binary_relevance": {
+      "name": "binary_relevance",
+      "listwise": false,
+      "n_train_decisions": 427582,
+      "reports": {
+        "validation": {
+          "name": "binary_relevance/validation",
+          "n_decisions": 73406,
+          "mean_menu_size": 17.144,
+          "cross_entropy": 2.067113,
+          "uniform_cross_entropy": 2.824999,
+          "skill_vs_uniform": 0.268278,
+          "top_k": {
+            "1": 0.292374,
+            "3": 0.613124,
+            "5": 0.789009
+          },
+          "mean_reciprocal_rank": 0.497508
+        },
+        "test_in_domain": {
+          "name": "binary_relevance/test_in_domain",
+          "n_decisions": 100660,
+          "mean_menu_size": 17.237,
+          "cross_entropy": 2.020688,
+          "uniform_cross_entropy": 2.832138,
+          "skill_vs_uniform": 0.286515,
+          "top_k": {
+            "1": 0.314812,
+            "3": 0.635198,
+            "5": 0.805106
+          },
+          "mean_reciprocal_rank": 0.516633
+        },
+        "test_cross_domain": {
+          "name": "binary_relevance/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.060655,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.261231,
+          "top_k": {
+            "1": 0.295697,
+            "3": 0.614975,
+            "5": 0.785215
+          },
+          "mean_reciprocal_rank": 0.49964
+        }
+      }
+    },
+    "listwise": {
+      "name": "listwise_conditional_logit",
+      "listwise": true,
+      "n_train_decisions": 427557,
+      "reports": {
+        "validation": {
+          "name": "listwise/validation",
+          "n_decisions": 73406,
+          "mean_menu_size": 17.144,
+          "cross_entropy": 2.032021,
+          "uniform_cross_entropy": 2.824999,
+          "skill_vs_uniform": 0.2807,
+          "top_k": {
+            "1": 0.305043,
+            "3": 0.626393,
+            "5": 0.796842
+          },
+          "mean_reciprocal_rank": 0.508649
+        },
+        "test_in_domain": {
+          "name": "listwise/test_in_domain",
+          "n_decisions": 100660,
+          "mean_menu_size": 17.237,
+          "cross_entropy": 1.983829,
+          "uniform_cross_entropy": 2.832138,
+          "skill_vs_uniform": 0.299529,
+          "top_k": {
+            "1": 0.324021,
+            "3": 0.648003,
+            "5": 0.812199
+          },
+          "mean_reciprocal_rank": 0.525455
+        },
+        "test_cross_domain": {
+          "name": "listwise/test_cross_domain",
+          "n_decisions": 216752,
+          "mean_menu_size": 16.518,
+          "cross_entropy": 2.04022,
+          "uniform_cross_entropy": 2.789308,
+          "skill_vs_uniform": 0.268557,
+          "top_k": {
+            "1": 0.301815,
+            "3": 0.622449,
+            "5": 0.791333
+          },
+          "mean_reciprocal_rank": 0.505528
+        }
+      }
+    }
+  },
+  "selected_policy": "listwise_conditional_logit",
+  "decision_quality": {
+    "validation": {
+      "n_decisions": 73412,
+      "n_candidates": 1185180,
+      "mean_menu_size": 16.144,
+      "reference_mode": "mean",
+      "uniform_reference": false,
+      "retain_policy": {
+        "mode": "exclude",
+        "constant": 0.85,
+        "pressure_penalty": 0.1,
+        "note": "retain has no played instances; this probability is assumed"
+      },
+      "turnover": {
+        "mirror": true,
+        "discount": 1.0,
+        "shot_recovery": 0.25
+      },
+      "dq_mean": 9e-06,
+      "dq_std": 0.010354,
+      "fraction_positive": 0.55584,
+      "by_action_type": {
+        "carry": 0.002226,
+        "pass": -0.001877,
+        "shoot": 0.00019
+      }
+    },
+    "test_in_domain": {
+      "n_decisions": 100674,
+      "n_candidates": 1634711,
+      "mean_menu_size": 16.238,
+      "reference_mode": "mean",
+      "uniform_reference": false,
+      "retain_policy": {
+        "mode": "exclude",
+        "constant": 0.85,
+        "pressure_penalty": 0.1,
+        "note": "retain has no played instances; this probability is assumed"
+      },
+      "turnover": {
+        "mirror": true,
+        "discount": 1.0,
+        "shot_recovery": 0.25
+      },
+      "dq_mean": -0.000108,
+      "dq_std": 0.009319,
+      "fraction_positive": 0.546026,
+      "by_action_type": {
+        "carry": 0.001832,
+        "pass": -0.001674,
+        "shoot": -0.002994
+      }
+    },
+    "test_cross_domain": {
+      "n_decisions": 216775,
+      "n_candidates": 3363977,
+      "mean_menu_size": 15.518,
+      "reference_mode": "mean",
+      "uniform_reference": false,
+      "retain_policy": {
+        "mode": "exclude",
+        "constant": 0.85,
+        "pressure_penalty": 0.1,
+        "note": "retain has no played instances; this probability is assumed"
+      },
+      "turnover": {
+        "mirror": true,
+        "discount": 1.0,
+        "shot_recovery": 0.25
+      },
+      "dq_mean": -8.8e-05,
+      "dq_std": 0.010487,
+      "fraction_positive": 0.529965,
+      "by_action_type": {
+        "carry": 0.002461,
+        "pass": -0.002086,
+        "shoot": -0.00313
+      }
+    }
+  },
+  "meta_metrics": {
+    "validation": {
+      "metric": "dq",
+      "split": "validation",
+      "verdict": "discrimination r=0.148 (below the 0.5 target)",
+      "discrimination": [
+        {
+          "min_actions": 20,
+          "n_players": 304,
+          "mean_correlation": 0.13209,
+          "std_correlation": 0.039451,
+          "spearman_brown": 0.233356,
+          "shuffled_mean": 0.019449,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 50,
+          "n_players": 236,
+          "mean_correlation": 0.147768,
+          "std_correlation": 0.046707,
+          "spearman_brown": 0.257488,
+          "shuffled_mean": -0.012936,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 100,
+          "n_players": 133,
+          "mean_correlation": 0.185842,
+          "std_correlation": 0.072644,
+          "spearman_brown": 0.313434,
+          "shuffled_mean": -0.002125,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 200,
+          "n_players": 35,
+          "mean_correlation": 0.271905,
+          "std_correlation": 0.137973,
+          "spearman_brown": 0.427555,
+          "shuffled_mean": 0.023641,
+          "meets_target_0_5": false,
+          "exceeds_null": false
+        }
+      ],
+      "stability": [],
+      "independence": [
+        {
+          "against": "xt_added",
+          "n_players": 236,
+          "correlation": 0.184628,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "q_value_metric",
+          "n_players": 236,
+          "correlation": 0.323183,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "goals_assists_per_90",
+          "n_players": 236,
+          "correlation": 0.066094,
+          "independent_below_0_5": true
+        }
+      ],
+      "notes": []
+    },
+    "test_in_domain": {
+      "metric": "dq",
+      "split": "test_in_domain",
+      "verdict": "discrimination r=0.244 (below the 0.5 target)",
+      "discrimination": [
+        {
+          "min_actions": 20,
+          "n_players": 438,
+          "mean_correlation": 0.186189,
+          "std_correlation": 0.039674,
+          "spearman_brown": 0.313928,
+          "shuffled_mean": -0.007131,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 50,
+          "n_players": 372,
+          "mean_correlation": 0.243816,
+          "std_correlation": 0.045414,
+          "spearman_brown": 0.392045,
+          "shuffled_mean": -0.018784,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 100,
+          "n_players": 304,
+          "mean_correlation": 0.279892,
+          "std_correlation": 0.041335,
+          "spearman_brown": 0.437369,
+          "shuffled_mean": 0.008915,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 200,
+          "n_players": 188,
+          "mean_correlation": 0.276973,
+          "std_correlation": 0.043945,
+          "spearman_brown": 0.433796,
+          "shuffled_mean": -0.016139,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        }
+      ],
+      "stability": [],
+      "independence": [
+        {
+          "against": "xt_added",
+          "n_players": 372,
+          "correlation": 0.093833,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "q_value_metric",
+          "n_players": 372,
+          "correlation": 0.174959,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "goals_assists_per_90",
+          "n_players": 372,
+          "correlation": 0.025513,
+          "independent_below_0_5": true
+        }
+      ],
+      "notes": []
+    },
+    "test_cross_domain": {
+      "metric": "dq",
+      "split": "test_cross_domain",
+      "verdict": "discrimination r=0.246 (below the 0.5 target)",
+      "discrimination": [
+        {
+          "min_actions": 20,
+          "n_players": 800,
+          "mean_correlation": 0.176905,
+          "std_correlation": 0.033814,
+          "spearman_brown": 0.300627,
+          "shuffled_mean": 0.005702,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 50,
+          "n_players": 690,
+          "mean_correlation": 0.246225,
+          "std_correlation": 0.028942,
+          "spearman_brown": 0.395153,
+          "shuffled_mean": 0.002388,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 100,
+          "n_players": 568,
+          "mean_correlation": 0.285099,
+          "std_correlation": 0.022044,
+          "spearman_brown": 0.4437,
+          "shuffled_mean": -0.009457,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        },
+        {
+          "min_actions": 200,
+          "n_players": 335,
+          "mean_correlation": 0.34542,
+          "std_correlation": 0.043316,
+          "spearman_brown": 0.513476,
+          "shuffled_mean": 0.004314,
+          "meets_target_0_5": false,
+          "exceeds_null": true
+        }
+      ],
+      "stability": [],
+      "independence": [
+        {
+          "against": "xt_added",
+          "n_players": 690,
+          "correlation": 0.346031,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "q_value_metric",
+          "n_players": 690,
+          "correlation": 0.441036,
+          "independent_below_0_5": true
+        },
+        {
+          "against": "goals_assists_per_90",
+          "n_players": 690,
+          "correlation": 0.184599,
+          "independent_below_0_5": true
+        }
+      ],
+      "notes": []
+    }
+  },
+  "error_analysis": {
+    "validation": {
+      "split": "validation",
+      "by_dimension": {
+        "position_group": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 35033,
+            "mean": 1.9e-05,
+            "std": 0.007287,
+            "standard_error": 3.9e-05,
+            "fraction_positive": 0.56658
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 7539,
+            "mean": 0.000282,
+            "std": 0.020148,
+            "standard_error": 0.000232,
+            "fraction_positive": 0.504974
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 3670,
+            "mean": -0.000687,
+            "std": 0.006024,
+            "standard_error": 9.9e-05,
+            "fraction_positive": 0.576022
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 26024,
+            "mean": 2.3e-05,
+            "std": 0.010347,
+            "standard_error": 6.4e-05,
+            "fraction_positive": 0.553989
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 1140,
+            "mean": -0.000185,
+            "std": 0.004859,
+            "standard_error": 0.000144,
+            "fraction_positive": 0.539474
+          }
+        ],
+        "pitch_third": [
+          {
+            "dimension": "pitch_third",
+            "value": "final",
+            "n": 18704,
+            "mean": 8.8e-05,
+            "std": 0.019663,
+            "standard_error": 0.000144,
+            "fraction_positive": 0.479042
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "middle",
+            "n": 37126,
+            "mean": -9e-06,
+            "std": 0.00268,
+            "standard_error": 1.4e-05,
+            "fraction_positive": 0.559554
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "own",
+            "n": 17576,
+            "mean": -3.7e-05,
+            "std": 0.004596,
+            "standard_error": 3.5e-05,
+            "fraction_positive": 0.629722
+          }
+        ],
+        "visibility_band": [
+          {
+            "dimension": "visibility_band",
+            "value": "0-4",
+            "n": 18069,
+            "mean": -0.000137,
+            "std": 0.008641,
+            "standard_error": 6.4e-05,
+            "fraction_positive": 0.580165
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "5-6",
+            "n": 8407,
+            "mean": -4.6e-05,
+            "std": 0.008918,
+            "standard_error": 9.7e-05,
+            "fraction_positive": 0.607113
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "7-8",
+            "n": 14505,
+            "mean": 0.000128,
+            "std": 0.011366,
+            "standard_error": 9.4e-05,
+            "fraction_positive": 0.569804
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "9-11",
+            "n": 32425,
+            "mean": 5.1e-05,
+            "std": 0.011075,
+            "standard_error": 6.2e-05,
+            "fraction_positive": 0.522745
+          }
+        ],
+        "action_type": [
+          {
+            "dimension": "action_type",
+            "value": "carry",
+            "n": 33282,
+            "mean": 0.002226,
+            "std": 0.010032,
+            "standard_error": 5.5e-05,
+            "fraction_positive": 0.767051
+          },
+          {
+            "dimension": "action_type",
+            "value": "pass",
+            "n": 39214,
+            "mean": -0.001877,
+            "std": 0.008553,
+            "standard_error": 4.3e-05,
+            "fraction_positive": 0.380578
+          },
+          {
+            "dimension": "action_type",
+            "value": "shoot",
+            "n": 910,
+            "mean": 0.00019,
+            "std": 0.038488,
+            "standard_error": 0.001276,
+            "fraction_positive": 0.383516
+          }
+        ]
+      },
+      "position_bias": {
+        "strata": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 35033,
+            "mean": 1.9e-05,
+            "std": 0.007287,
+            "standard_error": 3.9e-05,
+            "fraction_positive": 0.56658
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 7539,
+            "mean": 0.000282,
+            "std": 0.020148,
+            "standard_error": 0.000232,
+            "fraction_positive": 0.504974
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 3670,
+            "mean": -0.000687,
+            "std": 0.006024,
+            "standard_error": 9.9e-05,
+            "fraction_positive": 0.576022
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 26024,
+            "mean": 2.3e-05,
+            "std": 0.010347,
+            "standard_error": 6.4e-05,
+            "fraction_positive": 0.553989
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 1140,
+            "mean": -0.000185,
+            "std": 0.004859,
+            "standard_error": 0.000144,
+            "fraction_positive": 0.539474
+          }
+        ],
+        "defensive_advantage": -0.000487,
+        "advantage_in_standard_errors": -1.848,
+        "failure_mode_present": false,
+        "ranking_best_first": [
+          "forward",
+          "midfielder",
+          "defender",
+          "other",
+          "goalkeeper"
+        ]
+      },
+      "notes": []
+    },
+    "test_in_domain": {
+      "split": "test_in_domain",
+      "by_dimension": {
+        "position_group": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 46095,
+            "mean": -0.000191,
+            "std": 0.006014,
+            "standard_error": 2.8e-05,
+            "fraction_positive": 0.544875
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 14632,
+            "mean": -0.000157,
+            "std": 0.016517,
+            "standard_error": 0.000137,
+            "fraction_positive": 0.517496
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 5404,
+            "mean": -0.000594,
+            "std": 0.005432,
+            "standard_error": 7.4e-05,
+            "fraction_positive": 0.588823
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 31294,
+            "mean": 0.0001,
+            "std": 0.009437,
+            "standard_error": 5.3e-05,
+            "fraction_positive": 0.550105
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 3235,
+            "mean": 8.3e-05,
+            "std": 0.006415,
+            "standard_error": 0.000113,
+            "fraction_positive": 0.580526
+          }
+        ],
+        "pitch_third": [
+          {
+            "dimension": "pitch_third",
+            "value": "final",
+            "n": 25662,
+            "mean": -0.000152,
+            "std": 0.017571,
+            "standard_error": 0.00011,
+            "fraction_positive": 0.469566
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "middle",
+            "n": 49573,
+            "mean": -0.0001,
+            "std": 0.002716,
+            "standard_error": 1.2e-05,
+            "fraction_positive": 0.543683
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "own",
+            "n": 25425,
+            "mean": -8.1e-05,
+            "std": 0.004224,
+            "standard_error": 2.6e-05,
+            "fraction_positive": 0.627768
+          }
+        ],
+        "visibility_band": [
+          {
+            "dimension": "visibility_band",
+            "value": "0-4",
+            "n": 16051,
+            "mean": -0.00014,
+            "std": 0.006619,
+            "standard_error": 5.2e-05,
+            "fraction_positive": 0.563765
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "5-6",
+            "n": 11882,
+            "mean": 9.6e-05,
+            "std": 0.007488,
+            "standard_error": 6.9e-05,
+            "fraction_positive": 0.610503
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "7-8",
+            "n": 19520,
+            "mean": -2.5e-05,
+            "std": 0.01002,
+            "standard_error": 7.2e-05,
+            "fraction_positive": 0.561322
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "9-11",
+            "n": 53207,
+            "mean": -0.000175,
+            "std": 0.010085,
+            "standard_error": 4.4e-05,
+            "fraction_positive": 0.520665
+          }
+        ],
+        "action_type": [
+          {
+            "dimension": "action_type",
+            "value": "carry",
+            "n": 45446,
+            "mean": 0.001832,
+            "std": 0.009203,
+            "standard_error": 4.3e-05,
+            "fraction_positive": 0.737315
+          },
+          {
+            "dimension": "action_type",
+            "value": "pass",
+            "n": 53888,
+            "mean": -0.001674,
+            "std": 0.007747,
+            "standard_error": 3.3e-05,
+            "fraction_positive": 0.389382
+          },
+          {
+            "dimension": "action_type",
+            "value": "shoot",
+            "n": 1326,
+            "mean": -0.002994,
+            "std": 0.031841,
+            "standard_error": 0.000874,
+            "fraction_positive": 0.355958
+          }
+        ]
+      },
+      "position_bias": {
+        "strata": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 46095,
+            "mean": -0.000191,
+            "std": 0.006014,
+            "standard_error": 2.8e-05,
+            "fraction_positive": 0.544875
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 14632,
+            "mean": -0.000157,
+            "std": 0.016517,
+            "standard_error": 0.000137,
+            "fraction_positive": 0.517496
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 5404,
+            "mean": -0.000594,
+            "std": 0.005432,
+            "standard_error": 7.4e-05,
+            "fraction_positive": 0.588823
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 31294,
+            "mean": 0.0001,
+            "std": 0.009437,
+            "standard_error": 5.3e-05,
+            "fraction_positive": 0.550105
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 3235,
+            "mean": 8.3e-05,
+            "std": 0.006415,
+            "standard_error": 0.000113,
+            "fraction_positive": 0.580526
+          }
+        ],
+        "defensive_advantage": -0.000364,
+        "advantage_in_standard_errors": -2.184,
+        "failure_mode_present": false,
+        "ranking_best_first": [
+          "midfielder",
+          "other",
+          "forward",
+          "defender",
+          "goalkeeper"
+        ]
+      },
+      "notes": []
+    },
+    "test_cross_domain": {
+      "split": "test_cross_domain",
+      "by_dimension": {
+        "position_group": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 98195,
+            "mean": -0.000303,
+            "std": 0.006784,
+            "standard_error": 2.2e-05,
+            "fraction_positive": 0.523408
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 38187,
+            "mean": 0.000296,
+            "std": 0.016861,
+            "standard_error": 8.6e-05,
+            "fraction_positive": 0.531385
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 11707,
+            "mean": -0.000802,
+            "std": 0.006756,
+            "standard_error": 6.2e-05,
+            "fraction_positive": 0.533014
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 59697,
+            "mean": 0.000168,
+            "std": 0.011214,
+            "standard_error": 4.6e-05,
+            "fraction_positive": 0.539039
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 8966,
+            "mean": -0.000133,
+            "std": 0.006694,
+            "standard_error": 7.1e-05,
+            "fraction_positive": 0.531341
+          }
+        ],
+        "pitch_third": [
+          {
+            "dimension": "pitch_third",
+            "value": "final",
+            "n": 54925,
+            "mean": 0.000478,
+            "std": 0.019672,
+            "standard_error": 8.4e-05,
+            "fraction_positive": 0.497606
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "middle",
+            "n": 99973,
+            "mean": -0.000265,
+            "std": 0.003239,
+            "standard_error": 1e-05,
+            "fraction_positive": 0.522391
+          },
+          {
+            "dimension": "pitch_third",
+            "value": "own",
+            "n": 61854,
+            "mean": -0.000304,
+            "std": 0.00494,
+            "standard_error": 2e-05,
+            "fraction_positive": 0.570941
+          }
+        ],
+        "visibility_band": [
+          {
+            "dimension": "visibility_band",
+            "value": "0-4",
+            "n": 51175,
+            "mean": -0.0003,
+            "std": 0.006892,
+            "standard_error": 3e-05,
+            "fraction_positive": 0.557401
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "5-6",
+            "n": 46000,
+            "mean": -0.000135,
+            "std": 0.007565,
+            "standard_error": 3.5e-05,
+            "fraction_positive": 0.54113
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "7-8",
+            "n": 58854,
+            "mean": -8e-06,
+            "std": 0.010437,
+            "standard_error": 4.3e-05,
+            "fraction_positive": 0.527339
+          },
+          {
+            "dimension": "visibility_band",
+            "value": "9-11",
+            "n": 60723,
+            "mean": 5e-05,
+            "std": 0.014267,
+            "standard_error": 5.8e-05,
+            "fraction_positive": 0.50093
+          }
+        ],
+        "action_type": [
+          {
+            "dimension": "action_type",
+            "value": "carry",
+            "n": 96037,
+            "mean": 0.002461,
+            "std": 0.010785,
+            "standard_error": 3.5e-05,
+            "fraction_positive": 0.764299
+          },
+          {
+            "dimension": "action_type",
+            "value": "pass",
+            "n": 117294,
+            "mean": -0.002086,
+            "std": 0.008339,
+            "standard_error": 2.4e-05,
+            "fraction_positive": 0.342771
+          },
+          {
+            "dimension": "action_type",
+            "value": "shoot",
+            "n": 3421,
+            "mean": -0.00313,
+            "std": 0.031467,
+            "standard_error": 0.000538,
+            "fraction_positive": 0.369775
+          }
+        ]
+      },
+      "position_bias": {
+        "strata": [
+          {
+            "dimension": "position_group",
+            "value": "defender",
+            "n": 98195,
+            "mean": -0.000303,
+            "std": 0.006784,
+            "standard_error": 2.2e-05,
+            "fraction_positive": 0.523408
+          },
+          {
+            "dimension": "position_group",
+            "value": "forward",
+            "n": 38187,
+            "mean": 0.000296,
+            "std": 0.016861,
+            "standard_error": 8.6e-05,
+            "fraction_positive": 0.531385
+          },
+          {
+            "dimension": "position_group",
+            "value": "goalkeeper",
+            "n": 11707,
+            "mean": -0.000802,
+            "std": 0.006756,
+            "standard_error": 6.2e-05,
+            "fraction_positive": 0.533014
+          },
+          {
+            "dimension": "position_group",
+            "value": "midfielder",
+            "n": 59697,
+            "mean": 0.000168,
+            "std": 0.011214,
+            "standard_error": 4.6e-05,
+            "fraction_positive": 0.539039
+          },
+          {
+            "dimension": "position_group",
+            "value": "other",
+            "n": 8966,
+            "mean": -0.000133,
+            "std": 0.006694,
+            "standard_error": 7.1e-05,
+            "fraction_positive": 0.531341
+          }
+        ],
+        "defensive_advantage": -0.000785,
+        "advantage_in_standard_errors": -6.651,
+        "failure_mode_present": false,
+        "ranking_best_first": [
+          "forward",
+          "midfielder",
+          "other",
+          "defender",
+          "goalkeeper"
+        ]
+      },
+      "notes": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/home/keen-alise/Downloads/my projects/Onball footall decision analysis  /models/set_models/vcse.pt",
+  "split": "test_in_domain",
+  "n_decisions": 46202,
+  "mean_opponent_share": 0.42906,
+  "mean_actor_share": 0.058557,
+  "lane_distance_correlation": 0.044479,
+  "target_distance_correlation": 0.005994,
+  "top_is_opponent": 0.228323,
+  "mean_rank_of_nearest_lane_opponent": 9.68064,
+  "mean_peakedness": 3.671115
+}

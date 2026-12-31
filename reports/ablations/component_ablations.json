@@ -1,0 +1,140 @@
+{
+  "random_seed": 42,
+  "pooled_rows": 322741,
+  "pooled_matches": 293,
+  "split_designs": [
+    {
+      "design": "chronological_match",
+      "feature_set": "all",
+      "is_honest": true,
+      "n_train": 268853,
+      "n_test": 53888,
+      "brier": 0.087071,
+      "log_loss": 0.274921,
+      "roc_auc": 0.899325,
+      "ece": 0.007538,
+      "warning": null,
+      "notes": []
+    },
+    {
+      "design": "random_match",
+      "feature_set": "all",
+      "is_honest": false,
+      "n_train": 243498,
+      "n_test": 79243,
+      "brier": 0.088832,
+      "log_loss": 0.283341,
+      "roc_auc": 0.887974,
+      "ece": 0.003571,
+      "warning": "NOT a performance result: produced by a deliberately leaky split",
+      "notes": []
+    },
+    {
+      "design": "random_action",
+      "feature_set": "all",
+      "is_honest": false,
+      "n_train": 241915,
+      "n_test": 80826,
+      "brier": 0.088219,
+      "log_loss": 0.281749,
+      "roc_auc": 0.888759,
+      "ece": 0.003871,
+      "warning": "NOT a performance result: produced by a deliberately leaky split",
+      "notes": []
+    }
+  ],
+  "leakage_summary": {
+    "available": true,
+    "chronological_brier": 0.087071,
+    "designs": {
+      "random_match": {
+        "brier": 0.088832,
+        "apparent_improvement": -0.001761,
+        "relative_improvement": -0.020227
+      },
+      "random_action": {
+        "brier": 0.088219,
+        "apparent_improvement": -0.001148,
+        "relative_improvement": -0.013185
+      }
+    }
+  },
+  "split_design_caveat": "The three-way split comparison is CONFOUNDED: the designs differ in which rows are tested and in training-set size, so no difference between them is attributable to leakage. Use controlled_contamination.",
+  "controlled_contamination": [
+    {
+      "design": "clean",
+      "feature_set": "all",
+      "is_honest": true,
+      "n_train": 268853,
+      "n_test": 26944,
+      "brier": 0.086479,
+      "log_loss": 0.273276,
+      "roc_auc": 0.900591,
+      "ece": 0.008856,
+      "warning": null,
+      "notes": []
+    },
+    {
+      "design": "contaminated",
+      "feature_set": "all",
+      "is_honest": true,
+      "n_train": 268853,
+      "n_test": 26944,
+      "brier": 0.086388,
+      "log_loss": 0.273101,
+      "roc_auc": 0.900565,
+      "ece": 0.008962,
+      "warning": null,
+      "notes": []
+    }
+  ],
+  "contamination_summary": {
+    "available": true,
+    "clean_brier": 0.086479,
+    "contaminated_brier": 0.086388,
+    "brier_inflation": 9.1e-05,
+    "relative_inflation": 0.001051,
+    "clean_auc": 0.900591,
+    "contaminated_auc": 0.900565,
+    "n_test": 26944,
+    "train_sizes_matched": true,
+    "note": "Identical test rows and matched training-set size, so the difference is attributable to same-match contamination."
+  },
+  "feature_sets": [
+    {
+      "design": "chronological_match",
+      "feature_set": "all",
+      "is_honest": true,
+      "n_train": 268853,
+      "n_test": 53888,
+      "brier": 0.087071,
+      "log_loss": 0.274921,
+      "roc_auc": 0.899325,
+      "ece": 0.007538,
+      "warning": null,
+      "notes": []
+    },
+    {
+      "design": "chronological_match",
+      "feature_set": "event_only",
+      "is_honest": true,
+      "n_train": 268853,
+      "n_test": 53888,
+      "brier": 0.094202,
+      "log_loss": 0.306341,
+      "roc_auc": 0.864703,
+      "ece": 0.00663,
+      "warning": null,
+      "notes": []
+    }
+  ],
+  "feature_set_summary": {
+    "available": true,
+    "brier_with_freeze_frame": 0.087071,
+    "brier_event_only": 0.094202,
+    "brier_improvement": 0.007132,
+    "auc_with_freeze_frame": 0.899325,
+    "auc_event_only": 0.864703,
+    "n_freeze_frame_features": 8
+  }
+}

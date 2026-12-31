@@ -56,11 +56,24 @@ data/raw/statsbomb/competitions.json
 # ---------------------------------------------------------------------------
 # Generated outputs
 # ---------------------------------------------------------------------------
-models/
-mlruns/
-mlartifacts/
+# Leading slash matters: a bare `models/` also matches
+# src/beyond_the_result/models/, which silently excluded the entire model
+# source package (xt, baselines, tokens, neural, dataset, training) from
+# version control. Anchor generated-output patterns to the repository root.
+/models/
+/mlruns/
+/mlartifacts/
 reports/figures/*
 !reports/figures/.gitkeep
+# Scored DQ tables: 386 MB of regenerable Parquet across 10 files, and GitHub
+# rejects the push outright because dq_test_cross_domain.parquet is 124 MB
+# against a hard 100 MB limit. They are build outputs, not results: the JSON
+# summaries and results_digest.md beside them stay tracked, and those are what
+# any number in the thesis is cited from.
+# Rebuild with: uv run python scripts/build_decision_quality.py
+reports/**/*.parquet
+# Per-match scores name individual players (AGENTS.md §6.6); keep them local.
+reports/match_scores/
 *.pkl
 *.joblib
 *.log

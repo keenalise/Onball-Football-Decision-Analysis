@@ -24,6 +24,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+import pandas as pd
 import pyarrow as pa
 import pyarrow.parquet as pq
 
@@ -32,7 +33,7 @@ from beyond_the_result.data import splits as split_mod
 from beyond_the_result.data import statsbomb as sb
 from beyond_the_result.data.splits import Split
 from beyond_the_result.features.action_menu import MenuConfig, build_menu, state_from_event
-from beyond_the_result.features.extraction import ALL_COLUMNS, extract_menu
+from beyond_the_result.features.extraction import extract_menu
 
 logger = logging.getLogger(__name__)
 
@@ -141,12 +142,36 @@ def _rows_for_match(
             yield row, 1 if i == 0 else 0
 
 
-class _SplitWriter:
-    """Buffered Parquet writer for one split."""
+def match_candidates(
+    match: sb.MatchRef,
+    events: list[dict[str, Any]],
+    frames: dict[str, dict[str, Any]],
+    cfg: MenuConfig | None = None,
+) -> pd.DataFrame:
+    """One match's candidate rows in memory, identical to the built dataset.
 
-    def __init__(self, directory: Path, batch_rows: int) -> None:
+    Goes through the same row generator and :data:`SCHEMA` as the Parquet build:
+    the float32 rounding is part of what the models were fitted on.
+    """
+    rows = [
+        row for row, _new in _rows_for_match(match, events, frames, cfg or MenuConfig(), BuildReport())
+    ]
+    columns = {name: [r[name] for r in rows] for name in SCHEMA.names}
+    return pa.Table.from_pydict(columns, schema=SCHEMA).to_pandas()
+
+
+class _SplitWriter:
+    """Buffered Parquet writer for one split.
+
+    Generic over the schema so the candidate table and the player-set table
+    (``data/player_sets.py``) share one implementation; the column order comes
+    from the schema itself, so the two cannot drift apart.
+    """
+
+    def __init__(self, directory: Path, batch_rows: int, schema: pa.Schema = SCHEMA) -> None:
         self.directory = directory
         self.batch_rows = batch_rows
+        self.schema = schema
         self.directory.mkdir(parents=True, exist_ok=True)
         self._writer: pq.ParquetWriter | None = None
         self._buffer: list[dict[str, Any]] = []
@@ -160,11 +185,11 @@ class _SplitWriter:
     def flush(self) -> None:
         if not self._buffer:
             return
-        columns = {name: [r[name] for r in self._buffer] for name in ALL_COLUMNS}
-        table = pa.Table.from_pydict(columns, schema=SCHEMA)
+        columns = {name: [r[name] for r in self._buffer] for name in self.schema.names}
+        table = pa.Table.from_pydict(columns, schema=self.schema)
         if self._writer is None:
             self._writer = pq.ParquetWriter(
-                self.directory / "part-0000.parquet", SCHEMA, compression="zstd"
+                self.directory / "part-0000.parquet", self.schema, compression="zstd"
             )
         self._writer.write_table(table)
         self.rows_written += len(self._buffer)
