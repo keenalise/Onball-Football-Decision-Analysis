@@ -25,9 +25,9 @@ Split: **test_in_domain** unless stated otherwise.
 
 | Measurement | Value | Source | Note |
 |---|---:|---|---|
-| uniform — cross-entropy | `2.83214` | `decision_quality.json` | skill +0.0000, top-1 0.0000 |
-| binary_relevance — cross-entropy | `2.02069` | `decision_quality.json` | skill +0.2865, top-1 0.3148 |
-| listwise — cross-entropy | `1.98383` | `decision_quality.json` | skill +0.2995, top-1 0.3240 |
+| uniform — cross-entropy | `2.79673` | `decision_quality.json` | skill -0.0000, top-1 0.0001 |
+| binary_relevance — cross-entropy | `2.00945` | `decision_quality.json` | skill +0.2815, top-1 0.3164 |
+| listwise — cross-entropy | `1.96796` | `decision_quality.json` | skill +0.2963, top-1 0.3265 |
 | policy used | `listwise_conditional_logit` | `decision_quality.json` | selected on validation skill |
 
 ## Decision quality
@@ -35,22 +35,22 @@ Split: **test_in_domain** unless stated otherwise.
 | Measurement | Value | Source | Note |
 |---|---:|---|---|
 | n_decisions | `100674` | `decision_quality.json` | decisions scored |
-| mean_menu_size | `17.23800` | `decision_quality.json` | candidates per decision |
-| dq_mean | `-0.00011` | `decision_quality.json` | ≈ 0 by construction: pi_ref predicts the played action |
-| dq_std | `0.00932` | `decision_quality.json` |  |
-| fraction_positive | `0.54603` | `decision_quality.json` |  |
+| mean_menu_size | `16.92300` | `decision_quality.json` | candidates per decision |
+| dq_mean | `-0.00010` | `decision_quality.json` | ≈ 0 by construction: pi_ref predicts the played action |
+| dq_std | `0.00927` | `decision_quality.json` |  |
+| fraction_positive | `0.54846` | `decision_quality.json` |  |
 
 ## Franks meta-metrics
 
 | Measurement | Value | Source | Note |
 |---|---:|---|---|
-| discrimination (≥ 20 actions) | `0.18619` | `decision_quality.json` | null -0.0071, n=438, Spearman-Brown +0.3139 |
-| discrimination (≥ 50 actions) | `0.24382` | `decision_quality.json` | null -0.0188, n=372, Spearman-Brown +0.3921 |
-| discrimination (≥ 100 actions) | `0.27989` | `decision_quality.json` | null +0.0089, n=304, Spearman-Brown +0.4374 |
-| discrimination (≥ 200 actions) | `0.27696` | `decision_quality.json` | null -0.0161, n=188, Spearman-Brown +0.4338 |
-| independence vs xt_added | `0.09383` | `decision_quality.json` | independent |
-| independence vs q_value_metric | `0.17496` | `decision_quality.json` | independent |
-| independence vs goals_assists_per_90 | `0.02551` | `decision_quality.json` | independent |
+| discrimination (≥ 20 actions) | `0.18639` | `decision_quality.json` | null -0.0047, n=438, Spearman-Brown +0.3142 |
+| discrimination (≥ 50 actions) | `0.24678` | `decision_quality.json` | null -0.0171, n=372, Spearman-Brown +0.3959 |
+| discrimination (≥ 100 actions) | `0.28694` | `decision_quality.json` | null +0.0068, n=304, Spearman-Brown +0.4459 |
+| discrimination (≥ 200 actions) | `0.28418` | `decision_quality.json` | null -0.0173, n=188, Spearman-Brown +0.4426 |
+| independence vs xt_added | `0.09020` | `decision_quality.json` | independent |
+| independence vs q_value_metric | `0.16421` | `decision_quality.json` | independent |
+| independence vs goals_assists_per_90 | `0.01285` | `decision_quality.json` | independent |
 
 ## Set-model ladder
 
@@ -70,14 +70,14 @@ Split: **test_in_domain** unless stated otherwise.
 
 | Measurement | Value | Source | Note |
 |---|---:|---|---|
-| baseline | `0.24382` | `ablations.json` | dependence |r| 0.175, 0.546 of actions positive |
-| reference_p75 | `0.43037` | `ablations.json` | dependence |r| 0.403, 0.229 of actions positive |
-| reference_max | `0.89547` | `ablations.json` | dependence |r| 0.908, 0.000 of actions positive — **measures the situation, not the choice** |
-| uniform_reference | `0.19923` | `ablations.json` | dependence |r| 0.433, 0.684 of actions positive |
-| menu_pass_only | `0.20712` | `ablations.json` | dependence |r| 0.367, 0.571 of actions positive |
-| menu_no_retain | `0.24382` | `ablations.json` | dependence |r| 0.175, 0.546 of actions positive |
-| menu_no_shot | `0.28059` | `ablations.json` | dependence |r| 0.232, 0.548 of actions positive |
-| max-reference: fraction positive | `0.00000` | `ablations.json` | against 0.546 under the mean reference |
+| baseline | `0.24678` | `ablations.json` | dependence |r| 0.164, 0.548 of actions positive |
+| reference_p75 | `0.43464` | `ablations.json` | dependence |r| 0.447, 0.237 of actions positive |
+| reference_max | `0.89387` | `ablations.json` | dependence |r| 0.910, 0.000 of actions positive — **measures the situation, not the choice** |
+| uniform_reference | `0.16772` | `ablations.json` | dependence |r| 0.344, 0.691 of actions positive |
+| menu_pass_only | `0.21191` | `ablations.json` | dependence |r| 0.380, 0.571 of actions positive |
+| menu_no_retain | `0.24679` | `ablations.json` | dependence |r| 0.164, 0.548 of actions positive |
+| menu_no_shot | `0.27173` | `ablations.json` | dependence |r| 0.231, 0.549 of actions positive |
+| max-reference: fraction positive | `0.00000` | `ablations.json` | against 0.548 under the mean reference |
 
 ## Split design and freeze-frame features
 
@@ -90,8 +90,8 @@ Split: **test_in_domain** unless stated otherwise.
 
 | Measurement | Value | Source | Note |
 |---|---:|---|---|
-| dq — raw gap | `0.00002` | `cross_domain.json` | CI [-3.78e-05, +7.28e-05] — **not distinguishable from zero** |
-| dq — matched gap | `0.00007` | `cross_domain.json` |  |
+| dq — raw gap | `0.00003` | `cross_domain.json` | CI [-2.47e-05, +8.84e-05] — **not distinguishable from zero** |
+| dq — matched gap | `0.00009` | `cross_domain.json` |  |
 | q_value — raw gap | `-0.00014` | `cross_domain.json` | CI [-4.86e-04, +1.64e-04] — **not distinguishable from zero** |
 | q_value — matched gap | `0.00265` | `cross_domain.json` |  |
 | p_success — raw gap | `-0.03551` | `cross_domain.json` | CI [-4.03e-02, -3.36e-02] |

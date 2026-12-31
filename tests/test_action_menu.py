@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import pytest
 
+from beyond_the_result.features import action_menu as am
 from beyond_the_result.features import geometry as geo
 from beyond_the_result.features.action_menu import (
     ActionType,
@@ -273,3 +274,42 @@ def test_menu_stats_accumulate() -> None:
     assert stats.n_decisions == 3
     assert stats.mean_candidates > 0
     assert stats.observed_match_rate == pytest.approx(1.0)
+
+
+# --- dead balls ------------------------------------------------------------ #
+
+
+def _restart_event(kind: str, action: str = "Pass") -> dict:
+    return {
+        "id": "r", "type": {"name": action}, "location": [100.0, 40.0],
+        action.lower(): {"type": {"name": kind}, "end_location": [110.0, 45.0]},
+    }
+
+
+@pytest.mark.parametrize(
+    ("event", "allowed"),
+    [
+        (_restart_event("Kick Off"), {"pass", "shoot"}),
+        (_restart_event("Throw-in"), {"pass"}),
+        (_restart_event("Corner"), {"pass", "shoot"}),
+        (_restart_event("Penalty", "Shot"), {"pass", "shoot"}),
+        (_restart_event("Recovery"), {"pass", "shoot", "carry", "retain"}),
+        (_restart_event("Open Play", "Shot"), {"pass", "shoot", "carry", "retain"}),
+    ],
+)
+def test_impossible_options_leave_the_menu_at_a_dead_ball(event: dict, allowed: set[str]) -> None:
+    state = am.state_from_event(event, None, "m")
+    menu = am.build_menu(state)
+    assert {c.action_type.value for c in menu} == allowed
+    assert sum(c.observed for c in menu) == 1  # what was played is never removed
+    old = am.build_menu(state, am.MenuConfig(respect_restarts=False))
+    assert {c.action_type.value for c in old} == {"pass", "shoot", "carry", "retain"}
+
+
+def test_the_menu_does_not_reveal_what_was_played() -> None:
+    """A free kick that is shot and one that is passed offer the same options."""
+    menus = [
+        [(c.action_type, c.target) for c in am.build_menu(am.state_from_event(e, None, "m"))]
+        for e in (_restart_event("Free Kick"), _restart_event("Free Kick", "Shot"))
+    ]
+    assert menus[0] == menus[1]

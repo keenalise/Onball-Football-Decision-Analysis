@@ -42,6 +42,16 @@ class ActionType(StrEnum):
     RETAIN = "retain"
 
 
+#: Dead-ball starts, by StatsBomb's pass and shot types. Known before the action.
+RESTARTS: frozenset[str] = frozenset(
+    {"Kick Off", "Throw-in", "Goal Kick", "Corner", "Free Kick", "Penalty"}
+)
+
+#: Options the laws of the game rule out at every restart: the taker may not
+#: touch the ball twice, so it can be neither carried nor kept.
+IMPOSSIBLE_AT_RESTART: frozenset[ActionType] = frozenset({ActionType.CARRY, ActionType.RETAIN})
+
+
 @dataclass(frozen=True)
 class MenuConfig:
     """Parameters governing how the candidate menu is built.
@@ -77,6 +87,9 @@ class MenuConfig:
     #: retain) always survive, because dropping a real teammate would remove a
     #: genuinely available option and bias the reference policy.
     max_candidates: int = 40
+    #: Leave out options the laws forbid at a dead ball. False reproduces the
+    #: menus used before 31 December 2026.
+    respect_restarts: bool = True
 
 
 @dataclass(frozen=True)
@@ -127,6 +140,8 @@ class DecisionState:
     period: int = 1
     minute: int = 0
     position: str = ""
+    #: Kind of dead ball the action starts from; None in open play. Not a feature.
+    restart: str | None = None
     #: The action that was actually played, used only to mark `observed`.
     observed_type: ActionType | None = None
     observed_target: Point | None = None
@@ -207,6 +222,24 @@ def _carry_targets(state: DecisionState, cfg: MenuConfig) -> list[Point]:
     return out
 
 
+def _is_legal(candidate: Candidate, restart: str | None) -> bool:
+    """Whether the laws of the game allow this option from this dead ball."""
+    if restart is None:
+        return True
+    if restart == "Throw-in" and candidate.action_type is ActionType.SHOOT:
+        return False  # a goal cannot be scored directly from a throw-in
+    return candidate.action_type not in IMPOSSIBLE_AT_RESTART
+
+
+def restart_type(event: dict[str, Any]) -> str | None:
+    """The kind of dead ball an event starts from, or None in open play."""
+    for key in ("pass", "shot"):
+        name = event.get(key, {}).get("type", {}).get("name")
+        if name in RESTARTS:
+            return str(name)
+    return None
+
+
 def _closest_index(target: Point, candidates: list[Candidate]) -> int | None:
     """Index of the candidate whose target is nearest to ``target``."""
     if not candidates:
@@ -260,6 +293,8 @@ def build_menu(state: DecisionState, cfg: MenuConfig | None = None) -> list[Cand
         )
 
     candidates.append(Candidate(action_type=ActionType.RETAIN, target=state.origin))
+    if cfg.respect_restarts:
+        candidates = [c for c in candidates if _is_legal(c, state.restart)]
 
     # Trimming applies ONLY to the open-space grid. Structural candidates --
     # every visible teammate, the shot, the carries, retain -- always survive,
@@ -378,6 +413,7 @@ def state_from_event(
         period=int(event.get("period", 1)),
         minute=int(event.get("minute", 0)),
         position=event.get("position", {}).get("name", ""),
+        restart=restart_type(event),
         observed_type=observed_type,
         observed_target=observed_target,
     )

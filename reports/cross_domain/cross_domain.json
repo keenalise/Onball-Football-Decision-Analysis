@@ -11,53 +11,53 @@
       "target_n": 216752,
       "reference_mean_visible_opponents": 7.4749,
       "target_mean_visible_opponents": 6.2999,
-      "raw_reference_mean": -0.00010841,
-      "raw_target_mean": -8.765e-05,
-      "raw_gap": 2.076e-05,
-      "matched_target_mean": -3.897e-05,
-      "matched_gap": 6.944e-05,
+      "raw_reference_mean": -0.00010393,
+      "raw_target_mean": -6.94e-05,
+      "raw_gap": 3.453e-05,
+      "matched_target_mean": -1.533e-05,
+      "matched_gap": 8.86e-05,
       "gap_is_significant": false,
       "matching_widens_the_gap": false,
       "share_of_gap_explained_by_visibility": null,
       "gap_ci": [
-        -3.779e-05,
-        7.285e-05
+        -2.474e-05,
+        8.84e-05
       ],
       "strata": [
         {
           "stratum": "0-4",
           "reference_n": 16051,
           "target_n": 51175,
-          "reference_mean": -0.00014027,
-          "target_mean": -0.00029978,
-          "gap": -0.0001595,
+          "reference_mean": -9.578e-05,
+          "target_mean": -0.00024041,
+          "gap": -0.00014463,
           "reference_share": 0.159458
         },
         {
           "stratum": "5-6",
           "reference_n": 11882,
           "target_n": 46000,
-          "reference_mean": 9.57e-05,
-          "target_mean": -0.00013538,
-          "gap": -0.00023108,
+          "reference_mean": 8.962e-05,
+          "target_mean": -0.00012843,
+          "gap": -0.00021805,
           "reference_share": 0.118041
         },
         {
           "stratum": "7-8",
           "reference_n": 19520,
           "target_n": 58854,
-          "reference_mean": -2.535e-05,
-          "target_mean": -7.67e-06,
-          "gap": 1.768e-05,
+          "reference_mean": -5.35e-05,
+          "target_mean": -3.327e-05,
+          "gap": 2.023e-05,
           "reference_share": 0.19392
         },
         {
           "stratum": "9-11",
           "reference_n": 53207,
           "target_n": 60723,
-          "reference_mean": -0.00017485,
-          "target_mean": 4.975e-05,
-          "gap": 0.0002246,
+          "reference_mean": -0.00016811,
+          "target_mean": 8.442e-05,
+          "gap": 0.00025253,
           "reference_share": 0.528581
         }
       ],

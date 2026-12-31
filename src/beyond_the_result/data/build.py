@@ -105,6 +105,15 @@ class BuildReport:
     def mean_candidates(self) -> float:
         return self.total_rows / self.total_decisions if self.total_decisions else 0.0
 
+    def merge(self, other: BuildReport) -> None:
+        """Add the counts of a build that covered other splits."""
+        self.rows_by_split.update(other.rows_by_split)
+        self.decisions_by_split.update(other.decisions_by_split)
+        self.matches_by_split.update(other.matches_by_split)
+        self.skipped_corrupt.extend(other.skipped_corrupt)
+        self.decisions_without_frame += other.decisions_without_frame
+        self.decisions_without_observed_match += other.decisions_without_observed_match
+
     def as_dict(self) -> dict[str, Any]:
         return {
             "rows_by_split": self.rows_by_split,

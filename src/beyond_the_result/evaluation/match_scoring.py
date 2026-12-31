@@ -5,7 +5,7 @@ candidate dataset, so a corpus match gets the scores it has in the `DQ` tables.
 
 **Player names appear only in the output, joined after scoring** (AGENTS.md
 §2.4). They identify a decision for someone reviewing the match. A match is far
-too few decisions to rate a player: split-half reliability is 0.244 even at 50+
+too few decisions to rate a player: split-half reliability is 0.247 even at 50+
 actions, so nothing here aggregates by player.
 """
 
@@ -23,7 +23,9 @@ from beyond_the_result.data import identity as ident
 from beyond_the_result.data import splits as split_mod
 from beyond_the_result.data import statsbomb as sb
 from beyond_the_result.data.build import match_candidates
+from beyond_the_result.data.labels import iter_outcomes
 from beyond_the_result.data.splits import Split
+from beyond_the_result.features.action_menu import restart_type
 from beyond_the_result.models.bundle import DecisionQualityModels
 from beyond_the_result.models.decision_quality import DecisionQualityReport, summarise
 
@@ -142,6 +144,7 @@ def score_match(source: MatchInput, models: DecisionQualityModels) -> ScoredMatc
                 "period": e.get("period"),
                 "minute": e.get("minute"),
                 "second": e.get("second"),
+                "restart": restart_type(e),
             }
             for e in source.events
         ]
@@ -150,11 +153,16 @@ def score_match(source: MatchInput, models: DecisionQualityModels) -> ScoredMatc
         [i.as_dict() for i in ident.iter_identities(source.events, source.match.match_id)],
         columns=[*_KEYS, *ident.IDENTITY_COLUMNS],
     )
+    # What happened is joined after scoring, like the names: it must not affect a score.
+    outcomes = pd.DataFrame(
+        [o.as_dict() for o in iter_outcomes(source.events, source.match.match_id)]
+    )[[*_KEYS, "success", "end_x", "end_y"]]
     played = (
         options[options["observed"]]
         .merge(menu_size, on=_KEYS, how="left", validate="one_to_one")
         .merge(context, on="event_id", how="left", validate="one_to_one")
         .merge(identities, on=_KEYS, how="left", validate="one_to_one")
+        .merge(outcomes, on=_KEYS, how="left", validate="one_to_one")
     )
     leading = ["match_id", "event_id", "period", "minute", "second", "team_name",
                "player_name", "position", "action_type", "dq", "q_value",

@@ -13,11 +13,20 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from pathlib import Path
 
 from beyond_the_result.config import paths
 from beyond_the_result.data import build, statsbomb
+from beyond_the_result.data.splits import Split
 from beyond_the_result.features.action_menu import MenuConfig
+
+
+def _build_split(split: Split, **kwargs: object) -> build.BuildReport:
+    return build.build_candidate_dataset(
+        include_splits=frozenset({split}), progress=partial(print, flush=True), **kwargs
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -45,9 +54,13 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(args.out) if args.out else None
 
     try:
-        report = build.build_candidate_dataset(
-            output_dir=out, menu_config=cfg, match_limit=args.limit, progress=print
-        )
+        # Each split is its own file, so they can be built side by side.
+        job = partial(_build_split, output_dir=out, menu_config=cfg, match_limit=args.limit)
+        report = build.BuildReport()
+        splits = sorted((s for s in Split if s is not Split.EXCLUDED), key=lambda s: s.value)
+        with ProcessPoolExecutor(len(splits)) as pool:
+            for part in pool.map(job, splits):
+                report.merge(part)
     except statsbomb.StatsBombDataError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1

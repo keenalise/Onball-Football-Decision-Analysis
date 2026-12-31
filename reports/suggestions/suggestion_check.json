@@ -1,0 +1,170 @@
+{
+  "suggestion_rule": {
+    "min_likelihood": 0.1,
+    "min_gain": 0.002
+  },
+  "foul_rule": {
+    "fast_attack_seconds": 10.0,
+    "max_cover": 3,
+    "own_half_only_unless_counter": true
+  },
+  "validation": {
+    "suggestions": {
+      "decisions": 73406,
+      "matches": 34,
+      "failed_but_good_choice": 0.24322045805817058,
+      "worked_but_bad_choice": 0.4075035073692468,
+      "top_option_when_played": {
+        "carry": {
+          "decisions": 9956,
+          "predicted": 0.9854251314361804,
+          "actual": 0.9867416633186018,
+          "gap": -0.001242293275920957,
+          "gap_ci": [
+            -0.00338762168598438,
+            0.0008340183725129933
+          ]
+        },
+        "pass": {
+          "decisions": 13685,
+          "predicted": 0.899329438729946,
+          "actual": 0.9004749725977348,
+          "gap": -0.0008291160459204455,
+          "gap_ci": [
+            -0.006964605424683857,
+            0.005880927504866265
+          ]
+        },
+        "shoot": {
+          "decisions": 804,
+          "predicted": 0.12464116783821758,
+          "actual": 0.13308457711442787,
+          "gap": -0.012842375846390457,
+          "gap_ci": [
+            -0.031971869648874246,
+            0.005939236143900222
+          ]
+        }
+      }
+    },
+    "tactical_fouls": {
+      "fouls": 283,
+      "matches": 31,
+      "possible_tactical": 41,
+      "card_rate_tactical": 0.2926829268292683,
+      "card_rate_other": 0.128099173553719,
+      "matches_with_both_kinds": 21,
+      "within_match_gap": 0.16597331240188384,
+      "within_match_gap_ci": [
+        0.026238335077620807,
+        0.33152777777777775
+      ]
+    }
+  },
+  "test_in_domain": {
+    "suggestions": {
+      "decisions": 100660,
+      "matches": 51,
+      "failed_but_good_choice": 0.24050999710228918,
+      "worked_but_bad_choice": 0.4162357292347216,
+      "top_option_when_played": {
+        "carry": {
+          "decisions": 13330,
+          "predicted": 0.9852605606613353,
+          "actual": 0.9859714928732183,
+          "gap": -0.0006243586324924189,
+          "gap_ci": [
+            -0.0022532149950613353,
+            0.0010988490894625897
+          ]
+        },
+        "pass": {
+          "decisions": 20070,
+          "predicted": 0.9083184670277169,
+          "actual": 0.9059790732436472,
+          "gap": 0.0031032166540163574,
+          "gap_ci": [
+            -0.0014814504769512097,
+            0.007914980517557204
+          ]
+        },
+        "shoot": {
+          "decisions": 1129,
+          "predicted": 0.12051662706441353,
+          "actual": 0.1054030115146147,
+          "gap": 0.014797060532590079,
+          "gap_ci": [
+            -0.000999954658906954,
+            0.030455622471893585
+          ]
+        }
+      }
+    },
+    "tactical_fouls": {
+      "fouls": 469,
+      "matches": 51,
+      "possible_tactical": 66,
+      "card_rate_tactical": 0.2878787878787879,
+      "card_rate_other": 0.13399503722084366,
+      "matches_with_both_kinds": 35,
+      "within_match_gap": 0.13200688200688201,
+      "within_match_gap_ci": [
+        -0.002097967508681787,
+        0.27049820021248583
+      ]
+    }
+  },
+  "test_cross_domain": {
+    "suggestions": {
+      "decisions": 216752,
+      "matches": 125,
+      "failed_but_good_choice": 0.2291151172381289,
+      "worked_but_bad_choice": 0.410127787138137,
+      "top_option_when_played": {
+        "carry": {
+          "decisions": 28416,
+          "predicted": 0.9779230522228756,
+          "actual": 0.9785684121621622,
+          "gap": -0.0006274626454138845,
+          "gap_ci": [
+            -0.001638875018102275,
+            0.0003504085098681784
+          ]
+        },
+        "pass": {
+          "decisions": 39063,
+          "predicted": 0.872632172992804,
+          "actual": 0.8418708240534521,
+          "gap": 0.033116109281975635,
+          "gap_ci": [
+            0.027835783896586013,
+            0.0381013668936418
+          ]
+        },
+        "shoot": {
+          "decisions": 2961,
+          "predicted": 0.13983013865135102,
+          "actual": 0.12799729821006417,
+          "gap": 0.010118342745772559,
+          "gap_ci": [
+            -0.001468165624576839,
+            0.02170349238754354
+          ]
+        }
+      }
+    },
+    "tactical_fouls": {
+      "fouls": 1065,
+      "matches": 124,
+      "possible_tactical": 139,
+      "card_rate_tactical": 0.2014388489208633,
+      "card_rate_other": 0.07235421166306695,
+      "matches_with_both_kinds": 84,
+      "within_match_gap": 0.12068576265004834,
+      "within_match_gap_ci": [
+        0.04521241737759596,
+        0.19428245035387892
+      ]
+    }
+  }
+}

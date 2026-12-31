@@ -72,7 +72,7 @@ def pipeline() -> tuple[Step, ...]:
             "keeping the ball: about 17 options. It describes each with numbers such as "
             "distance to goal and nearby opponents.",
             ("scripts/build_dataset.py",),
-            "Slow: 13.9 million options",
+            "About 4 minutes: 13.6 million options",
             (data / "candidates" / last, paths.metadata / "candidate_dataset_build.json"),
             ("download",),
         ),
@@ -179,6 +179,16 @@ def pipeline() -> tuple[Step, ...]:
 
 #: Not part of the pipeline, but useful to run from the panel.
 TOOLS: tuple[Step, ...] = (
+    Step(
+        "suggestions", "💡", "Check the better options",
+        "Tests the suggestions and the tactical-foul rule against what really happened.",
+        "Compares the predicted chance of each kind of suggested option with how often it worked "
+        "when players did choose it.",
+        ("scripts/check_suggestions.py",),
+        "Under a minute",
+        (paths.reports / "suggestions" / "suggestion_check.json",),
+        ("score",),
+    ),
     Step(
         "tests", "✅", "Check the code works",
         "Runs the project's automatic tests. It changes no results.",
