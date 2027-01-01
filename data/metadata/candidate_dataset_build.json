@@ -1,9 +1,9 @@
 {
   "rows_by_split": {
-    "test_cross_domain": 3580752,
-    "test_in_domain": 1735385,
-    "train": 7330861,
-    "validation": 1258592
+    "test_cross_domain": 3485011,
+    "test_in_domain": 1703675,
+    "train": 7199028,
+    "validation": 1238691
   },
   "decisions_by_split": {
     "test_cross_domain": 216775,
@@ -17,9 +17,9 @@
     "train": 208,
     "validation": 34
   },
-  "total_rows": 13905590,
+  "total_rows": 13626405,
   "total_decisions": 818443,
-  "mean_candidates_per_decision": 16.99,
+  "mean_candidates_per_decision": 16.65,
   "decisions_without_frame": 105158,
   "decisions_without_observed_match": 68,
   "skipped_corrupt": [

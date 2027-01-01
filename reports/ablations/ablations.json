@@ -14,18 +14,18 @@
           },
           "split": "validation",
           "n_decisions": 73406,
-          "n_candidates": 1258491,
-          "mean_menu_size": 17.144,
-          "dq_mean": 8.97e-06,
-          "dq_std": 0.01035392,
-          "fraction_positive": 0.55584,
+          "n_candidates": 1238590,
+          "mean_menu_size": 16.873,
+          "dq_mean": 2.444e-05,
+          "dq_std": 0.01033938,
+          "fraction_positive": 0.558633,
           "discrimination": {
             "min_actions": 50,
             "n_players": 236,
-            "mean_correlation": 0.147773,
-            "std_correlation": 0.046701,
-            "spearman_brown": 0.257495,
-            "shuffled_mean": -0.012942,
+            "mean_correlation": 0.138922,
+            "std_correlation": 0.047766,
+            "spearman_brown": 0.243953,
+            "shuffled_mean": -0.012373,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -33,27 +33,27 @@
             {
               "against": "xt_added",
               "n_players": 236,
-              "correlation": 0.184628,
+              "correlation": 0.17846,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 236,
-              "correlation": 0.323183,
+              "correlation": 0.315006,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 236,
-              "correlation": 0.066094,
+              "correlation": 0.068293,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00222608,
-            "pass": -0.00187695,
-            "shoot": 0.00018978
+            "carry": 0.00221352,
+            "pass": -0.00183533,
+            "shoot": 0.00010366
           },
           "notes": []
         },
@@ -67,18 +67,18 @@
           },
           "split": "validation",
           "n_decisions": 73406,
-          "n_candidates": 1258491,
-          "mean_menu_size": 17.144,
-          "dq_mean": -0.0030912,
-          "dq_std": 0.01456778,
-          "fraction_positive": 0.229586,
+          "n_candidates": 1238590,
+          "mean_menu_size": 16.873,
+          "dq_mean": -0.00309982,
+          "dq_std": 0.01546789,
+          "fraction_positive": 0.237188,
           "discrimination": {
             "min_actions": 50,
             "n_players": 236,
-            "mean_correlation": 0.299216,
-            "std_correlation": 0.041422,
-            "spearman_brown": 0.46061,
-            "shuffled_mean": -0.002882,
+            "mean_correlation": 0.299149,
+            "std_correlation": 0.044605,
+            "spearman_brown": 0.460531,
+            "shuffled_mean": 0.001007,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -86,27 +86,27 @@
             {
               "against": "xt_added",
               "n_players": 236,
-              "correlation": -0.261459,
+              "correlation": -0.317289,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 236,
-              "correlation": -0.125245,
+              "correlation": -0.164028,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 236,
-              "correlation": -0.092499,
+              "correlation": -0.117086,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": -0.00020724,
-            "pass": -0.00533986,
-            "shoot": -0.01166783
+            "pass": -0.00540751,
+            "shoot": -0.00944857
           },
           "notes": []
         },
@@ -120,18 +120,18 @@
           },
           "split": "validation",
           "n_decisions": 73406,
-          "n_candidates": 1258491,
-          "mean_menu_size": 17.144,
-          "dq_mean": -0.01533318,
-          "dq_std": 0.03830654,
+          "n_candidates": 1238590,
+          "mean_menu_size": 16.873,
+          "dq_mean": -0.01521054,
+          "dq_std": 0.03828526,
           "fraction_positive": 0.0,
           "discrimination": {
             "min_actions": 50,
             "n_players": 236,
-            "mean_correlation": 0.806386,
-            "std_correlation": 0.019317,
-            "spearman_brown": 0.892817,
-            "shuffled_mean": -0.0052,
+            "mean_correlation": 0.804131,
+            "std_correlation": 0.019045,
+            "spearman_brown": 0.891433,
+            "shuffled_mean": -0.005947,
             "meets_target_0_5": true,
             "exceeds_null": true
           },
@@ -139,27 +139,27 @@
             {
               "against": "xt_added",
               "n_players": 236,
-              "correlation": -0.806599,
+              "correlation": -0.80246,
               "independent_below_0_5": false
             },
             {
               "against": "q_value_metric",
               "n_players": 236,
-              "correlation": -0.863023,
+              "correlation": -0.865546,
               "independent_below_0_5": false
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 236,
-              "correlation": -0.364516,
+              "correlation": -0.366408,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": true,
           "by_action_type": {
             "carry": -0.01166293,
-            "pass": -0.01537277,
-            "shoot": -0.1478614
+            "pass": -0.01518618,
+            "shoot": -0.14600954
           },
           "notes": []
         },
@@ -173,18 +173,18 @@
           },
           "split": "validation",
           "n_decisions": 73406,
-          "n_candidates": 1258491,
-          "mean_menu_size": 17.144,
-          "dq_mean": 0.00128717,
-          "dq_std": 0.01562094,
-          "fraction_positive": 0.671961,
+          "n_candidates": 1238590,
+          "mean_menu_size": 16.873,
+          "dq_mean": 0.00132828,
+          "dq_std": 0.01585834,
+          "fraction_positive": 0.677833,
           "discrimination": {
             "min_actions": 50,
             "n_players": 236,
-            "mean_correlation": 0.208188,
-            "std_correlation": 0.036705,
-            "spearman_brown": 0.344628,
-            "shuffled_mean": 0.001881,
+            "mean_correlation": 0.164951,
+            "std_correlation": 0.035018,
+            "spearman_brown": 0.28319,
+            "shuffled_mean": 0.003029,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -192,27 +192,27 @@
             {
               "against": "xt_added",
               "n_players": 236,
-              "correlation": 0.195401,
+              "correlation": 0.141299,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 236,
-              "correlation": 0.389326,
+              "correlation": 0.332896,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 236,
-              "correlation": 0.176229,
+              "correlation": 0.141814,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": 0.00394861,
-            "pass": -0.00161578,
-            "shoot": 0.02904322
+            "pass": -0.00155659,
+            "shoot": 0.02980898
           },
           "notes": []
         },
@@ -230,16 +230,16 @@
           "n_decisions": 39214,
           "n_candidates": 388371,
           "mean_menu_size": 9.904,
-          "dq_mean": -6.487e-05,
-          "dq_std": 0.00528412,
-          "fraction_positive": 0.561177,
+          "dq_mean": -4.701e-05,
+          "dq_std": 0.00530376,
+          "fraction_positive": 0.562707,
           "discrimination": {
             "min_actions": 50,
             "n_players": 147,
-            "mean_correlation": 0.170222,
-            "std_correlation": 0.055593,
-            "spearman_brown": 0.290923,
-            "shuffled_mean": 0.005613,
+            "mean_correlation": 0.17233,
+            "std_correlation": 0.055234,
+            "spearman_brown": 0.293995,
+            "shuffled_mean": 0.005566,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -247,25 +247,25 @@
             {
               "against": "xt_added",
               "n_players": 147,
-              "correlation": 0.249707,
+              "correlation": 0.240795,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 147,
-              "correlation": 0.335401,
+              "correlation": 0.332923,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 147,
-              "correlation": 0.100414,
+              "correlation": 0.110327,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "pass": -6.487e-05
+            "pass": -4.701e-05
           },
           "notes": []
         },
@@ -283,18 +283,18 @@
           },
           "split": "validation",
           "n_decisions": 73406,
-          "n_candidates": 1185085,
-          "mean_menu_size": 16.144,
-          "dq_mean": 8.97e-06,
-          "dq_std": 0.01035391,
-          "fraction_positive": 0.55584,
+          "n_candidates": 1168027,
+          "mean_menu_size": 15.912,
+          "dq_mean": 2.445e-05,
+          "dq_std": 0.01033937,
+          "fraction_positive": 0.558633,
           "discrimination": {
             "min_actions": 50,
             "n_players": 236,
-            "mean_correlation": 0.147768,
-            "std_correlation": 0.046707,
-            "spearman_brown": 0.257488,
-            "shuffled_mean": -0.012936,
+            "mean_correlation": 0.138914,
+            "std_correlation": 0.047748,
+            "spearman_brown": 0.243941,
+            "shuffled_mean": -0.012355,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -302,27 +302,27 @@
             {
               "against": "xt_added",
               "n_players": 236,
-              "correlation": 0.184628,
+              "correlation": 0.17846,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 236,
-              "correlation": 0.323183,
+              "correlation": 0.315006,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 236,
-              "correlation": 0.066094,
+              "correlation": 0.068293,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00222608,
-            "pass": -0.00187695,
-            "shoot": 0.00018977
+            "carry": 0.00221355,
+            "pass": -0.00183533,
+            "shoot": 0.00010366
           },
           "notes": []
         },
@@ -340,18 +340,18 @@
           },
           "split": "validation",
           "n_decisions": 72496,
-          "n_candidates": 1231679,
-          "mean_menu_size": 16.99,
-          "dq_mean": -4.501e-05,
-          "dq_std": 0.00850214,
-          "fraction_positive": 0.556513,
+          "n_candidates": 1212016,
+          "mean_menu_size": 16.718,
+          "dq_mean": -2.295e-05,
+          "dq_std": 0.00852706,
+          "fraction_positive": 0.558955,
           "discrimination": {
             "min_actions": 50,
             "n_players": 235,
-            "mean_correlation": 0.185767,
-            "std_correlation": 0.048787,
-            "spearman_brown": 0.313329,
-            "shuffled_mean": -0.015538,
+            "mean_correlation": 0.177292,
+            "std_correlation": 0.048917,
+            "spearman_brown": 0.301186,
+            "shuffled_mean": -0.014092,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -359,37 +359,37 @@
             {
               "against": "xt_added",
               "n_players": 235,
-              "correlation": 0.187958,
+              "correlation": 0.195105,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 235,
-              "correlation": 0.336825,
+              "correlation": 0.337333,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 235,
-              "correlation": 0.041993,
+              "correlation": 0.046604,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00215946,
-            "pass": -0.00191601
+            "carry": 0.00215268,
+            "pass": -0.00186947
           },
           "notes": []
         }
       ],
       "max_reference_bias": {
         "available": true,
-        "mean_reference_fraction_positive": 0.55584,
+        "mean_reference_fraction_positive": 0.558633,
         "max_reference_fraction_positive": 0.0,
-        "mean_reference_dq_mean": 8.97e-06,
-        "max_reference_dq_mean": -0.01533318,
-        "shift_in_dq_mean": -0.01534215,
+        "mean_reference_dq_mean": 2.444e-05,
+        "max_reference_dq_mean": -0.01521054,
+        "shift_in_dq_mean": -0.01523499,
         "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
       }
     },
@@ -405,18 +405,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 100660,
-          "n_candidates": 1735108,
-          "mean_menu_size": 17.237,
-          "dq_mean": -0.00010841,
-          "dq_std": 0.00931904,
-          "fraction_positive": 0.546026,
+          "n_candidates": 1703405,
+          "mean_menu_size": 16.922,
+          "dq_mean": -0.00010393,
+          "dq_std": 0.00927277,
+          "fraction_positive": 0.54846,
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.243821,
-            "std_correlation": 0.045415,
-            "spearman_brown": 0.392051,
-            "shuffled_mean": -0.018792,
+            "mean_correlation": 0.246779,
+            "std_correlation": 0.044076,
+            "spearman_brown": 0.395866,
+            "shuffled_mean": -0.01706,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -424,27 +424,27 @@
             {
               "against": "xt_added",
               "n_players": 372,
-              "correlation": 0.093833,
+              "correlation": 0.090204,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 372,
-              "correlation": 0.174959,
+              "correlation": 0.164214,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 372,
-              "correlation": 0.025513,
+              "correlation": 0.012852,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00183173,
-            "pass": -0.0016736,
-            "shoot": -0.0029944
+            "carry": 0.0018056,
+            "pass": -0.00163878,
+            "shoot": -0.00317366
           },
           "notes": []
         },
@@ -458,18 +458,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 100660,
-          "n_candidates": 1735108,
-          "mean_menu_size": 17.237,
-          "dq_mean": -0.0030991,
-          "dq_std": 0.01479007,
-          "fraction_positive": 0.228999,
+          "n_candidates": 1703405,
+          "mean_menu_size": 16.922,
+          "dq_mean": -0.00307214,
+          "dq_std": 0.01733484,
+          "fraction_positive": 0.237075,
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.430366,
-            "std_correlation": 0.027112,
-            "spearman_brown": 0.601757,
-            "shuffled_mean": -0.005491,
+            "mean_correlation": 0.434636,
+            "std_correlation": 0.031041,
+            "spearman_brown": 0.605918,
+            "shuffled_mean": -0.001064,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -477,27 +477,27 @@
             {
               "against": "xt_added",
               "n_players": 372,
-              "correlation": -0.403235,
+              "correlation": -0.446516,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 372,
-              "correlation": -0.295976,
+              "correlation": -0.331302,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 372,
-              "correlation": -0.153552,
+              "correlation": -0.140505,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": -0.00043577,
-            "pass": -0.00508997,
-            "shoot": -0.01347144
+            "pass": -0.00519215,
+            "shoot": -0.00727227
           },
           "notes": []
         },
@@ -511,18 +511,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 100660,
-          "n_candidates": 1735108,
-          "mean_menu_size": 17.237,
-          "dq_mean": -0.01443097,
-          "dq_std": 0.03612765,
+          "n_candidates": 1703405,
+          "mean_menu_size": 16.922,
+          "dq_mean": -0.01428984,
+          "dq_std": 0.03610124,
           "fraction_positive": 0.0,
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.895469,
-            "std_correlation": 0.007103,
-            "spearman_brown": 0.944852,
-            "shuffled_mean": -0.010616,
+            "mean_correlation": 0.893868,
+            "std_correlation": 0.007213,
+            "spearman_brown": 0.94396,
+            "shuffled_mean": -0.010356,
             "meets_target_0_5": true,
             "exceeds_null": true
           },
@@ -530,27 +530,27 @@
             {
               "against": "xt_added",
               "n_players": 372,
-              "correlation": -0.859189,
+              "correlation": -0.856595,
               "independent_below_0_5": false
             },
             {
               "against": "q_value_metric",
               "n_players": 372,
-              "correlation": -0.908034,
+              "correlation": -0.90955,
               "independent_below_0_5": false
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 372,
-              "correlation": -0.438782,
+              "correlation": -0.440617,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": true,
           "by_action_type": {
             "carry": -0.01077727,
-            "pass": -0.01429298,
-            "shoot": -0.14526234
+            "pass": -0.01406377,
+            "shoot": -0.14386367
           },
           "notes": []
         },
@@ -564,18 +564,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 100660,
-          "n_candidates": 1735108,
-          "mean_menu_size": 17.237,
-          "dq_mean": 0.00129628,
-          "dq_std": 0.01575777,
-          "fraction_positive": 0.683638,
+          "n_candidates": 1703405,
+          "mean_menu_size": 16.922,
+          "dq_mean": 0.00135039,
+          "dq_std": 0.01640209,
+          "fraction_positive": 0.69098,
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.199228,
-            "std_correlation": 0.035816,
-            "spearman_brown": 0.33226,
-            "shuffled_mean": 0.000166,
+            "mean_correlation": 0.167715,
+            "std_correlation": 0.034682,
+            "spearman_brown": 0.287254,
+            "shuffled_mean": 0.002519,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -583,27 +583,27 @@
             {
               "against": "xt_added",
               "n_players": 372,
-              "correlation": 0.212636,
+              "correlation": 0.131107,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 372,
-              "correlation": 0.433418,
+              "correlation": 0.344302,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 372,
-              "correlation": 0.241431,
+              "correlation": 0.199756,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": 0.00373999,
-            "pass": -0.00135837,
-            "shoot": 0.02542612
+            "pass": -0.00129726,
+            "shoot": 0.02705102
           },
           "notes": []
         },
@@ -621,16 +621,16 @@
           "n_decisions": 53888,
           "n_candidates": 537474,
           "mean_menu_size": 9.974,
-          "dq_mean": -3.106e-05,
-          "dq_std": 0.00535596,
-          "fraction_positive": 0.57137,
+          "dq_mean": -2.543e-05,
+          "dq_std": 0.0053768,
+          "fraction_positive": 0.571259,
           "discrimination": {
             "min_actions": 50,
             "n_players": 312,
-            "mean_correlation": 0.207116,
-            "std_correlation": 0.04765,
-            "spearman_brown": 0.343158,
-            "shuffled_mean": 0.008147,
+            "mean_correlation": 0.211913,
+            "std_correlation": 0.044761,
+            "spearman_brown": 0.349717,
+            "shuffled_mean": 0.010235,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -638,25 +638,25 @@
             {
               "against": "xt_added",
               "n_players": 312,
-              "correlation": 0.114327,
+              "correlation": 0.120093,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 312,
-              "correlation": 0.367483,
+              "correlation": 0.379884,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 312,
-              "correlation": 0.004852,
+              "correlation": 0.029115,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "pass": -3.106e-05
+            "pass": -2.543e-05
           },
           "notes": []
         },
@@ -674,18 +674,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 100660,
-          "n_candidates": 1634448,
-          "mean_menu_size": 16.237,
-          "dq_mean": -0.00010841,
-          "dq_std": 0.00931904,
-          "fraction_positive": 0.546026,
+          "n_candidates": 1607274,
+          "mean_menu_size": 15.967,
+          "dq_mean": -0.00010391,
+          "dq_std": 0.00927273,
+          "fraction_positive": 0.54846,
           "discrimination": {
             "min_actions": 50,
             "n_players": 372,
-            "mean_correlation": 0.243817,
-            "std_correlation": 0.045414,
-            "spearman_brown": 0.392047,
-            "shuffled_mean": -0.018784,
+            "mean_correlation": 0.246785,
+            "std_correlation": 0.044089,
+            "spearman_brown": 0.395874,
+            "shuffled_mean": -0.017067,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -693,27 +693,27 @@
             {
               "against": "xt_added",
               "n_players": 372,
-              "correlation": 0.093833,
+              "correlation": 0.090179,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 372,
-              "correlation": 0.174959,
+              "correlation": 0.164237,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 372,
-              "correlation": 0.025513,
+              "correlation": 0.012866,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00183173,
-            "pass": -0.0016736,
-            "shoot": -0.00299439
+            "carry": 0.00180563,
+            "pass": -0.00163878,
+            "shoot": -0.00317363
           },
           "notes": []
         },
@@ -731,18 +731,18 @@
           },
           "split": "test_in_domain",
           "n_decisions": 99334,
-          "n_candidates": 1697956,
-          "mean_menu_size": 17.093,
-          "dq_mean": -0.00010316,
-          "dq_std": 0.0081222,
-          "fraction_positive": 0.547607,
+          "n_candidates": 1666827,
+          "mean_menu_size": 16.78,
+          "dq_mean": -9.447e-05,
+          "dq_std": 0.00811781,
+          "fraction_positive": 0.549218,
           "discrimination": {
             "min_actions": 50,
             "n_players": 367,
-            "mean_correlation": 0.280589,
-            "std_correlation": 0.035932,
-            "spearman_brown": 0.438219,
-            "shuffled_mean": -0.016508,
+            "mean_correlation": 0.271734,
+            "std_correlation": 0.037696,
+            "spearman_brown": 0.427344,
+            "shuffled_mean": -0.015498,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -750,37 +750,37 @@
             {
               "against": "xt_added",
               "n_players": 367,
-              "correlation": 0.133403,
+              "correlation": 0.128531,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 367,
-              "correlation": 0.231946,
+              "correlation": 0.231235,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 367,
-              "correlation": -0.023188,
+              "correlation": -0.011394,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00180835,
-            "pass": -0.00171521
+            "carry": 0.00178037,
+            "pass": -0.00167561
           },
           "notes": []
         }
       ],
       "max_reference_bias": {
         "available": true,
-        "mean_reference_fraction_positive": 0.546026,
+        "mean_reference_fraction_positive": 0.54846,
         "max_reference_fraction_positive": 0.0,
-        "mean_reference_dq_mean": -0.00010841,
-        "max_reference_dq_mean": -0.01443097,
-        "shift_in_dq_mean": -0.01432256,
+        "mean_reference_dq_mean": -0.00010393,
+        "max_reference_dq_mean": -0.01428984,
+        "shift_in_dq_mean": -0.01418591,
         "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
       }
     },
@@ -796,18 +796,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 216752,
-          "n_candidates": 3580356,
-          "mean_menu_size": 16.518,
-          "dq_mean": -8.765e-05,
-          "dq_std": 0.01048716,
-          "fraction_positive": 0.529965,
+          "n_candidates": 3484636,
+          "mean_menu_size": 16.077,
+          "dq_mean": -6.94e-05,
+          "dq_std": 0.01045487,
+          "fraction_positive": 0.53337,
           "discrimination": {
             "min_actions": 50,
             "n_players": 690,
-            "mean_correlation": 0.246226,
-            "std_correlation": 0.02894,
-            "spearman_brown": 0.395155,
-            "shuffled_mean": 0.00239,
+            "mean_correlation": 0.228627,
+            "std_correlation": 0.026976,
+            "spearman_brown": 0.372167,
+            "shuffled_mean": 0.003122,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -815,27 +815,27 @@
             {
               "against": "xt_added",
               "n_players": 690,
-              "correlation": 0.346031,
+              "correlation": 0.319115,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 690,
-              "correlation": 0.441036,
+              "correlation": 0.408631,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 690,
-              "correlation": 0.184599,
+              "correlation": 0.161402,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00246131,
-            "pass": -0.00208595,
-            "shoot": -0.00312972
+            "carry": 0.00244149,
+            "pass": -0.00202726,
+            "shoot": -0.00342896
           },
           "notes": []
         },
@@ -849,18 +849,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 216752,
-          "n_candidates": 3580356,
-          "mean_menu_size": 16.518,
-          "dq_mean": -0.00362655,
-          "dq_std": 0.01764758,
-          "fraction_positive": 0.222452,
+          "n_candidates": 3484636,
+          "mean_menu_size": 16.077,
+          "dq_mean": -0.00350894,
+          "dq_std": 0.02104224,
+          "fraction_positive": 0.233811,
           "discrimination": {
             "min_actions": 50,
             "n_players": 690,
-            "mean_correlation": 0.377598,
-            "std_correlation": 0.025262,
-            "spearman_brown": 0.548198,
-            "shuffled_mean": 0.010778,
+            "mean_correlation": 0.356077,
+            "std_correlation": 0.02902,
+            "spearman_brown": 0.525158,
+            "shuffled_mean": 0.018494,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -868,27 +868,27 @@
             {
               "against": "xt_added",
               "n_players": 690,
-              "correlation": -0.310897,
+              "correlation": -0.355125,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 690,
-              "correlation": -0.233327,
+              "correlation": -0.265606,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 690,
-              "correlation": -0.056272,
+              "correlation": -0.039708,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": -0.00051211,
-            "pass": -0.00597679,
-            "shoot": -0.01047633
+            "pass": -0.00600843,
+            "shoot": -0.00193973
           },
           "notes": []
         },
@@ -902,18 +902,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 216752,
-          "n_candidates": 3580356,
-          "mean_menu_size": 16.518,
-          "dq_mean": -0.01564942,
-          "dq_std": 0.03823249,
+          "n_candidates": 3484636,
+          "mean_menu_size": 16.077,
+          "dq_mean": -0.01546392,
+          "dq_std": 0.03823731,
           "fraction_positive": 0.0,
           "discrimination": {
             "min_actions": 50,
             "n_players": 690,
-            "mean_correlation": 0.890339,
-            "std_correlation": 0.00561,
-            "spearman_brown": 0.941989,
-            "shuffled_mean": 0.009779,
+            "mean_correlation": 0.891018,
+            "std_correlation": 0.005763,
+            "spearman_brown": 0.942369,
+            "shuffled_mean": 0.0097,
             "meets_target_0_5": true,
             "exceeds_null": true
           },
@@ -921,27 +921,27 @@
             {
               "against": "xt_added",
               "n_players": 690,
-              "correlation": -0.831952,
+              "correlation": -0.828693,
               "independent_below_0_5": false
             },
             {
               "against": "q_value_metric",
               "n_players": 690,
-              "correlation": -0.901388,
+              "correlation": -0.902006,
               "independent_below_0_5": false
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 690,
-              "correlation": -0.474464,
+              "correlation": -0.473334,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": true,
           "by_action_type": {
             "carry": -0.01164836,
-            "pass": -0.0151324,
-            "shoot": -0.14569726
+            "pass": -0.01481128,
+            "shoot": -0.14495404
           },
           "notes": []
         },
@@ -955,18 +955,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 216752,
-          "n_candidates": 3580356,
-          "mean_menu_size": 16.518,
-          "dq_mean": 0.00127067,
-          "dq_std": 0.01937677,
-          "fraction_positive": 0.6318,
+          "n_candidates": 3484636,
+          "mean_menu_size": 16.077,
+          "dq_mean": 0.00137999,
+          "dq_std": 0.02018251,
+          "fraction_positive": 0.641812,
           "discrimination": {
             "min_actions": 50,
             "n_players": 690,
-            "mean_correlation": 0.293839,
-            "std_correlation": 0.022407,
-            "spearman_brown": 0.454212,
-            "shuffled_mean": 0.02372,
+            "mean_correlation": 0.237502,
+            "std_correlation": 0.022683,
+            "spearman_brown": 0.383841,
+            "shuffled_mean": 0.026296,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -974,27 +974,27 @@
             {
               "against": "xt_added",
               "n_players": 690,
-              "correlation": 0.435725,
+              "correlation": 0.362716,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 690,
-              "correlation": 0.622451,
+              "correlation": 0.542058,
               "independent_below_0_5": false
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 690,
-              "correlation": 0.412812,
+              "correlation": 0.383168,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
             "carry": 0.00414786,
-            "pass": -0.00208379,
-            "shoot": 0.03551276
+            "pass": -0.00194384,
+            "shoot": 0.03764044
           },
           "notes": []
         },
@@ -1012,16 +1012,16 @@
           "n_decisions": 117294,
           "n_candidates": 1084961,
           "mean_menu_size": 9.25,
-          "dq_mean": -0.0002809,
-          "dq_std": 0.00577258,
-          "fraction_positive": 0.522448,
+          "dq_mean": -0.00026989,
+          "dq_std": 0.00581082,
+          "fraction_positive": 0.522124,
           "discrimination": {
             "min_actions": 50,
             "n_players": 582,
-            "mean_correlation": 0.357075,
-            "std_correlation": 0.029664,
-            "spearman_brown": 0.526242,
-            "shuffled_mean": 0.009863,
+            "mean_correlation": 0.37211,
+            "std_correlation": 0.029358,
+            "spearman_brown": 0.542391,
+            "shuffled_mean": 0.010157,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -1029,25 +1029,25 @@
             {
               "against": "xt_added",
               "n_players": 582,
-              "correlation": 0.418308,
+              "correlation": 0.4308,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 582,
-              "correlation": 0.585734,
+              "correlation": 0.59559,
               "independent_below_0_5": false
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 582,
-              "correlation": 0.253184,
+              "correlation": 0.256281,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "pass": -0.0002809
+            "pass": -0.00026989
           },
           "notes": []
         },
@@ -1065,18 +1065,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 216752,
-          "n_candidates": 3363604,
-          "mean_menu_size": 15.518,
-          "dq_mean": -8.765e-05,
-          "dq_std": 0.01048716,
-          "fraction_positive": 0.529965,
+          "n_candidates": 3281558,
+          "mean_menu_size": 15.14,
+          "dq_mean": -6.938e-05,
+          "dq_std": 0.01045487,
+          "fraction_positive": 0.53337,
           "discrimination": {
             "min_actions": 50,
             "n_players": 690,
-            "mean_correlation": 0.246225,
-            "std_correlation": 0.028942,
-            "spearman_brown": 0.395153,
-            "shuffled_mean": 0.002388,
+            "mean_correlation": 0.228637,
+            "std_correlation": 0.026976,
+            "spearman_brown": 0.37218,
+            "shuffled_mean": 0.003122,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -1084,27 +1084,27 @@
             {
               "against": "xt_added",
               "n_players": 690,
-              "correlation": 0.346031,
+              "correlation": 0.319137,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 690,
-              "correlation": 0.441036,
+              "correlation": 0.408646,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 690,
-              "correlation": 0.184599,
+              "correlation": 0.161426,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00246131,
-            "pass": -0.00208595,
-            "shoot": -0.00312974
+            "carry": 0.00244153,
+            "pass": -0.00202726,
+            "shoot": -0.00342894
           },
           "notes": []
         },
@@ -1122,18 +1122,18 @@
           },
           "split": "test_cross_domain",
           "n_decisions": 213331,
-          "n_candidates": 3491694,
-          "mean_menu_size": 16.367,
-          "dq_mean": -9.28e-05,
-          "dq_std": 0.00877857,
-          "fraction_positive": 0.531756,
+          "n_candidates": 3397313,
+          "mean_menu_size": 15.925,
+          "dq_mean": -6.706e-05,
+          "dq_std": 0.00879502,
+          "fraction_positive": 0.53432,
           "discrimination": {
             "min_actions": 50,
             "n_players": 688,
-            "mean_correlation": 0.292186,
-            "std_correlation": 0.025761,
-            "spearman_brown": 0.452236,
-            "shuffled_mean": -0.006809,
+            "mean_correlation": 0.275067,
+            "std_correlation": 0.026274,
+            "spearman_brown": 0.431455,
+            "shuffled_mean": -0.008188,
             "meets_target_0_5": false,
             "exceeds_null": true
           },
@@ -1141,37 +1141,37 @@
             {
               "against": "xt_added",
               "n_players": 688,
-              "correlation": 0.38544,
+              "correlation": 0.364236,
               "independent_below_0_5": true
             },
             {
               "against": "q_value_metric",
               "n_players": 688,
-              "correlation": 0.499715,
+              "correlation": 0.473676,
               "independent_below_0_5": true
             },
             {
               "against": "goals_assists_per_90",
               "n_players": 688,
-              "correlation": 0.208381,
+              "correlation": 0.195781,
               "independent_below_0_5": true
             }
           ],
           "measures_situation_not_choice": false,
           "by_action_type": {
-            "carry": 0.00239823,
-            "pass": -0.00213239
+            "carry": 0.00237945,
+            "pass": -0.00207021
           },
           "notes": []
         }
       ],
       "max_reference_bias": {
         "available": true,
-        "mean_reference_fraction_positive": 0.529965,
+        "mean_reference_fraction_positive": 0.53337,
         "max_reference_fraction_positive": 0.0,
-        "mean_reference_dq_mean": -8.765e-05,
-        "max_reference_dq_mean": -0.01564942,
-        "shift_in_dq_mean": -0.01556177,
+        "mean_reference_dq_mean": -6.94e-05,
+        "max_reference_dq_mean": -0.01546392,
+        "shift_in_dq_mean": -0.01539452,
         "note": "A maximum over noisy estimates is biased upward, so DQ scored against it is biased downward. CONTEXT.md \u00a712."
       }
     }

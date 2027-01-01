@@ -46,8 +46,9 @@ from beyond_the_result.models.selection import ListwiseScorer, SelectionModel
 from beyond_the_result.models.success import RetainPolicy, SuccessModel, SuccessSuite
 from beyond_the_result.models.xt import ExpectedThreat
 
-#: Bumped whenever the payload layout changes.
-FORMAT_VERSION = 1
+#: Bumped whenever the payload layout, or the way menus are built, changes.
+#: 2: options that are impossible at a dead ball left the menu.
+FORMAT_VERSION = 2
 
 BUNDLE_FILE = "dq_models.pkl"
 MANIFEST_FILE = "manifest.json"

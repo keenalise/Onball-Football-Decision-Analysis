@@ -799,44 +799,44 @@
         "validation": {
           "name": "uniform/validation",
           "n_decisions": 73406,
-          "mean_menu_size": 17.144,
-          "cross_entropy": 2.824999,
-          "uniform_cross_entropy": 2.824999,
-          "skill_vs_uniform": 0.0,
+          "mean_menu_size": 16.873,
+          "cross_entropy": 2.793875,
+          "uniform_cross_entropy": 2.793875,
+          "skill_vs_uniform": -0.0,
           "top_k": {
-            "1": 0.0,
-            "3": 0.0,
-            "5": 0.0
+            "1": 0.000109,
+            "3": 0.008119,
+            "5": 0.015925
           },
-          "mean_reciprocal_rank": 0.060394
+          "mean_reciprocal_rank": 0.065063
         },
         "test_in_domain": {
           "name": "uniform/test_in_domain",
           "n_decisions": 100660,
-          "mean_menu_size": 17.237,
-          "cross_entropy": 2.832138,
-          "uniform_cross_entropy": 2.832138,
-          "skill_vs_uniform": 0.0,
+          "mean_menu_size": 16.922,
+          "cross_entropy": 2.796733,
+          "uniform_cross_entropy": 2.796733,
+          "skill_vs_uniform": -0.0,
           "top_k": {
-            "1": 0.0,
-            "3": 0.0,
-            "5": 0.0
+            "1": 6e-05,
+            "3": 0.008444,
+            "5": 0.016869
           },
-          "mean_reciprocal_rank": 0.059857
+          "mean_reciprocal_rank": 0.065073
         },
         "test_cross_domain": {
           "name": "uniform/test_cross_domain",
           "n_decisions": 216752,
-          "mean_menu_size": 16.518,
-          "cross_entropy": 2.789308,
-          "uniform_cross_entropy": 2.789308,
+          "mean_menu_size": 16.077,
+          "cross_entropy": 2.73649,
+          "uniform_cross_entropy": 2.73649,
           "skill_vs_uniform": 0.0,
           "top_k": {
-            "1": 0.0,
-            "3": 0.0,
-            "5": 0.0
+            "1": 0.000226,
+            "3": 0.013518,
+            "5": 0.027492
           },
-          "mean_reciprocal_rank": 0.062472
+          "mean_reciprocal_rank": 0.07055
         }
       }
     },
@@ -848,44 +848,44 @@
         "validation": {
           "name": "binary_relevance/validation",
           "n_decisions": 73406,
-          "mean_menu_size": 17.144,
-          "cross_entropy": 2.067113,
-          "uniform_cross_entropy": 2.824999,
-          "skill_vs_uniform": 0.268278,
+          "mean_menu_size": 16.873,
+          "cross_entropy": 2.053981,
+          "uniform_cross_entropy": 2.793875,
+          "skill_vs_uniform": 0.264827,
           "top_k": {
-            "1": 0.292374,
-            "3": 0.613124,
-            "5": 0.789009
+            "1": 0.294063,
+            "3": 0.615059,
+            "5": 0.792919
           },
-          "mean_reciprocal_rank": 0.497508
+          "mean_reciprocal_rank": 0.499623
         },
         "test_in_domain": {
           "name": "binary_relevance/test_in_domain",
           "n_decisions": 100660,
-          "mean_menu_size": 17.237,
-          "cross_entropy": 2.020688,
-          "uniform_cross_entropy": 2.832138,
-          "skill_vs_uniform": 0.286515,
+          "mean_menu_size": 16.922,
+          "cross_entropy": 2.009453,
+          "uniform_cross_entropy": 2.796733,
+          "skill_vs_uniform": 0.2815,
           "top_k": {
-            "1": 0.314812,
-            "3": 0.635198,
-            "5": 0.805106
+            "1": 0.316372,
+            "3": 0.638476,
+            "5": 0.80762
           },
-          "mean_reciprocal_rank": 0.516633
+          "mean_reciprocal_rank": 0.51842
         },
         "test_cross_domain": {
           "name": "binary_relevance/test_cross_domain",
           "n_decisions": 216752,
-          "mean_menu_size": 16.518,
-          "cross_entropy": 2.060655,
-          "uniform_cross_entropy": 2.789308,
-          "skill_vs_uniform": 0.261231,
+          "mean_menu_size": 16.077,
+          "cross_entropy": 2.045466,
+          "uniform_cross_entropy": 2.73649,
+          "skill_vs_uniform": 0.252522,
           "top_k": {
-            "1": 0.295697,
-            "3": 0.614975,
-            "5": 0.785215
+            "1": 0.298733,
+            "3": 0.618956,
+            "5": 0.790249
           },
-          "mean_reciprocal_rank": 0.49964
+          "mean_reciprocal_rank": 0.502677
         }
       }
     },
@@ -897,44 +897,44 @@
         "validation": {
           "name": "listwise/validation",
           "n_decisions": 73406,
-          "mean_menu_size": 17.144,
-          "cross_entropy": 2.032021,
-          "uniform_cross_entropy": 2.824999,
-          "skill_vs_uniform": 0.2807,
+          "mean_menu_size": 16.873,
+          "cross_entropy": 2.01967,
+          "uniform_cross_entropy": 2.793875,
+          "skill_vs_uniform": 0.277108,
           "top_k": {
-            "1": 0.305043,
-            "3": 0.626393,
-            "5": 0.796842
+            "1": 0.306446,
+            "3": 0.629444,
+            "5": 0.799471
           },
-          "mean_reciprocal_rank": 0.508649
+          "mean_reciprocal_rank": 0.510104
         },
         "test_in_domain": {
           "name": "listwise/test_in_domain",
           "n_decisions": 100660,
-          "mean_menu_size": 17.237,
-          "cross_entropy": 1.983829,
-          "uniform_cross_entropy": 2.832138,
-          "skill_vs_uniform": 0.299529,
+          "mean_menu_size": 16.922,
+          "cross_entropy": 1.967958,
+          "uniform_cross_entropy": 2.796733,
+          "skill_vs_uniform": 0.296337,
           "top_k": {
-            "1": 0.324021,
-            "3": 0.648003,
-            "5": 0.812199
+            "1": 0.326455,
+            "3": 0.653348,
+            "5": 0.816968
           },
-          "mean_reciprocal_rank": 0.525455
+          "mean_reciprocal_rank": 0.528318
         },
         "test_cross_domain": {
           "name": "listwise/test_cross_domain",
           "n_decisions": 216752,
-          "mean_menu_size": 16.518,
-          "cross_entropy": 2.04022,
-          "uniform_cross_entropy": 2.789308,
-          "skill_vs_uniform": 0.268557,
+          "mean_menu_size": 16.077,
+          "cross_entropy": 2.022148,
+          "uniform_cross_entropy": 2.73649,
+          "skill_vs_uniform": 0.261043,
           "top_k": {
-            "1": 0.301815,
-            "3": 0.622449,
-            "5": 0.791333
+            "1": 0.303614,
+            "3": 0.629175,
+            "5": 0.796782
           },
-          "mean_reciprocal_rank": 0.505528
+          "mean_reciprocal_rank": 0.50836
         }
       }
     }
@@ -943,8 +943,8 @@
   "decision_quality": {
     "validation": {
       "n_decisions": 73412,
-      "n_candidates": 1258592,
-      "mean_menu_size": 17.144,
+      "n_candidates": 1238691,
+      "mean_menu_size": 16.873,
       "reference_mode": "mean",
       "uniform_reference": false,
       "retain_policy": {
@@ -958,19 +958,19 @@
         "discount": 1.0,
         "shot_recovery": 0.25
       },
-      "dq_mean": 9e-06,
-      "dq_std": 0.010354,
-      "fraction_positive": 0.55584,
+      "dq_mean": 2.4e-05,
+      "dq_std": 0.010339,
+      "fraction_positive": 0.558633,
       "by_action_type": {
-        "carry": 0.002226,
-        "pass": -0.001877,
-        "shoot": 0.00019
+        "carry": 0.002214,
+        "pass": -0.001835,
+        "shoot": 0.000104
       }
     },
     "test_in_domain": {
       "n_decisions": 100674,
-      "n_candidates": 1735385,
-      "mean_menu_size": 17.238,
+      "n_candidates": 1703675,
+      "mean_menu_size": 16.923,
       "reference_mode": "mean",
       "uniform_reference": false,
       "retain_policy": {
@@ -984,19 +984,19 @@
         "discount": 1.0,
         "shot_recovery": 0.25
       },
-      "dq_mean": -0.000108,
-      "dq_std": 0.009319,
-      "fraction_positive": 0.546026,
+      "dq_mean": -0.000104,
+      "dq_std": 0.009273,
+      "fraction_positive": 0.54846,
       "by_action_type": {
-        "carry": 0.001832,
-        "pass": -0.001674,
-        "shoot": -0.002994
+        "carry": 0.001806,
+        "pass": -0.001639,
+        "shoot": -0.003174
       }
     },
     "test_cross_domain": {
       "n_decisions": 216775,
-      "n_candidates": 3580752,
-      "mean_menu_size": 16.518,
+      "n_candidates": 3485011,
+      "mean_menu_size": 16.077,
       "reference_mode": "mean",
       "uniform_reference": false,
       "retain_policy": {
@@ -1010,13 +1010,13 @@
         "discount": 1.0,
         "shot_recovery": 0.25
       },
-      "dq_mean": -8.8e-05,
-      "dq_std": 0.010487,
-      "fraction_positive": 0.529965,
+      "dq_mean": -6.9e-05,
+      "dq_std": 0.010455,
+      "fraction_positive": 0.53337,
       "by_action_type": {
-        "carry": 0.002461,
-        "pass": -0.002086,
-        "shoot": -0.00313
+        "carry": 0.002441,
+        "pass": -0.002027,
+        "shoot": -0.003429
       }
     }
   },
@@ -1024,45 +1024,45 @@
     "validation": {
       "metric": "dq",
       "split": "validation",
-      "verdict": "discrimination r=0.148 (below the 0.5 target)",
+      "verdict": "discrimination r=0.139 (below the 0.5 target)",
       "discrimination": [
         {
           "min_actions": 20,
           "n_players": 304,
-          "mean_correlation": 0.132094,
-          "std_correlation": 0.039452,
-          "spearman_brown": 0.233362,
-          "shuffled_mean": 0.019439,
+          "mean_correlation": 0.130526,
+          "std_correlation": 0.043801,
+          "spearman_brown": 0.230911,
+          "shuffled_mean": 0.015731,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 50,
           "n_players": 236,
-          "mean_correlation": 0.147773,
-          "std_correlation": 0.046701,
-          "spearman_brown": 0.257495,
-          "shuffled_mean": -0.012942,
+          "mean_correlation": 0.138922,
+          "std_correlation": 0.047766,
+          "spearman_brown": 0.243953,
+          "shuffled_mean": -0.012373,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 100,
           "n_players": 133,
-          "mean_correlation": 0.185842,
-          "std_correlation": 0.072644,
-          "spearman_brown": 0.313434,
-          "shuffled_mean": -0.002108,
+          "mean_correlation": 0.167139,
+          "std_correlation": 0.075466,
+          "spearman_brown": 0.286408,
+          "shuffled_mean": -0.002204,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 200,
           "n_players": 35,
-          "mean_correlation": 0.271905,
-          "std_correlation": 0.137973,
-          "spearman_brown": 0.427555,
-          "shuffled_mean": 0.023641,
+          "mean_correlation": 0.224216,
+          "std_correlation": 0.131901,
+          "spearman_brown": 0.366301,
+          "shuffled_mean": 0.007325,
           "meets_target_0_5": false,
           "exceeds_null": false
         }
@@ -1072,19 +1072,19 @@
         {
           "against": "xt_added",
           "n_players": 236,
-          "correlation": 0.184628,
+          "correlation": 0.17846,
           "independent_below_0_5": true
         },
         {
           "against": "q_value_metric",
           "n_players": 236,
-          "correlation": 0.323183,
+          "correlation": 0.315006,
           "independent_below_0_5": true
         },
         {
           "against": "goals_assists_per_90",
           "n_players": 236,
-          "correlation": 0.066094,
+          "correlation": 0.068293,
           "independent_below_0_5": true
         }
       ],
@@ -1093,45 +1093,45 @@
     "test_in_domain": {
       "metric": "dq",
       "split": "test_in_domain",
-      "verdict": "discrimination r=0.244 (below the 0.5 target)",
+      "verdict": "discrimination r=0.247 (below the 0.5 target)",
       "discrimination": [
         {
           "min_actions": 20,
           "n_players": 438,
-          "mean_correlation": 0.18619,
-          "std_correlation": 0.039674,
-          "spearman_brown": 0.31393,
-          "shuffled_mean": -0.00713,
+          "mean_correlation": 0.186387,
+          "std_correlation": 0.041173,
+          "spearman_brown": 0.31421,
+          "shuffled_mean": -0.004691,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 50,
           "n_players": 372,
-          "mean_correlation": 0.243821,
-          "std_correlation": 0.045415,
-          "spearman_brown": 0.392051,
-          "shuffled_mean": -0.018792,
+          "mean_correlation": 0.246779,
+          "std_correlation": 0.044076,
+          "spearman_brown": 0.395866,
+          "shuffled_mean": -0.01706,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 100,
           "n_players": 304,
-          "mean_correlation": 0.279893,
-          "std_correlation": 0.041334,
-          "spearman_brown": 0.437369,
-          "shuffled_mean": 0.00891,
+          "mean_correlation": 0.286936,
+          "std_correlation": 0.038766,
+          "spearman_brown": 0.445921,
+          "shuffled_mean": 0.006823,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 200,
           "n_players": 188,
-          "mean_correlation": 0.276963,
-          "std_correlation": 0.04394,
-          "spearman_brown": 0.433784,
-          "shuffled_mean": -0.016148,
+          "mean_correlation": 0.284176,
+          "std_correlation": 0.042499,
+          "spearman_brown": 0.442581,
+          "shuffled_mean": -0.017275,
           "meets_target_0_5": false,
           "exceeds_null": true
         }
@@ -1141,19 +1141,19 @@
         {
           "against": "xt_added",
           "n_players": 372,
-          "correlation": 0.093833,
+          "correlation": 0.090204,
           "independent_below_0_5": true
         },
         {
           "against": "q_value_metric",
           "n_players": 372,
-          "correlation": 0.174959,
+          "correlation": 0.164214,
           "independent_below_0_5": true
         },
         {
           "against": "goals_assists_per_90",
           "n_players": 372,
-          "correlation": 0.025513,
+          "correlation": 0.012852,
           "independent_below_0_5": true
         }
       ],
@@ -1162,45 +1162,45 @@
     "test_cross_domain": {
       "metric": "dq",
       "split": "test_cross_domain",
-      "verdict": "discrimination r=0.246 (below the 0.5 target)",
+      "verdict": "discrimination r=0.229 (below the 0.5 target)",
       "discrimination": [
         {
           "min_actions": 20,
           "n_players": 800,
-          "mean_correlation": 0.176905,
-          "std_correlation": 0.033815,
-          "spearman_brown": 0.300628,
-          "shuffled_mean": 0.005704,
+          "mean_correlation": 0.159278,
+          "std_correlation": 0.033392,
+          "spearman_brown": 0.274789,
+          "shuffled_mean": 0.007035,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 50,
           "n_players": 690,
-          "mean_correlation": 0.246226,
-          "std_correlation": 0.02894,
-          "spearman_brown": 0.395155,
-          "shuffled_mean": 0.00239,
+          "mean_correlation": 0.228627,
+          "std_correlation": 0.026976,
+          "spearman_brown": 0.372167,
+          "shuffled_mean": 0.003122,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 100,
           "n_players": 568,
-          "mean_correlation": 0.285098,
-          "std_correlation": 0.022044,
-          "spearman_brown": 0.443699,
-          "shuffled_mean": -0.00946,
+          "mean_correlation": 0.269161,
+          "std_correlation": 0.02382,
+          "spearman_brown": 0.424156,
+          "shuffled_mean": -0.006758,
           "meets_target_0_5": false,
           "exceeds_null": true
         },
         {
           "min_actions": 200,
           "n_players": 335,
-          "mean_correlation": 0.345417,
-          "std_correlation": 0.043317,
-          "spearman_brown": 0.513471,
-          "shuffled_mean": 0.004313,
+          "mean_correlation": 0.339808,
+          "std_correlation": 0.046644,
+          "spearman_brown": 0.507249,
+          "shuffled_mean": 0.005196,
           "meets_target_0_5": false,
           "exceeds_null": true
         }
@@ -1210,19 +1210,19 @@
         {
           "against": "xt_added",
           "n_players": 690,
-          "correlation": 0.346031,
+          "correlation": 0.319115,
           "independent_below_0_5": true
         },
         {
           "against": "q_value_metric",
           "n_players": 690,
-          "correlation": 0.441036,
+          "correlation": 0.408631,
           "independent_below_0_5": true
         },
         {
           "against": "goals_assists_per_90",
           "n_players": 690,
-          "correlation": 0.184599,
+          "correlation": 0.161402,
           "independent_below_0_5": true
         }
       ],
@@ -1238,46 +1238,46 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 35033,
-            "mean": 1.9e-05,
-            "std": 0.007287,
+            "mean": 2.9e-05,
+            "std": 0.007373,
             "standard_error": 3.9e-05,
-            "fraction_positive": 0.56658
+            "fraction_positive": 0.568664
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 7539,
-            "mean": 0.000282,
-            "std": 0.020148,
+            "mean": 0.000297,
+            "std": 0.020133,
             "standard_error": 0.000232,
-            "fraction_positive": 0.504974
+            "fraction_positive": 0.509617
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 3670,
-            "mean": -0.000687,
-            "std": 0.006024,
-            "standard_error": 9.9e-05,
-            "fraction_positive": 0.576022
+            "mean": -0.000648,
+            "std": 0.005885,
+            "standard_error": 9.7e-05,
+            "fraction_positive": 0.586376
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 26024,
-            "mean": 2.3e-05,
-            "std": 0.010347,
+            "mean": 4.2e-05,
+            "std": 0.010244,
             "standard_error": 6.4e-05,
-            "fraction_positive": 0.553989
+            "fraction_positive": 0.555948
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 1140,
-            "mean": -0.000185,
-            "std": 0.004859,
+            "mean": -0.000138,
+            "std": 0.004845,
             "standard_error": 0.000144,
-            "fraction_positive": 0.539474
+            "fraction_positive": 0.546491
           }
         ],
         "pitch_third": [
@@ -1285,28 +1285,28 @@
             "dimension": "pitch_third",
             "value": "final",
             "n": 18704,
-            "mean": 8.8e-05,
-            "std": 0.019663,
+            "mean": 9.4e-05,
+            "std": 0.019643,
             "standard_error": 0.000144,
-            "fraction_positive": 0.479042
+            "fraction_positive": 0.4838
           },
           {
             "dimension": "pitch_third",
             "value": "middle",
             "n": 37126,
-            "mean": -9e-06,
-            "std": 0.00268,
+            "mean": 3e-06,
+            "std": 0.002671,
             "standard_error": 1.4e-05,
-            "fraction_positive": 0.559554
+            "fraction_positive": 0.560982
           },
           {
             "dimension": "pitch_third",
             "value": "own",
             "n": 17576,
-            "mean": -3.7e-05,
-            "std": 0.004596,
-            "standard_error": 3.5e-05,
-            "fraction_positive": 0.629722
+            "mean": -4e-06,
+            "std": 0.00456,
+            "standard_error": 3.4e-05,
+            "fraction_positive": 0.633307
           }
         ],
         "visibility_band": [
@@ -1314,37 +1314,37 @@
             "dimension": "visibility_band",
             "value": "0-4",
             "n": 18069,
-            "mean": -0.000137,
-            "std": 0.008641,
-            "standard_error": 6.4e-05,
-            "fraction_positive": 0.580165
+            "mean": -0.000143,
+            "std": 0.008676,
+            "standard_error": 6.5e-05,
+            "fraction_positive": 0.590736
           },
           {
             "dimension": "visibility_band",
             "value": "5-6",
             "n": 8407,
-            "mean": -4.6e-05,
-            "std": 0.008918,
-            "standard_error": 9.7e-05,
-            "fraction_positive": 0.607113
+            "mean": 1e-06,
+            "std": 0.008643,
+            "standard_error": 9.4e-05,
+            "fraction_positive": 0.610563
           },
           {
             "dimension": "visibility_band",
             "value": "7-8",
             "n": 14505,
-            "mean": 0.000128,
-            "std": 0.011366,
+            "mean": 0.000122,
+            "std": 0.011375,
             "standard_error": 9.4e-05,
-            "fraction_positive": 0.569804
+            "fraction_positive": 0.5687
           },
           {
             "dimension": "visibility_band",
             "value": "9-11",
             "n": 32425,
-            "mean": 5.1e-05,
-            "std": 0.011075,
+            "mean": 8.1e-05,
+            "std": 0.011081,
             "standard_error": 6.2e-05,
-            "fraction_positive": 0.522745
+            "fraction_positive": 0.522776
           }
         ],
         "action_type": [
@@ -1352,28 +1352,28 @@
             "dimension": "action_type",
             "value": "carry",
             "n": 33282,
-            "mean": 0.002226,
-            "std": 0.010032,
-            "standard_error": 5.5e-05,
-            "fraction_positive": 0.767051
+            "mean": 0.002214,
+            "std": 0.009925,
+            "standard_error": 5.4e-05,
+            "fraction_positive": 0.764107
           },
           {
             "dimension": "action_type",
             "value": "pass",
             "n": 39214,
-            "mean": -0.001877,
-            "std": 0.008553,
+            "mean": -0.001835,
+            "std": 0.008542,
             "standard_error": 4.3e-05,
-            "fraction_positive": 0.380578
+            "fraction_positive": 0.388025
           },
           {
             "dimension": "action_type",
             "value": "shoot",
             "n": 910,
-            "mean": 0.00019,
-            "std": 0.038488,
-            "standard_error": 0.001276,
-            "fraction_positive": 0.383516
+            "mean": 0.000104,
+            "std": 0.039392,
+            "standard_error": 0.001306,
+            "fraction_positive": 0.395604
           }
         ]
       },
@@ -1383,50 +1383,50 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 35033,
-            "mean": 1.9e-05,
-            "std": 0.007287,
+            "mean": 2.9e-05,
+            "std": 0.007373,
             "standard_error": 3.9e-05,
-            "fraction_positive": 0.56658
+            "fraction_positive": 0.568664
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 7539,
-            "mean": 0.000282,
-            "std": 0.020148,
+            "mean": 0.000297,
+            "std": 0.020133,
             "standard_error": 0.000232,
-            "fraction_positive": 0.504974
+            "fraction_positive": 0.509617
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 3670,
-            "mean": -0.000687,
-            "std": 0.006024,
-            "standard_error": 9.9e-05,
-            "fraction_positive": 0.576022
+            "mean": -0.000648,
+            "std": 0.005885,
+            "standard_error": 9.7e-05,
+            "fraction_positive": 0.586376
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 26024,
-            "mean": 2.3e-05,
-            "std": 0.010347,
+            "mean": 4.2e-05,
+            "std": 0.010244,
             "standard_error": 6.4e-05,
-            "fraction_positive": 0.553989
+            "fraction_positive": 0.555948
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 1140,
-            "mean": -0.000185,
-            "std": 0.004859,
+            "mean": -0.000138,
+            "std": 0.004845,
             "standard_error": 0.000144,
-            "fraction_positive": 0.539474
+            "fraction_positive": 0.546491
           }
         ],
-        "defensive_advantage": -0.000487,
-        "advantage_in_standard_errors": -1.848,
+        "defensive_advantage": -0.000479,
+        "advantage_in_standard_errors": -1.825,
         "failure_mode_present": false,
         "ranking_best_first": [
           "forward",
@@ -1446,46 +1446,46 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 46095,
-            "mean": -0.000191,
-            "std": 0.006014,
+            "mean": -0.000193,
+            "std": 0.005991,
             "standard_error": 2.8e-05,
-            "fraction_positive": 0.544875
+            "fraction_positive": 0.545027
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 14632,
-            "mean": -0.000157,
-            "std": 0.016517,
-            "standard_error": 0.000137,
-            "fraction_positive": 0.517496
+            "mean": -0.000162,
+            "std": 0.016424,
+            "standard_error": 0.000136,
+            "fraction_positive": 0.5231
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 5404,
-            "mean": -0.000594,
-            "std": 0.005432,
-            "standard_error": 7.4e-05,
-            "fraction_positive": 0.588823
+            "mean": -0.000539,
+            "std": 0.00532,
+            "standard_error": 7.2e-05,
+            "fraction_positive": 0.600666
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 31294,
-            "mean": 0.0001,
-            "std": 0.009437,
+            "mean": 0.000109,
+            "std": 0.009391,
             "standard_error": 5.3e-05,
-            "fraction_positive": 0.550105
+            "fraction_positive": 0.552534
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 3235,
-            "mean": 8.3e-05,
-            "std": 0.006415,
-            "standard_error": 0.000113,
-            "fraction_positive": 0.580526
+            "mean": 9.3e-05,
+            "std": 0.006531,
+            "standard_error": 0.000115,
+            "fraction_positive": 0.585471
           }
         ],
         "pitch_third": [
@@ -1493,28 +1493,28 @@
             "dimension": "pitch_third",
             "value": "final",
             "n": 25662,
-            "mean": -0.000152,
-            "std": 0.017571,
-            "standard_error": 0.00011,
-            "fraction_positive": 0.469566
+            "mean": -0.000179,
+            "std": 0.017486,
+            "standard_error": 0.000109,
+            "fraction_positive": 0.473151
           },
           {
             "dimension": "pitch_third",
             "value": "middle",
             "n": 49573,
-            "mean": -0.0001,
-            "std": 0.002716,
+            "mean": -9.2e-05,
+            "std": 0.002707,
             "standard_error": 1.2e-05,
-            "fraction_positive": 0.543683
+            "fraction_positive": 0.544329
           },
           {
             "dimension": "pitch_third",
             "value": "own",
             "n": 25425,
-            "mean": -8.1e-05,
-            "std": 0.004224,
+            "mean": -5.2e-05,
+            "std": 0.004184,
             "standard_error": 2.6e-05,
-            "fraction_positive": 0.627768
+            "fraction_positive": 0.632527
           }
         ],
         "visibility_band": [
@@ -1522,37 +1522,37 @@
             "dimension": "visibility_band",
             "value": "0-4",
             "n": 16051,
-            "mean": -0.00014,
-            "std": 0.006619,
-            "standard_error": 5.2e-05,
-            "fraction_positive": 0.563765
+            "mean": -9.6e-05,
+            "std": 0.006419,
+            "standard_error": 5.1e-05,
+            "fraction_positive": 0.57959
           },
           {
             "dimension": "visibility_band",
             "value": "5-6",
             "n": 11882,
-            "mean": 9.6e-05,
-            "std": 0.007488,
-            "standard_error": 6.9e-05,
-            "fraction_positive": 0.610503
+            "mean": 9e-05,
+            "std": 0.007355,
+            "standard_error": 6.7e-05,
+            "fraction_positive": 0.613449
           },
           {
             "dimension": "visibility_band",
             "value": "7-8",
             "n": 19520,
-            "mean": -2.5e-05,
-            "std": 0.01002,
-            "standard_error": 7.2e-05,
-            "fraction_positive": 0.561322
+            "mean": -5.4e-05,
+            "std": 0.00997,
+            "standard_error": 7.1e-05,
+            "fraction_positive": 0.562346
           },
           {
             "dimension": "visibility_band",
             "value": "9-11",
             "n": 53207,
-            "mean": -0.000175,
-            "std": 0.010085,
+            "mean": -0.000168,
+            "std": 0.010084,
             "standard_error": 4.4e-05,
-            "fraction_positive": 0.520665
+            "fraction_positive": 0.519462
           }
         ],
         "action_type": [
@@ -1560,28 +1560,28 @@
             "dimension": "action_type",
             "value": "carry",
             "n": 45446,
-            "mean": 0.001832,
-            "std": 0.009203,
+            "mean": 0.001806,
+            "std": 0.009099,
             "standard_error": 4.3e-05,
-            "fraction_positive": 0.737315
+            "fraction_positive": 0.732672
           },
           {
             "dimension": "action_type",
             "value": "pass",
             "n": 53888,
-            "mean": -0.001674,
-            "std": 0.007747,
+            "mean": -0.001639,
+            "std": 0.00776,
             "standard_error": 3.3e-05,
-            "fraction_positive": 0.389382
+            "fraction_positive": 0.397658
           },
           {
             "dimension": "action_type",
             "value": "shoot",
             "n": 1326,
-            "mean": -0.002994,
-            "std": 0.031841,
+            "mean": -0.003174,
+            "std": 0.031823,
             "standard_error": 0.000874,
-            "fraction_positive": 0.355958
+            "fraction_positive": 0.363499
           }
         ]
       },
@@ -1591,50 +1591,50 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 46095,
-            "mean": -0.000191,
-            "std": 0.006014,
+            "mean": -0.000193,
+            "std": 0.005991,
             "standard_error": 2.8e-05,
-            "fraction_positive": 0.544875
+            "fraction_positive": 0.545027
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 14632,
-            "mean": -0.000157,
-            "std": 0.016517,
-            "standard_error": 0.000137,
-            "fraction_positive": 0.517496
+            "mean": -0.000162,
+            "std": 0.016424,
+            "standard_error": 0.000136,
+            "fraction_positive": 0.5231
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 5404,
-            "mean": -0.000594,
-            "std": 0.005432,
-            "standard_error": 7.4e-05,
-            "fraction_positive": 0.588823
+            "mean": -0.000539,
+            "std": 0.00532,
+            "standard_error": 7.2e-05,
+            "fraction_positive": 0.600666
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 31294,
-            "mean": 0.0001,
-            "std": 0.009437,
+            "mean": 0.000109,
+            "std": 0.009391,
             "standard_error": 5.3e-05,
-            "fraction_positive": 0.550105
+            "fraction_positive": 0.552534
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 3235,
-            "mean": 8.3e-05,
-            "std": 0.006415,
-            "standard_error": 0.000113,
-            "fraction_positive": 0.580526
+            "mean": 9.3e-05,
+            "std": 0.006531,
+            "standard_error": 0.000115,
+            "fraction_positive": 0.585471
           }
         ],
-        "defensive_advantage": -0.000364,
-        "advantage_in_standard_errors": -2.184,
+        "defensive_advantage": -0.000339,
+        "advantage_in_standard_errors": -2.054,
         "failure_mode_present": false,
         "ranking_best_first": [
           "midfielder",
@@ -1654,46 +1654,46 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 98195,
-            "mean": -0.000303,
-            "std": 0.006784,
+            "mean": -0.00028,
+            "std": 0.006796,
             "standard_error": 2.2e-05,
-            "fraction_positive": 0.523408
+            "fraction_positive": 0.52689
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 38187,
-            "mean": 0.000296,
-            "std": 0.016861,
+            "mean": 0.000254,
+            "std": 0.016842,
             "standard_error": 8.6e-05,
-            "fraction_positive": 0.531385
+            "fraction_positive": 0.533794
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 11707,
-            "mean": -0.000802,
-            "std": 0.006756,
-            "standard_error": 6.2e-05,
-            "fraction_positive": 0.533014
+            "mean": -0.000628,
+            "std": 0.006401,
+            "standard_error": 5.9e-05,
+            "fraction_positive": 0.535406
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 59697,
-            "mean": 0.000168,
-            "std": 0.011214,
+            "mean": 0.000181,
+            "std": 0.011156,
             "standard_error": 4.6e-05,
-            "fraction_positive": 0.539039
+            "fraction_positive": 0.543059
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 8966,
-            "mean": -0.000133,
-            "std": 0.006694,
+            "mean": -8.3e-05,
+            "std": 0.006683,
             "standard_error": 7.1e-05,
-            "fraction_positive": 0.531341
+            "fraction_positive": 0.535356
           }
         ],
         "pitch_third": [
@@ -1701,28 +1701,28 @@
             "dimension": "pitch_third",
             "value": "final",
             "n": 54925,
-            "mean": 0.000478,
-            "std": 0.019672,
+            "mean": 0.00042,
+            "std": 0.019638,
             "standard_error": 8.4e-05,
-            "fraction_positive": 0.497606
+            "fraction_positive": 0.502813
           },
           {
             "dimension": "pitch_third",
             "value": "middle",
             "n": 99973,
-            "mean": -0.000265,
-            "std": 0.003239,
+            "mean": -0.000236,
+            "std": 0.003226,
             "standard_error": 1e-05,
-            "fraction_positive": 0.522391
+            "fraction_positive": 0.525372
           },
           {
             "dimension": "pitch_third",
             "value": "own",
             "n": 61854,
-            "mean": -0.000304,
-            "std": 0.00494,
-            "standard_error": 2e-05,
-            "fraction_positive": 0.570941
+            "mean": -0.000235,
+            "std": 0.004845,
+            "standard_error": 1.9e-05,
+            "fraction_positive": 0.573431
           }
         ],
         "visibility_band": [
@@ -1730,37 +1730,37 @@
             "dimension": "visibility_band",
             "value": "0-4",
             "n": 51175,
-            "mean": -0.0003,
-            "std": 0.006892,
-            "standard_error": 3e-05,
-            "fraction_positive": 0.557401
+            "mean": -0.00024,
+            "std": 0.006903,
+            "standard_error": 3.1e-05,
+            "fraction_positive": 0.566253
           },
           {
             "dimension": "visibility_band",
             "value": "5-6",
             "n": 46000,
-            "mean": -0.000135,
-            "std": 0.007565,
+            "mean": -0.000128,
+            "std": 0.007522,
             "standard_error": 3.5e-05,
-            "fraction_positive": 0.54113
+            "fraction_positive": 0.543783
           },
           {
             "dimension": "visibility_band",
             "value": "7-8",
             "n": 58854,
-            "mean": -8e-06,
-            "std": 0.010437,
+            "mean": -3.3e-05,
+            "std": 0.010409,
             "standard_error": 4.3e-05,
-            "fraction_positive": 0.527339
+            "fraction_positive": 0.528715
           },
           {
             "dimension": "visibility_band",
             "value": "9-11",
             "n": 60723,
-            "mean": 5e-05,
-            "std": 0.014267,
+            "mean": 8.4e-05,
+            "std": 0.014216,
             "standard_error": 5.8e-05,
-            "fraction_positive": 0.50093
+            "fraction_positive": 0.502281
           }
         ],
         "action_type": [
@@ -1768,28 +1768,28 @@
             "dimension": "action_type",
             "value": "carry",
             "n": 96037,
-            "mean": 0.002461,
-            "std": 0.010785,
+            "mean": 0.002441,
+            "std": 0.010725,
             "standard_error": 3.5e-05,
-            "fraction_positive": 0.764299
+            "fraction_positive": 0.760665
           },
           {
             "dimension": "action_type",
             "value": "pass",
             "n": 117294,
-            "mean": -0.002086,
-            "std": 0.008339,
+            "mean": -0.002027,
+            "std": 0.008378,
             "standard_error": 2.4e-05,
-            "fraction_positive": 0.342771
+            "fraction_positive": 0.351962
           },
           {
             "dimension": "action_type",
             "value": "shoot",
             "n": 3421,
-            "mean": -0.00313,
-            "std": 0.031467,
-            "standard_error": 0.000538,
-            "fraction_positive": 0.369775
+            "mean": -0.003429,
+            "std": 0.031148,
+            "standard_error": 0.000533,
+            "fraction_positive": 0.372406
           }
         ]
       },
@@ -1799,50 +1799,50 @@
             "dimension": "position_group",
             "value": "defender",
             "n": 98195,
-            "mean": -0.000303,
-            "std": 0.006784,
+            "mean": -0.00028,
+            "std": 0.006796,
             "standard_error": 2.2e-05,
-            "fraction_positive": 0.523408
+            "fraction_positive": 0.52689
           },
           {
             "dimension": "position_group",
             "value": "forward",
             "n": 38187,
-            "mean": 0.000296,
-            "std": 0.016861,
+            "mean": 0.000254,
+            "std": 0.016842,
             "standard_error": 8.6e-05,
-            "fraction_positive": 0.531385
+            "fraction_positive": 0.533794
           },
           {
             "dimension": "position_group",
             "value": "goalkeeper",
             "n": 11707,
-            "mean": -0.000802,
-            "std": 0.006756,
-            "standard_error": 6.2e-05,
-            "fraction_positive": 0.533014
+            "mean": -0.000628,
+            "std": 0.006401,
+            "standard_error": 5.9e-05,
+            "fraction_positive": 0.535406
           },
           {
             "dimension": "position_group",
             "value": "midfielder",
             "n": 59697,
-            "mean": 0.000168,
-            "std": 0.011214,
+            "mean": 0.000181,
+            "std": 0.011156,
             "standard_error": 4.6e-05,
-            "fraction_positive": 0.539039
+            "fraction_positive": 0.543059
           },
           {
             "dimension": "position_group",
             "value": "other",
             "n": 8966,
-            "mean": -0.000133,
-            "std": 0.006694,
+            "mean": -8.3e-05,
+            "std": 0.006683,
             "standard_error": 7.1e-05,
-            "fraction_positive": 0.531341
+            "fraction_positive": 0.535356
           }
         ],
-        "defensive_advantage": -0.000785,
-        "advantage_in_standard_errors": -6.651,
+        "defensive_advantage": -0.000672,
+        "advantage_in_standard_errors": -5.783,
         "failure_mode_present": false,
         "ranking_best_first": [
           "forward",

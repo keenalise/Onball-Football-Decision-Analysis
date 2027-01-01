@@ -349,7 +349,7 @@ uv run python scripts/build_dataset.py
 uv run python scripts/build_player_sets.py
 ```
 
-The first writes the candidate table — one row per *(decision, candidate)*, 13.9M rows,
+The first writes the candidate table — one row per *(decision, candidate)*, 13.6M rows,
 482 MB. The second writes the player-set table — one row per decision holding the
 freeze-frame players themselves, 110 MB. Both are partitioned by split, which makes it
 physically awkward to train on an evaluation partition by accident.
@@ -477,13 +477,23 @@ not read the code.
 |---|---|
 | Home | Every step in plain language, what is done, and what to do next |
 | Run steps | Start a step, watch its log and learning curve, stop it |
-| Explore a match | See any decision on the pitch, with its score and the likeliest alternatives |
+| Explore a match | See whether each choice was good and whether it worked, a better option, and a short video of both. Also lists possible tactical fouls |
 | Results | The main findings, read from the saved reports |
 
 The panel starts the same scripts listed above, one at a time, and asks before replacing
 saved results. A step keeps running if the browser is closed. Logs are kept in
 `data/interim/control_panel/`. The panel itself fits nothing, and a missing result is shown
 as missing.
+
+**Choice and result are separate.** A failed pass can be a good choice and a completed one a poor
+choice. Better options are limited to things typical players do at least 10% of the time in that
+situation, and are estimates: nobody can observe what would have happened. Tactical fouls are not
+labelled in the data, so they are found by a simple rule and shown as *possible*; the models cannot
+suggest an alternative to a foul. In the videos only the ball and its carrier move, because the data
+holds player positions at one instant. Videos are MP4 when `ffmpeg` is installed, otherwise GIF.
+
+`uv run python scripts/check_suggestions.py` measures both against real outcomes and writes
+`reports/suggestions/suggestion_check.json`.
 
 The 3D match viewer that was part of the previous GUI has been removed. The tracking data it
 used can still be built with `scripts/build_tracking.py` (about 20 s and 39 MB per match).
@@ -542,16 +552,16 @@ Expected Threat converges in 73 iterations over 427,582 actions, with zone value
 0.003 (own goal line) to 0.313 (penalty area).
 
 **The decision-quality metric itself.** `DQ(s,a) = Q(s,a) − E_{π_ref}[Q(s,a′)]`, assembled
-from three separately-validated components over menus averaging 17.14 candidates. Because
+from three separately-validated components over menus averaging 16.9 candidates. Because
 the metric has no ground truth, it is validated by the Franks et al. (2016) meta-metric
 battery rather than by prediction accuracy:
 
 | Meta-metric | Result | Target | Verdict |
 |---|---:|---|---|
-| Discrimination (split-half, ≥ 50 actions) | **+0.244** (null −0.019) | r ≥ 0.5 | real but **below target** |
-| Independence vs threat-added | +0.094 | low | independent |
-| Independence vs raw `Q` | +0.175 | low | independent |
-| Independence vs goals + assists / 90 | +0.026 | low | independent |
+| Discrimination (split-half, ≥ 50 actions) | **+0.247** (null −0.017) | r ≥ 0.5 | real but **below target** |
+| Independence vs threat-added | +0.090 | low | independent |
+| Independence vs raw `Q` | +0.164 | low | independent |
+| Independence vs goals + assists / 90 | +0.013 | low | independent |
 
 `DQ` measures a real, player-specific property — it clearly exceeds its permutation null —
 and it is **not** a restatement of xT, of its own action value, or of realised output, which
@@ -569,11 +579,11 @@ being scored.
 - The VCSE's cross-attention is **not** interpretable as "which defender might intercept" —
   unless the self-attention blocks are removed, after which it correlates −0.84 with
   distance to the passing lane, at a measured cost of ΔBrier 0.0008.
-- `DQ`'s split-half reliability is 0.244 against a 0.5 target.
+- `DQ`'s split-half reliability is 0.247 against a 0.5 target.
 
 And one that went the project's way: the failure mode the earlier prototype showed —
 **defenders and goalkeepers scoring highest because safe play is low-variance** — did not
-reproduce. Measured, defensive positions sit *below* attacking ones by 2.2 standard errors.
+reproduce. Measured, defensive positions sit *below* attacking ones by 2.1 standard errors.
 
 ### Why the battery is the contribution
 
@@ -584,9 +594,9 @@ same time:
 
 | Reference | Discrimination ↑ | r(raw action value) | Verdict |
 |---|---:|---:|---|
-| **mean** (learned `π_ref`) | 0.244 | **+0.175** | the primary result |
-| p75 | 0.430 | −0.296 | drifting |
-| **max** (the proposal's original definition) | **0.896** | **−0.908** | measures the *situation*, not the choice |
+| **mean** (learned `π_ref`) | 0.247 | **+0.164** | the primary result |
+| p75 | 0.435 | −0.331 | drifting |
+| **max** (the proposal's original definition) | **0.894** | **−0.910** | measures the *situation*, not the choice |
 
 `max` separates players almost perfectly — because it has become a sign-flipped proxy for
 how good the available options were. Selecting a reference on reliability alone, the
@@ -597,8 +607,8 @@ motivated correcting the proposal in the first place.
 ### Cross-domain (RQ4)
 
 `DQ` transfers; its components do not. Against the women's cross-domain set, `DQ`'s gap is
-indistinguishable from zero (95% CI [−3.8e-05, +7.3e-05]) with reliability 0.246 against
-0.244 in-domain — while the pass-success model over-predicts completion by **3.55
+indistinguishable from zero (95% CI [−2.5e-05, +8.8e-05]) with reliability 0.229 against
+0.247 in-domain — while the pass-success model over-predicts completion by **3.55
 percentage points**. `DQ` survives because it is a contrast taken *within* one decision, so
 an additive domain bias shifts the reference and the played action together and cancels.
 

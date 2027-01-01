@@ -158,6 +158,17 @@ def test_pages_survive_an_empty_project(
     assert any(w in t for t in explained for w in ("Not available", "Next:", "trained yet", "Do this first"))
 
 
+def test_every_match_view_explains_itself(workspace: Path) -> None:
+    """Better options, tactical fouls and empty lists must all open cleanly."""
+    app = _open("match")
+    views = [s for s in app.selectbox if s.label == "Show"]
+    if not views:
+        pytest.skip("needs the match data and the saved models")
+    for name in views[0].options:
+        next(s for s in app.selectbox if s.label == "Show").select(name).run()
+        assert not app.exception, name
+
+
 def test_rerunning_a_finished_step_asks_first(
     workspace: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
